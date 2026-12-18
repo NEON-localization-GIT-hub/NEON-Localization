@@ -1,0 +1,132 @@
+🌐«ST»
+&«Bula faele»
+&«Litlhophiso»
+&«Netefatsa mohlala o bonahalang»
+&«Khamera»
+&«Potoloha mohlala ka 90°»
+&«Karolo e tšekaletseng»
+&«Foreimi ea terata»
+&«Ruler»
+&«Tlhahisoleseling ea ntho»
+&«Mohlophisi oa letšoao»
+&«Phetolelo e ikhethileng»
+&«Morao»
+&«Boloka»
+&«Kamehla»
+&«Kopitsa database»
+&«Boholo ba letšoao»
+&«Puo»
+&«Mohlala oa demo»
+&«Pono»
+&«Pono ea mongolo»
+&«Pono ea isometric»
+&«Invert»
+&«Tima»
+&«Boleng ba letlooeng la CAD bakeng sa lifaele tse ncha»
+&«Qeto ea tlhahlobo»
+&«E potlakileng»
+&«E leka-lekaneng»
+&«E qaqileng»
+&«Semelo se bobebe»
+&«Khamera li-axes»
+&«E sitiloe ho bula faele. Hlahloba sebopeho le litaba tsa eona.»
+&«Ho bula…»
+&«Tlanya lintlha tse peli holim'a metsi»
+&«Tlanya ntlha ea bobeli»
+&«Liyuniti tsa mohlala»
+&«mm»
+&«Lintlha»
+&«Li-polygon (likhutlotharo)»
+&«Litekanyo tsa pele tsa XYZ»
+&«Hula ka monoana o le mong ho potoloha khamera ka bolokolohi. Sebelisa menoana e 'meli ho hula le ho e phutha. Tobetsa habeli karolo ho tsepamisa maikutlo ho eona. Ho hula ka potlako, tobetsa hang, ebe u ama hape 'me u hulele fatše. Hula holimo ho hula ka potlako. Tobetsa konopo ea foreimi ho lekana mohlala oohle o bonahalang.»
+&«E kopitsitsoe»
+&«Difomete»
+&«Hlahloba tlhahiso ya hao»
+&«Semelo»
+&«Hlakola ho kenya»
+&«Ponelopele»
+&«Dilaesense»
+&«Monwana o le mong ho potoloha · Menwana e mmedi ho atometsa le ho pan»
+&«Kakaretso»
+&«100% ke boholo ba pele. Dintlha tsa sekala di atiswa mmoho.»
+&«Database ya ditshwantsho tsa kopi»
+&«Kopi e kenyeletsa boholo, mebala le SVG ho tswa ho moralo wa hajwale.»
+&«Tsamaiso le disebediswa»
+&«Di-setting le ditaolo»
+&«Mmala»
+&«Mmala o sebetsang»
+&«Matshwao a ikgethang»
+&«Theha letshwao la SVG»
+&«Lebitso la letshwao»
+&«Sebedisa lebitso le ikgethang ntle le dibaka. Ditlhaku, dinomoro, dintlha tse ka tlase (_) le di-hyphen (-) di a dumellwa.»
+&«Letšoao la ho hlakola»
+&«Netefatsa ho hlakoloa»
+&«Kopitsa sehokelo»
+&«Letšoao lena le sebelisoa phetolelong. Tlosa sehokelo ho lona pele.»
+&«Matšoao a mongolong»
+&«Etsolla»
+&«Etsa hape»
+&«Linomoro tsa mela»
+&«Phuthela mela»
+&«Khetha»
+&«Kopitsa»
+&«Hlakola»
+&«Mola»
+&«Kenya letšoao»
+&«Mmala o sebetsang»
+&«Mola oa pele o beha puo. Fetola mongolo pakeng tsa « » ntle le ho fetola tatellano ea mola. Kenya matšoao a SVG kapa lihokelo pela mongolo kapa sebakeng sa oona. O ka kenya matšoao a 'maloa ka tatellano. Ka tekanyo ea 100%, bophahamo ba letšoao bo lekana le boholo ba mongolo. Tlanya mohlala ho o kopitsa.»
+&«E ne e sa khone ho boloka. Fokotsa palo ea data.»
+&«Khetha puo»
+&«Mebala»
+&«Mohlala»
+&«Karolo e tšekaletseng»
+&«Mebala ho tsoa faeleng»
+&«Moriti»
+&«Thibelo ea ho se be le sebaka»
+&«Boholo ba faele»
+&«Sebopeho»
+&«Meshes»
+&«Meeli»
+&«Bophara · X»
+&«Bolelele · Y»
+&«Bophahamo · Z»
+&«Bophara ba lebokose le tlamang»
+&«Geometry»
+&«Lintlha tse nang le likhokahano tse tšoanang li baloa hang ka letlooeng. Palo ea moeli e kenyelletsa li-diagonal tsa khutlotharo.»
+&«STL ha e hlalose li-unit. Yuniti e le 'ngoe e nkoa e lekana le 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Mabapi le sebali»
+&«Ho bala…»
+&«Ha e a kgona ho fumana faele. E jarolle ho sesebediswa sa hao mme o e bule o sebedisa konopo ya foldara.»
+&«Sesebelisoa ha se a fana ka phihlello ho faele. E boloke ho sesebediswa sa hao mme o e bule ho tswa ho foldara.»
+&«Faele ha e na letho. E jarolle hape.»
+&«Ha e a kgona ho lemoha sebopeho. Sheba katoloso ya faele.»
+&«Ponahalo ya mohlala»
+&«Sebaka»
+&«Boleng le tshebetso»
+&«Sebopeho»
+&«Grid»
+&«Tlhahlobo ya botšepehi»
+&«Dikarolo tse hokahantsweng»
+&«Kgetha dikarolo ka bomong ho latela dikgokelo pakeng tsa di-vertice.»
+&«Hlakola»
+&«Tlosa ntho sebakeng?»
+&«Faele ya pele e tla dula e sa fetoha.»
+&«E»
+&«Tjhe»
+&«Potoloha ntho»
+&«Sebaka»
+&«Angle»
+&«Polyline»
+&«Bophara»
+&«Vertex»
+&«Moeli»
+&«Bokaholimo»
+&«Tlosa ntlha»
+&«Sebaka se bataletseng»
+&«Tlanya lilepe ho hokahanya axis e haufi ka ho otloloha. Tlanya hape ho potoloha maikutlo. Tobetsa 'me u tšoare lilepe ho khetha e' ngoe ea litsela tse tšeletseng. Sebaka sa gridi se lula se tsitsitse skrineng. U se ke ua sebelisa gridi bakeng sa litekanyo.»
+&«Tlanya karolo ka makhetlo a mararo ho e khetha. Tlanya hang ho e tlosa khethong. Tlhahlobo ea botšepehi e arola likarolo tse sa hokahaneng tsa letlooeng. Ho hlakola karolo ho ama feela sebaka.»
+&«U ka kopanya likarolo tse tšekaletseng. Tlanya sesebelisoa hape ho li pata kapa khetha "Tima" ho li seta bocha. Ho lekanya sekhutlo, khetha sekhutlo sa bobeli. Ho lekanya bophara, khetha lintlha tse tharo selikalikoeng. ΔXYZ e bonts'a liphapang tse hokahaneng le mothapo ka mong.»

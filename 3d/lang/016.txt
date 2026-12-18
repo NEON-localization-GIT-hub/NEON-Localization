@@ -1,0 +1,132 @@
+🌐«TR»
+&«Dosyayı aç»
+&«Ayarlar»
+&«Modeli görünüme sığdır»
+&«Kamera»
+&«Modeli 90° döndür»
+&«Kesit»
+&«Tel kafes»
+&«Cetvel»
+&«Nesne bilgileri»
+&«Simge düzenleyici»
+&«Özel çeviri»
+&«Geri»
+&«Kaydet»
+&«Varsayılan»
+&«Veritabanını kopyala»
+&«Simge boyutu»
+&«Dil»
+&«Demo model»
+&«Perspektif»
+&«Ortografik projeksiyon»
+&«İzometrik görünüm»
+&«Ters çevir»
+&«Kapat»
+&«Yeni dosyalar için CAD ağ kalitesi»
+&«Önizleme çözünürlüğü»
+&«Hızlı»
+&«Dengeli»
+&«Detaylı»
+&«Hafif arka plan»
+&«Kamera eksenleri»
+&«Dosya açılamadı. Biçimini ve içeriğini kontrol edin.»
+&«Açılıyor…»
+&«Yüzeyde iki noktaya dokunun»
+&«İkinci noktaya dokunun»
+&«Model birimleri»
+&«mm»
+&«Noktalar»
+&«Çokgenler (üçgenler)»
+&«Orijinal XYZ boyutları»
+&«Kamerayı serbestçe döndürmek için tek parmağınızla sürükleyin. Yakınlaştırmak ve kaydırmak için iki parmağınızı kullanın. Bir parçaya odaklanmak için çift dokunun. Yakınlaştırmak için bir kez dokunun, ardından tekrar dokunun ve aşağı sürükleyin. Uzaklaştırmak için yukarı sürükleyin. Tüm modeli görünüme sığdırmak için çerçeve düğmesine dokunun.»
+&«Kopyalandı»
+&«Biçimler»
+&«Girişinizi kontrol edin»
+&«Arka plan»
+&«İçe aktarmayı iptal et»
+&«Önizleme»
+&«Lisanslar»
+&«Döndürmek için tek parmak · Yakınlaştırmak ve kaydırmak için iki parmak»
+&«Genel»
+&«%100 orijinal boyuttur. Ölçek faktörleri birbirleriyle çarpılır.»
+&«Simge veritabanını kopyala»
+&«Kopya, mevcut taslağın boyutunu, renklerini ve SVG'sini içerir.»
+&«Gezinme ve araçlar»
+&«Ayarlar ve kontroller»
+&«Renk»
+&«Etkin renk»
+&«Özel simgeler»
+&«SVG simgesi oluştur»
+&«Simge adı»
+&«Boşluk içermeyen benzersiz bir ad kullanın. Harfler, sayılar, alt çizgiler (_) ve tireler (-) kullanılabilir.»
+&«Simgeyi sil»
+&«Silme işlemini onayla»
+&«Bağlantıyı kopyala»
+&«Bu simge bir çeviride kullanılıyor. Önce bağlantısını kaldırın.»
+&«Metin içindeki simgeler»
+&«Geri al»
+&«Yinele»
+&«Satır numaraları»
+&«Satır kaydırma»
+&«Seç»
+&«Kopyala»
+&«Temizle»
+&«Satır»
+&«Simge ekle»
+&«Etkin renk»
+&«İlk satır dili belirler. Satır sırasını değiştirmeden « » arasındaki metni düzenleyin. Metnin yanına veya yerine SVG simgeleri veya bağlantıları ekleyin. Bir satırda birden fazla simge ekleyebilirsiniz. %100 ölçekte, simge yüksekliği yazı tipi boyutuna eşittir. Kopyalamak için bir örneğe dokunun.»
+&«Kaydedilemedi. Veri miktarını azaltın.»
+&«Dil seçin»
+&«Renkler»
+&«Model»
+&«Kesit»
+&«Dosyadan renkler»
+&«Gölge»
+&«Kenar yumuşatma»
+&«Dosya boyutu»
+&«Biçim»
+&«Ağlar»
+&«Kenarlar»
+&«Genişlik · X»
+&«Uzunluk · Y»
+&«Yükseklik · Z»
+&«Sınır kutusu köşegeni»
+&«Geometri»
+&«Aynı koordinatlara sahip noktalar, ağ başına bir kez sayılır. Kenar sayısı, üçgen köşegenlerini içerir.»
+&«STL birimleri belirtmez. Bir birimin 1 mm'ye eşit olduğu varsayılır.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Görüntüleyici hakkında»
+&«Hesaplanıyor…»
+&«Dosya alınamadı. Cihazınıza indirin ve klasör düğmesini kullanarak açın.»
+&«Uygulama dosyaya erişim izni vermedi. Cihazınıza kaydedin ve klasörden açın.»
+&«Dosya boş. Tekrar indirin.»
+&«Biçim algılanamadı. Dosya uzantısını kontrol edin.»
+&«Model görünümü»
+&«Sahne»
+&«Kalite ve performans»
+&«Arayüz»
+&«Izgara»
+&«Bütünlük kontrolü»
+&«Bağlı parçalar»
+&«Köşeler arasındaki bağlantılara göre tek tek parçaları seçin.»
+&«Sil»
+&«Nesneyi sahneden kaldırmak ister misiniz?»
+&«Orijinal dosya değişmeden kalacaktır.»
+&«Evet»
+&«Hayır»
+&«Nesneyi döndür»
+&«Mesafe»
+&«Açı»
+&«Çoklu çizgi»
+&«Çap»
+&«Köşe»
+&«Kenar»
+&«Yüzey»
+&«Noktayı kaldır»
+&«Düzlem»
+&«En yakın ekseni yatay olarak hizalamak için eksenlere dokunun. Görünümler arasında geçiş yapmak için tekrar dokunun. Altı yönden birini seçmek için eksenlere basılı tutun. Izgara aralığı ekranda sabit kalır. Izgarayı ölçümler için kullanmayın.»
+&«Bir parçayı seçmek için üç kez dokunun. Seçimi kaldırmak için bir kez dokunun. Bütünlük kontrolü, ağın bağlantısız parçalarını ayırır. Bir parçayı silmek yalnızca sahneyi etkiler.»
+&«Kesitleri birleştirebilirsiniz. Bunları gizlemek için araca tekrar dokunun veya sıfırlamak için "Kapat"ı seçin. Bir açıyı ölçmek için, ikinci olarak tepe noktasını seçin. Bir çapı ölçmek için, çember üzerinde üç nokta seçin. ΔXYZ, her eksen boyunca farkları gösterir.»

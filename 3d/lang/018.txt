@@ -1,0 +1,132 @@
+🌐«SV»
+&«Öppna fil»
+&«Inställningar»
+&«Anpassa modell i vy»
+&«Kamera»
+&«Rotera modell 90°»
+&«Tvärsnitt»
+&«Trådram»
+&«Linjal»
+&«Objektinformation»
+&«Ikonredigerare»
+&«Anpassad översättning»
+&«Tillbaka»
+&«Spara»
+&«Standard»
+&«Kopiera databas»
+&«Ikonstorlek»
+&«Språk»
+&«Demomodell»
+&«Perspektiv»
+&«Ortografisk projektion»
+&«Isometrisk vy»
+&«Invertera»
+&«Stäng av»
+&«CAD-nätkvalitet för nya filer»
+&«Förhandsgranskningsupplösning»
+&«Snabb»
+&«Balanserad»
+&«Detaljerad»
+&«Ljus bakgrund»
+&«Kamera axlar»
+&«Kunde inte öppna filen. Kontrollera dess format och innehåll.»
+&«Öppnar…»
+&«Tryck på två punkter på ytan»
+&«Tryck på den andra punkten»
+&«Modellenheter»
+&«mm»
+&«Punkter»
+&«Polygoner (trianglar)»
+&«Ursprungliga XYZ-dimensioner»
+&«Dra med ett finger för att rotera kameran fritt. Använd två fingrar för att zooma och panorera. Dubbeltryck på en del för att fokusera på den. För att zooma in, tryck en gång, tryck sedan igen och dra nedåt. Dra uppåt för att zooma ut. Tryck på ramknappen för att få hela modellen att synas.»
+&«Kopierad»
+&«Format»
+&«Kontrollera dina inmatningar»
+&«Bakgrund»
+&«Avbryt import»
+&«Förhandsgranska»
+&«Licenser»
+&«Ett finger för att rotera · Två fingrar för att zooma och panorera»
+&«Allmänt»
+&«100 % är originalstorleken. Skalfaktorerna multipliceras med varandra.»
+&«Kopiera ikondatabas»
+&«Kopian inkluderar storlek, färger och SVG från det aktuella utkastet.»
+&«Navigering och verktyg»
+&«Inställningar och kontroller»
+&«Färg»
+&«Aktiv färg»
+&«Anpassade ikoner»
+&«Skapa SVG-ikon»
+&«Ikonnamn»
+&«Använd ett unikt namn utan mellanslag. Bokstäver, siffror, understreck (_) och bindestreck (-) är tillåtna.»
+&«Radera-ikon»
+&«Bekräfta radering»
+&«Kopiera länk»
+&«Den här ikonen används i en översättning. Ta bort länken till den först.»
+&«Ikoner i text»
+&«Ångra»
+&«Gör om»
+&«Radnummer»
+&«Radbryt rader»
+&«Markera»
+&«Kopiera»
+&«Rensa»
+&«Rad»
+&«Infoga-ikon»
+&«Aktiv färg»
+&«Den första raden anger språket. Redigera texten mellan « » utan att ändra radordningen. Infoga SVG-ikoner eller länkar bredvid texten eller på dess plats. Du kan infoga flera ikoner i rad. Vid 100 % skala är ikonhöjden lika med teckenstorleken. Tryck på ett exempel för att kopiera det.»
+&«Kunde inte spara. Minska datamängden.»
+&«Välj språk»
+&«Färger»
+&«Modell»
+&«Tvärsnitt»
+&«Färger från fil»
+&«Skugga»
+&«Antialiasing»
+&«Filstorlek»
+&«Format»
+&«Nätverk»
+&«Kanter»
+&«Bredd · X»
+&«Längd · Y»
+&«Höjd · Z»
+&«Diagonal för avgränsningsruta»
+&«Geometri»
+&«Punkter med identiska koordinater räknas en gång per nät. Kantantalet inkluderar triangeldiagonaler.»
+&«STL anger inte enheter. En enhet antas vara lika med 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Om visaren»
+&«Beräknar…»
+&«Kunde inte hämta filen. Ladda ner den till din enhet och öppna den med mappknappen.»
+&«Appen gav inte åtkomst till filen. Spara den på din enhet och öppna den från mappen.»
+&«Filen är tom. Ladda ner den igen.»
+&«Kunde inte identifiera formatet. Kontrollera filändelsen.»
+&«Modellens utseende»
+&«Scen»
+&«Kvalitet och prestanda»
+&«Gränssnitt»
+&«Rutnät»
+&«Integritetskontroll»
+&«Sammankopplade delar»
+&«Välj enskilda delar baserat på kopplingar mellan noder.»
+&«Ta bort»
+&«Ta bort objektet från scenen?»
+&«Originalfilen kommer att förbli oförändrad.»
+&«Ja»
+&«Nej»
+&«Rotera objekt»
+&«Avstånd»
+&«Vinkel»
+&«Polylinje»
+&«Diameter»
+&«Höjdpunkt»
+&«Kant»
+&«Yta»
+&«Ta bort punkt»
+&«Plan»
+&«Tryck på axlarna för att justera närmaste axel horisontellt. Tryck igen för att växla mellan vyer. Håll axlarna nedtryckta för att välja en av sex riktningar. Rutnätsavståndet förblir konstant på skärmen. Använd inte rutnätet för mätningar.»
+&«Tryck på en del tre gånger för att markera den. Tryck en gång för att avmarkera den. Integritetskontrollen separerar frånkopplade delar av nätet. Att ta bort en del påverkar bara scenen.»
+&«Du kan kombinera tvärsnitt. Tryck på verktyget igen för att dölja dem eller välj "Stäng av" för att återställa dem. För att mäta en vinkel, välj hörnets andra punkt. För att mäta en diameter, välj tre punkter på cirkeln. ΔXYZ visar skillnaderna längs varje axel.»

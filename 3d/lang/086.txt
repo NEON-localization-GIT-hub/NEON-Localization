@@ -1,0 +1,132 @@
+🌐«ID»
+&«Buka berkas»
+&«Pengaturan»
+&«Sesuaikan model dalam tampilan»
+&«Kamera»
+&«Putar model 90°»
+&«Penampang melintang»
+&«Kerangka kawat»
+&«Penggaris»
+&«Informasi objek»
+&«Editor ikon»
+&«Terjemahan khusus»
+&«Kembali»
+&«Simpan»
+&«Default»
+&«Salin basis data»
+&«Ukuran ikon»
+&«Bahasa»
+&«Model demo»
+&«Perspektif»
+&«Proyeksi ortografis»
+&«Tampilan isometrik»
+&«Balikkan»
+&«Matikan»
+&«Kualitas mesh CAD untuk berkas baru»
+&«Resolusi pratinjau»
+&«Cepat»
+&«Seimbang»
+&«Detail»
+&«Ringan latar belakang»
+&«Sumbu kamera»
+&«Tidak dapat membuka file. Periksa format dan isinya.»
+&«Membuka…»
+&«Ketuk dua titik pada permukaan»
+&«Ketuk titik kedua»
+&«Satuan model»
+&«mm»
+&«Titik»
+&«Poligon (segitiga)»
+&«Dimensi XYZ asli»
+&«Seret dengan satu jari untuk memutar kamera secara bebas. Gunakan dua jari untuk memperbesar dan menggeser. Ketuk dua kali bagian untuk memfokuskannya. Untuk memperbesar, ketuk sekali, lalu sentuh lagi dan seret ke bawah. Seret ke atas untuk memperkecil. Ketuk tombol bingkai untuk menyesuaikan seluruh model dalam tampilan.»
+&«Disalin»
+&«Format»
+&«Periksa input Anda»
+&«Latar belakang»
+&«Batalkan impor»
+&«Pratinjau»
+&«Lisensi»
+&«Satu jari untuk memutar · Dua jari untuk memperbesar dan menggeser»
+&«Umum»
+&«100% adalah ukuran asli. Faktor skala dikalikan bersama.»
+&«Salin basis data ikon»
+&«Salinan mencakup ukuran, warna, dan SVG dari draf saat ini.»
+&«Navigasi dan alat»
+&«Pengaturan dan kontrol»
+&«Warna»
+&«Warna aktif»
+&«Ikon kustom»
+&«Buat ikon SVG»
+&«Nama ikon»
+&«Gunakan nama unik tanpa spasi. Huruf, angka, garis bawah (_) dan tanda hubung (-) diperbolehkan.»
+&«Hapus ikon»
+&«Konfirmasi penghapusan»
+&«Salin tautan»
+&«Ikon ini digunakan dalam terjemahan. Hapus tautan ke ikon ini terlebih dahulu.»
+&«Ikon dalam teks»
+&«Batalkan»
+&«Ulangi»
+&«Nomor baris»
+&«Bungkus baris»
+&«Pilih»
+&«Salin»
+&«Hapus»
+&«Baris»
+&«Sisipkan ikon»
+&«Warna aktif»
+&«Baris pertama mengatur bahasa. Edit teks di antara « » tanpa mengubah urutan baris. Sisipkan ikon atau tautan SVG di samping teks atau di tempatnya. Anda dapat menyisipkan beberapa ikon dalam satu baris. Pada skala 100%, tinggi ikon sama dengan ukuran font. Ketuk contoh untuk menyalinnya.»
+&«Tidak dapat menyimpan. Kurangi jumlah data.»
+&«Pilih bahasa»
+&«Warna»
+&«Model»
+&«Penampang melintang»
+&«Warna dari file»
+&«Bayangan»
+&«Anti-aliasing»
+&«Ukuran file»
+&«Format»
+&«Jala»
+&«Tepi»
+&«Lebar · X»
+&«Panjang · Y»
+&«Tinggi · Z»
+&«Diagonal kotak pembatas»
+&«Geometri»
+&«Titik dengan koordinat identik dihitung sekali per jala. Hitungan tepi termasuk diagonal segitiga.»
+&«STL tidak menentukan satuan. Satu satuan diasumsikan sama dengan 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Tentang penampil»
+&«Menghitung…»
+&«Tidak dapat mengambil file. Unduh ke perangkat Anda dan buka menggunakan tombol folder.»
+&«Aplikasi tidak memberikan akses ke file. Simpan ke perangkat Anda dan buka dari folder.»
+&«File kosong. Unduh lagi.»
+&«Tidak dapat mendeteksi format. Periksa ekstensi file.»
+&«Tampilan model»
+&«Adegan»
+&«Kualitas dan kinerja»
+&«Antarmuka»
+&«Grid»
+&«Pemeriksaan integritas»
+&«Bagian yang terhubung»
+&«Pilih bagian individual berdasarkan koneksi antar simpul.»
+&«Hapus»
+&«Hapus objek dari adegan?»
+&«File asli akan tetap tidak berubah.»
+&«Ya»
+&«Tidak»
+&«Putar objek»
+&«Jarak»
+&«Sudut»
+&«Garis Poligon»
+&«Diameter»
+&«Titik Sudut»
+&«Tepi»
+&«Permukaan»
+&«Hapus titik»
+&«Bidang»
+&«Ketuk sumbu untuk menyelaraskan sumbu terdekat secara horizontal. Ketuk lagi untuk beralih antar tampilan. Tekan dan tahan sumbu untuk memilih salah satu dari enam arah. Jarak grid tetap konstan di layar. Jangan gunakan grid untuk pengukuran.»
+&«Ketuk bagian tiga kali untuk memilihnya. Ketuk sekali untuk membatalkan pilihan. Pemeriksaan integritas memisahkan bagian mesh yang terputus. Menghapus bagian hanya memengaruhi adegan.»
+&«Anda dapat menggabungkan penampang. Ketuk alat lagi untuk menyembunyikannya atau pilih “Matikan” untuk mengatur ulang. Untuk mengukur sudut, pilih titik sudut kedua. Untuk mengukur diameter, pilih tiga titik pada lingkaran. ΔXYZ menunjukkan perbedaan di sepanjang setiap sumbu.»

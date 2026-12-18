@@ -1,0 +1,132 @@
+🌐«LV»
+&«Atvērt failu»
+&«Iestatījumi»
+&«Pielāgot modeli skatam»
+&«Kamera»
+&«Pagriezt modeli par 90°»
+&«Šķērsgriezums»
+&«Karkass»
+&«Lineāls»
+&«Objekta informācija»
+&«Ikonu redaktors»
+&«Pielāgots tulkojums»
+&«Atpakaļ»
+&«Saglabāt»
+&«Noklusējums»
+&«Kopēt datubāzi»
+&«Ikonas izmērs»
+&«Valoda»
+&«Demonstrācijas modelis»
+&«Perspektīva»
+&«Ortogrāfiskā projekcija»
+&«Izometriskais skats»
+&«Apgriezt»
+&«Izslēgt»
+&«CAD režģa kvalitāte jauniem failiem»
+&«Priekšskatījuma izšķirtspēja»
+&«Ātrs»
+&«Līdzsvarots»
+&«Detalizēts»
+&«Gaišs fons»
+&«Kamera asis»
+&«Nevarēja atvērt failu. Pārbaudiet tā formātu un saturu.»
+&«Atver…»
+&«Pieskarieties diviem punktiem uz virsmas»
+&«Pieskarieties otrajam punktam»
+&«Modeļa mērvienības»
+&«mm»
+&«Punkti»
+&«Daudzstūri (trijstūri)»
+&«Sākotnējie XYZ izmēri»
+&«Velciet ar vienu pirkstu, lai brīvi pagrieztu kameru. Izmantojiet divus pirkstus, lai tuvinātu un pārvietotu. Veiciet dubultskārienu daļai, lai fokusētos uz to. Lai tuvinātu, pieskarieties vienreiz, pēc tam pieskarieties vēlreiz un velciet uz leju. Velciet uz augšu, lai tālinātu. Pieskarieties kadra pogai, lai visu modeli ievietotu skatā.»
+&«Nokopēts»
+&«Formāti»
+&«Pārbaudiet ievadi»
+&«Fons»
+&«Atcelt importēšanu»
+&«Priekšskatījums»
+&«Licences»
+&«Viens pirksts pagriešanai · Divi pirksti tālummaiņai un panoramēšanai»
+&«Vispārīgi»
+&«100% ir sākotnējais izmērs. Mēroga koeficienti tiek reizināti kopā.»
+&«Kopēt ikonu datubāzi»
+&«Kopijā ir iekļauts pašreizējā melnraksta izmērs, krāsas un SVG.»
+&«Navigācija un rīki»
+&«Iestatījumi un vadīklas»
+&«Krāsa»
+&«Aktīvā krāsa»
+&«Pielāgotas ikonas»
+&«Izveidot SVG ikonu»
+&«Ikonas nosaukums»
+&«Izmantojiet unikālu nosaukumu bez atstarpēm. Ir atļauti burti, cipari, pasvītras (_) un defises (-).»
+&«Dzēšanas ikona»
+&«Apstiprināt dzēšanu»
+&«Kopēt saiti»
+&«Šī ikona tiek izmantota tulkojumā. Vispirms noņemiet saiti uz to.»
+&«Ikonas tekstā»
+&«Atsaukt»
+&«Atcelt»
+&«Rindu numuri»
+&«Aplauzt rindas»
+&«Atlasīt»
+&«Kopēt»
+&«Notīrīt»
+&«Rinda»
+&«Ievietošanas ikona»
+&«Aktīvā krāsa»
+&«Pirmā rinda nosaka valodu. Rediģējiet tekstu starp « », nemainot rindu secību. Ievietojiet SVG ikonas vai saites blakus tekstam vai tā vietā. Varat ievietot vairākas ikonas rindā. 100% mērogā ikonas augstums ir vienāds ar fonta lielumu. Pieskarieties piemēram, lai to kopētu.»
+&«Nevarēja saglabāt. Samaziniet datu apjomu.»
+&«Izvēlēties valodu»
+&«Krāsas»
+&«Modelis»
+&«Šķērsgriezums»
+&«Krāsas no faila»
+&«Ēna»
+&«Antialiasing»
+&«Faila lielums»
+&«Formāts»
+&«Režģi»
+&«Malas»
+&«Platums · X»
+&«Garums · Y»
+&«Augstums · Z»
+&«Ierobežojošā lodziņa diagonāle»
+&«Ģeometrija»
+&«Punkti ar identiskām koordinātām tiek skaitīti vienu reizi katrā režģī. Malu skaitā ir iekļautas trijstūra diagonāles.»
+&«STL nenorāda mērvienības. Tiek pieņemts, ka viena vienība ir vienāda ar 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Par skatītāju»
+&«Notiek aprēķināšana…»
+&«Nevarēja izgūt failu. Lejupielādējiet to savā ierīcē un atveriet to, izmantojot mapes pogu.»
+&«Lietotne nepiešķīra piekļuvi failam. Saglabājiet to savā ierīcē un atveriet to no mapes.»
+&«Fails ir tukšs. Lejupielādējiet to vēlreiz.»
+&«Nevarēja noteikt formātu. Pārbaudiet faila paplašinājumu.»
+&«Modeļa izskats»
+&«Aina»
+&«Kvalitāte un veiktspēja»
+&«Saskarne»
+&«Režģis»
+&«Integritātes pārbaude»
+&«Savienotās daļas»
+&«Atlasiet atsevišķas daļas, pamatojoties uz savienojumiem starp virsotnēm.»
+&«Dzēst»
+&«Vai noņemt objektu no ainas?»
+&«Sākotnējais fails paliks nemainīts.»
+&«Jā»
+&«Nē»
+&«Pagriezt objektu»
+&«Attālums»
+&«Leņķis»
+&«Polilīnija»
+&«Diametrs»
+&«Virsotne»
+&«Mala»
+&«Virsma»
+&«Noņemt punktu»
+&«Plakne»
+&«Pieskarieties asīm, lai horizontāli izlīdzinātu tuvāko asi. Pieskarieties vēlreiz, lai pārslēgtos starp skatiem. Nospiediet un turiet asis, lai izvēlētos vienu no sešiem virzieniem. Režģa atstatums ekrānā paliek nemainīgs. Neizmantojiet režģi mērījumiem.»
+&«Pieskarieties detaļai trīs reizes, lai to atlasītu. Pieskarieties vienreiz, lai noņemtu atlasi. Integritātes pārbaude atdala atdalītās režģa daļas. Detaļas dzēšana ietekmē tikai ainu.»
+&«Varat apvienot šķērsgriezumus. Pieskarieties rīkam vēlreiz, lai tos paslēptu, vai izvēlieties “Izslēgt”, lai tos atiestatītu. Lai izmērītu leņķi, atlasiet virsotnes sekundi. Lai izmērītu diametru, atlasiet trīs punktus uz apļa. ΔXYZ parāda atšķirības gar katru asi.»

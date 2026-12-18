@@ -1,0 +1,132 @@
+🌐«SR-LATN»
+&«Otvori datoteku»
+&«Podešavanja»
+&«Uklopi model u prikaz»
+&«Kamera»
+&«Rotiraj model za 90°»
+&«Poprečni presek»
+&«Žičani model»
+&«Lenjir»
+&«Informacije o objektu»
+&«Uređivač ikona»
+&«Prilagođeni prevod»
+&«Nazad»
+&«Sačuvaj»
+&«Podrazumevano»
+&«Kopiraj bazu podataka»
+&«Veličina ikone»
+&«Jezik»
+&«Demo model»
+&«Perspektiva»
+&«Ortografska projekcija»
+&«Izometrijski prikaz»
+&«Invertuj»
+&«Isključi»
+&«Kvalitet CAD mreže za nove datoteke»
+&«Rezolucija pregleda»
+&«Brzo»
+&«Balansirano»
+&«Detaljno»
+&«Svetla pozadina»
+&«Kamera ose»
+&«Nije moguće otvoriti datoteku. Proverite njen format i sadržaj.»
+&«Otvaranje…»
+&«Dodirnite dve tačke na površini»
+&«Dodirnite drugu tačku»
+&«Jedinice modela»
+&«mm»
+&«Tačke»
+&«Poligoni (trouglovi)»
+&«Originalne XYZ dimenzije»
+&«Prevucite jednim prstom da biste slobodno rotirali kameru. Koristite dva prsta za zumiranje i pomeranje. Dvaput dodirnite deo da biste ga fokusirali. Da biste uvećali, dodirnite jednom, zatim ponovo dodirnite i povucite nadole. Prevucite nagore da biste umanjili. Dodirnite dugme okvira da biste uklopili ceo model u prikaz.»
+&«Kopirano»
+&«Formati»
+&«Proverite unos»
+&«Pozadina»
+&«Otkaži uvoz»
+&«Pregled»
+&«Licence»
+&«Jedan prst za rotiranje · Dva prsta za zumiranje i pomeranje»
+&«Opšte»
+&«100% je originalna veličina. Faktori skaliranja se množe.»
+&«Kopiraj bazu podataka ikona»
+&«Kopija uključuje veličinu, boje i SVG iz trenutnog nacrta.»
+&«Navigacija i alati»
+&«Podešavanja i kontrole»
+&«Boja»
+&«Aktivna boja»
+&«Prilagođene ikone»
+&«Napravi SVG ikonu»
+&«Naziv ikone»
+&«Koristite jedinstveno ime bez razmaka. Dozvoljena su slova, brojevi, donje crte (_) i crtice (-).»
+&«Ikona za brisanje»
+&«Potvrdi brisanje»
+&«Kopiraj vezu»
+&«Ova ikona se koristi u prevodu. Prvo uklonite vezu do nje.»
+&«Ikone u tekstu»
+&«Poništi»
+&«Ponovi»
+&«Brojevi redova»
+&«Prelomi redove»
+&«Izaberi»
+&«Kopiraj»
+&«Obriši»
+&«Linija»
+&«Ikona za umetanje»
+&«Aktivna boja»
+&«Prvi red podešava jezik. Uredite tekst između « » bez promene redosleda redova. Umetnite SVG ikone ili veze pored teksta ili na njegovo mesto. Možete umetnuti nekoliko ikona u nizu. Pri razmeri od 100%, visina ikone je jednaka veličini fonta. Dodirnite primer da biste ga kopirali.»
+&«Čuvanje nije uspelo. Smanjite količinu podataka.»
+&«Izaberite jezik»
+&«Boje»
+&«Model»
+&«Poprečni presek»
+&«Boje iz datoteke»
+&«Senka»
+&«Anti-alijasing»
+&«Veličina datoteke»
+&«Format»
+&«Mreže»
+&«Ivice»
+&«Širina · X»
+&«Dužina · Y»
+&«Visina · Z»
+&«Dijagonala okvira za ograničavanje»
+&«Geometrija»
+&«Tačke sa identičnim koordinatama se broje jednom po mreži. Broj ivica uključuje dijagonale trouglova.»
+&«STL ne određuje jedinice. Pretpostavlja se da je jedna jedinica jednaka 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«O pregledaču»
+&«Izračunavanje…»
+&«Nije moguće preuzeti datoteku. Preuzmite je na svoj uređaj i otvorite je pomoću dugmeta za fasciklu.»
+&«Aplikacija nije odobrila pristup datoteci. Sačuvajte je na svoj uređaj i otvorite je iz fascikle.»
+&«Datoteka je prazna. Preuzmite je ponovo.»
+&«Nije moguće detektovati format. Proverite ekstenziju datoteke.»
+&«Izgled modela»
+&«Scena»
+&«Kvalitet i performanse»
+&«Interfejs»
+&«Mreža»
+&«Provera integriteta»
+&«Povezani delovi»
+&«Izaberite pojedinačne delove na osnovu veza između čvorova.»
+&«Obriši»
+&«Ukloniti objekat iz scene?»
+&«Originalna datoteka će ostati nepromenjena.»
+&«Da»
+&«Ne»
+&«Rotiraj objekat»
+&«Rastojanje»
+&«Ugao»
+&«Polilinija»
+&«Prečnik»
+&«Teme»
+&«Ivica»
+&«Površina»
+&«Ukloni tačku»
+&«Ravan»
+&«Dodirnite ose da biste poravnali najbližu osu horizontalno. Dodirnite ponovo da biste se kretali kroz prikaze. Pritisnite i držite ose da biste izabrali jedan od šest pravaca. Razmak mreže ostaje konstantan na ekranu. Ne koristite mrežu za merenja.»
+&«Dodirnite deo tri puta da biste ga izabrali. Dodirnite jednom da biste ga opozvali. Provera integriteta razdvaja nepovezane delove mreže. Brisanje dela utiče samo na scenu.»
+&«Možete kombinovati poprečne preseke. Ponovo dodirnite alat da biste ih sakrili ili izaberite „Isključi“ da biste ih resetovali. Da biste izmerili ugao, zatim izaberite teme. Da biste izmerili prečnik, izaberite tri tačke na krugu. ΔXYZ prikazuje razlike duž svake ose.»

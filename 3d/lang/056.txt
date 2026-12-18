@@ -1,0 +1,132 @@
+🌐«UZ»
+&«Faylni ochish»
+&«Sozlamalar»
+&«Modelni ko'rinishga moslashtirish»
+&«Kamera»
+&«Modelni 90° ga aylantirish»
+&«Kesish»
+&«Simli ramka»
+&«Chizgich»
+&«Obyekt haqida ma'lumot»
+&«Belgi muharriri»
+&«Maxsus tarjima»
+&«Orqaga»
+&«Saqlash»
+&«Standart»
+&«Ma'lumotlar bazasini nusxalash»
+&«Belgi o'lchami»
+&«Til»
+&«Demo model»
+&«Perspektiva»
+&«Orfografik proyeksiya»
+&«Izometrik ko'rinish»
+&«Teskari»
+&«O'chirish»
+&«Yangi fayllar uchun CAD to'r sifati»
+&«Oldindan ko'rish aniqligi»
+&«Tez»
+&«Muvozanatli»
+&«Batafsil»
+&«Yorug'lik fon»
+&«Kamera o'qlar»
+&«Faylni ochib bo'lmadi. Uning formati va tarkibini tekshiring.»
+&«Ochilish…»
+&«Sirtdagi ikkita nuqtaga teging»
+&«Ikkinchi nuqtaga teging»
+&«Model birliklari»
+&«mm»
+&«Nuqtalar»
+&«Ko'pburchaklar (uchburchaklar)»
+&«Asl XYZ o'lchamlari»
+&«Kamerani erkin aylantirish uchun bitta barmog'ingiz bilan torting. Masshtablash va panoramalash uchun ikkita barmog'ingizdan foydalaning. Bir qismga fokuslash uchun ikki marta bosing. Masshtablash uchun bir marta bosing, keyin yana bosing va pastga torting. Masshtablash uchun yuqoriga torting. Butun modelni ko'rinishga moslashtirish uchun ramka tugmasini bosing.»
+&«Nusxalandi»
+&«Formatlar»
+&«Kiritilgan ma'lumotlarni tekshiring»
+&«Fon»
+&«Importni bekor qilish»
+&«Oldindan ko'rish»
+&«Litsenziyalar»
+&«Aylantirish uchun bitta barmoq · Masshtablash va panoramalash uchun ikkita barmoq»
+&«Umumiy»
+&«100% asl o'lcham. Masshtab omillari birgalikda ko'paytiriladi.»
+&«Belgilar bazasini nusxalash»
+&«Nusxa joriy qoralamadan o'lcham, ranglar va SVG ni o'z ichiga oladi.»
+&«Navigatsiya va vositalar»
+&«Sozlamalar va boshqaruv elementlari»
+&«Rang»
+&«Faol rang»
+&«Maxsus belgilar»
+&«SVG belgisini yaratish»
+&«Belgi nomi»
+&«Bo'shliqlarsiz noyob nomdan foydalaning. Harflar, raqamlar, pastki chiziqlar (_) va defislar (-) ga ruxsat beriladi.»
+&«O'chirish belgisi»
+&«O'chirishni tasdiqlash»
+&«Havolani nusxalash»
+&«Bu belgi tarjimada ishlatiladi. Avval unga havolani olib tashlang.»
+&«Matndagi belgilar»
+&«Bekor qilish»
+&«Qayta bajarish»
+&«Qator raqamlari»
+&«Qatorlarni o'rash»
+&«Tanlash»
+&«Nusxalash»
+&«Tozalash»
+&«Qator»
+&«Qo'shish belgisi»
+&«Faol rang»
+&«Birinchi qator tilni o'rnatadi. Matnni qator tartibini o'zgartirmasdan « » orasidagi matnni tahrirlang. SVG belgilari yoki havolalarini matn yoniga yoki uning o'rniga joylashtiring. Siz bir qatorga bir nechta belgilarni qo'shishingiz mumkin. 100% masshtabda belgi balandligi shrift o'lchamiga teng. Nusxalash uchun misolga teging.»
+&«Saqlab bo'lmadi. Ma'lumotlar miqdorini kamaytiring.»
+&«Tilni tanlang»
+&«Ranglar»
+&«Model»
+&«Kesish»
+&«Fayldan ranglar»
+&«Soya»
+&«Yumshoqlikka qarshi»
+&«Fayl hajmi»
+&«Format»
+&«Meshlar»
+&«Qirralar»
+&«Kenglik · X»
+&«Uzunlik · Y»
+&«Balandlik · Z»
+&«Chegaralash qutisi diagonali»
+&«Geometriya»
+&«Bir xil koordinatalarga ega nuqtalar har bir mesh uchun bir marta hisoblanadi. Qirralar soni uchburchak diagonallarini o'z ichiga oladi.»
+&«STL birliklarni ko'rsatmaydi. Bitta birlik 1 mm ga teng deb hisoblanadi.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Tomoshabin haqida»
+&«Hisoblanmoqda…»
+&«Faylni olib bo'lmadi. Uni qurilmangizga yuklab oling va papka tugmasi yordamida oching.»
+&«Ilova faylga kirish huquqini bermadi. Uni qurilmangizga saqlang va papkadan oching.»
+&«Fayl bo'sh. Qayta yuklab oling.»
+&«Formatni aniqlab bo'lmadi. Fayl kengaytmasini tekshiring.»
+&«Model ko'rinishi»
+&«Sahna»
+&«Sifat va ishlash»
+&«Interfeys»
+&«Panjara»
+&«Yaxlitlikni tekshirish»
+&«Bog'langan qismlar»
+&«Tepaliklar orasidagi ulanishlarga asoslangan holda alohida qismlarni tanlang.»
+&«O'chirish»
+&«Ob'ektni sahnadan olib tashlash kerakmi?»
+&«Asl fayl o'zgarishsiz qoladi.»
+&«Ha»
+&«Yo'q»
+&«Ob'ektni aylantirish»
+&«Masofa»
+&«Burchak»
+&«Ko'p chiziqli»
+&«Diametr»
+&«Tepalik»
+&«Qirra»
+&«Sirt»
+&«Nuqtani olib tashlash»
+&«Tekislik»
+&«Eng yaqin o'qni gorizontal ravishda tekislash uchun o'qlarga teging. Ko'rinishlar bo'ylab aylanish uchun yana teging. Oltita yo'nalishdan birini tanlash uchun o'qlarni bosib ushlab turing. Ekranda panjara oralig'i o'zgarmas bo'lib qoladi. O'lchovlar uchun panjaradan foydalanmang.»
+&«Qismni tanlash uchun uch marta bosing. Tanlovni bekor qilish uchun bir marta bosing. Yaxlitlikni tekshirish to'rning uzilgan qismlarini ajratadi. Qismni o'chirish faqat sahnaga ta'sir qiladi.»
+&«Siz kesimlarni birlashtirishingiz mumkin. Ularni yashirish uchun asbobga yana teging yoki ularni qayta tiklash uchun "O'chirish" ni tanlang. Burchakni o'lchash uchun tepalikning ikkinchi qismini tanlang. Diametrni o'lchash uchun aylanada uchta nuqtani tanlang. ΔXYZ har bir o'q bo'ylab farqlarni ko'rsatadi.»

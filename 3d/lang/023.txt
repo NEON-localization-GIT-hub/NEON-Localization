@@ -1,0 +1,132 @@
+🌐«NB»
+&«Åpne fil»
+&«Innstillinger»
+&«Tilpass modell i visning»
+&«Kamera»
+&«Roter modell 90°»
+&«Tverrsnitt»
+&«Trådramme»
+&«Linjal»
+&«Objektinformasjon»
+&«Ikonredigeringsprogram»
+&«Tilpasset oversettelse»
+&«Tilbake»
+&«Lagre»
+&«Standard»
+&«Kopier database»
+&«Ikonstørrelse»
+&«Språk»
+&«Demomodell»
+&«Perspektiv»
+&«Ortografisk projeksjon»
+&«Isometrisk visning»
+&«Inverter»
+&«Slå av»
+&«CAD-nettkvalitet for nye filer»
+&«Forhåndsvisningsoppløsning»
+&«Rask»
+&«Balansert»
+&«Detaljert»
+&«Lys bakgrunn»
+&«Kamera akser»
+&«Kunne ikke åpne filen. Sjekk format og innhold.»
+&«Åpner…»
+&«Trykk på to punkter på overflaten»
+&«Trykk på det andre punktet»
+&«Modellenheter»
+&«mm»
+&«Punkt»
+&«Polygoner (trekanter)»
+&«Opprinnelige XYZ-dimensjoner»
+&«Dra med én finger for å rotere kameraet fritt. Bruk to fingre til å zoome og panorere. Dobbelttrykk på en del for å fokusere på den. For å zoome inn, trykk én gang, trykk deretter igjen og dra ned. Dra opp for å zoome ut. Trykk på rammeknappen for å få hele modellen til å vises.»
+&«Kopiert»
+&«Formater»
+&«Sjekk inndataene dine»
+&«Bakgrunn»
+&«Avbryt import»
+&«Forhåndsvisning»
+&«Lisenser»
+&«Én finger for å rotere · To fingre for å zoome og panorere»
+&«Generelt»
+&«100 % er den opprinnelige størrelsen. Skaleringsfaktorene multipliseres sammen.»
+&«Kopier ikondatabase»
+&«Kopien inkluderer størrelse, farger og SVG fra gjeldende utkast.»
+&«Navigasjon og verktøy»
+&«Innstillinger og kontroller»
+&«Farge»
+&«Aktiv farge»
+&«Tilpassede ikoner»
+&«Opprett SVG-ikon»
+&«Ikonnavn»
+&«Bruk et unikt navn uten mellomrom. Bokstaver, tall, understrek (_) og bindestreker (-) er tillatt.»
+&«Slett-ikon»
+&«Bekreft sletting»
+&«Kopier lenke»
+&«Dette ikonet brukes i en oversettelse. Fjern lenken til det først.»
+&«Ikoner i tekst»
+&«Angre»
+&«Gjør om»
+&«Linjenummer»
+&«Bry linjer»
+&«Velg»
+&«Kopier»
+&«Fjern»
+&«Linje»
+&«Sett inn-ikon»
+&«Aktiv farge»
+&«Den første linjen angir språket. Rediger teksten mellom « » uten å endre linjerekkefølgen. Sett inn SVG-ikoner eller lenker ved siden av teksten eller på stedet. Du kan sette inn flere ikoner på rad. Ved 100 % skala er ikonhøyden lik skriftstørrelsen. Trykk på et eksempel for å kopiere det.»
+&«Kunne ikke lagre. Reduser datamengden.»
+&«Velg språk»
+&«Farger»
+&«Modell»
+&«Tverrsnitt»
+&«Farger fra fil»
+&«Skygge»
+&«Antialiasing»
+&«Filstørrelse»
+&«Format»
+&«Netting»
+&«Kanter»
+&«Bredde · X»
+&«Lengde · Y»
+&«Høyde · Z»
+&«Diagonal i avgrensningsboks»
+&«Geometri»
+&«Punkter med identiske koordinater telles én gang per netting. Kanttellingen inkluderer trekantdiagonaler.»
+&«STL spesifiserer ikke enheter. Én enhet antas å være lik 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Om visningsprogrammet»
+&«Beregner…»
+&«Kunne ikke hente filen. Last den ned til enheten din og åpne den med mappeknappen.»
+&«Appen ga ikke tilgang til filen. Lagre den på enheten din og åpne den fra mappen.»
+&«Filen er tom. Last den ned på nytt.»
+&«Kunne ikke finne formatet. Sjekk filtypen.»
+&«Modellutseende»
+&«Scene»
+&«Kvalitet og ytelse»
+&«Grensesnitt»
+&«Rutenett»
+&«Integritetssjekk»
+&«Tilkoblede deler»
+&«Velg individuelle deler basert på forbindelser mellom hjørner.»
+&«Slett»
+&«Fjern objektet fra scenen?»
+&«Den opprinnelige filen vil forbli uendret.»
+&«Ja»
+&«Nei»
+&«Roter objekt»
+&«Avstand»
+&«Vinkel»
+&«Polylinje»
+&«Diameter»
+&«Hjørnepunkt»
+&«Kant»
+&«Overflate»
+&«Fjern punkt»
+&«Plan»
+&«Trykk på aksene for å justere den nærmeste aksen horisontalt. Trykk igjen for å bla gjennom visninger. Trykk og hold på aksene for å velge én av seks retninger. Rutenettavstanden forblir konstant på skjermen. Ikke bruk rutenettet til målinger.»
+&«Trykk på en del tre ganger for å velge den. Trykk én gang for å oppheve merkingen. Integritetskontrollen skiller frakoblede deler av nettet. Sletting av en del påvirker bare scenen.»
+&«Du kan kombinere tverrsnitt. Trykk på verktøyet igjen for å skjule dem, eller velg «Slå av» for å tilbakestille dem. For å måle en vinkel, velg hjørnet som nummer to. For å måle en diameter, velg tre punkter på sirkelen. ΔXYZ viser forskjellene langs hver akse.»

@@ -1,0 +1,132 @@
+🌐«LB»
+&«Datei opmaachen»
+&«Astellungen»
+&«Modell an d'Vue upassen»
+&«Kamera»
+&«Modell ëm 90° dréien»
+&«Querschnitt»
+&«Drotframe»
+&«Lineal»
+&«Objetinformatiounen»
+&«Ikon-Editor»
+&«Benotzerdefinéiert Iwwersetzung»
+&«Zréck»
+&«Späicheren»
+&«Standard»
+&«Datebank kopéieren»
+&«Ikongréisst»
+&«Sprooch»
+&«Demomodell»
+&«Perspektiv»
+&«Orthographesch Projektioun»
+&«Isometresch Vue»
+&«Ëmdréinen»
+&«Ausschalten»
+&«CAD-Mesh-Qualitéit fir nei Dateien»
+&«Virschau-Opléisung»
+&«Schnell»
+&«Ausgeglach»
+&«Detailéiert»
+&«Liichten Hannergrond»
+&«Kamera Achsen»
+&«D'Datei konnt net opgemaach ginn. Format an Inhalt kontrolléieren.»
+&«Opmaachen…»
+&«Zwee Punkten op der Uewerfläch tippen»
+&«Den zweete Punkt tippen»
+&«Modelleenheeten»
+&«mm»
+&«Punkten»
+&«Polygonen (Dräiecker)»
+&«Ursprénglech XYZ-Dimensiounen»
+&«Mat engem Fanger zéien fir d'Kamera fräi ze dréinen. Benotzt zwee Fanger fir ze zoomen an ze pannen. Duebeltippt op en Deel fir drop ze fokusséieren. Fir eran ze zoomen, eemol tippen, dann nach eng Kéier tippen an no ënnen zéien. No uewen zéien fir erauszezoomen. De Kaderknäppchen tippen fir dat ganzt Modell an d'Vue ze passen.»
+&«Kopéiert»
+&«Formater»
+&«Iwwerpréift Är Input»
+&«Hannergrond»
+&«Import ofbriechen»
+&«Virschau»
+&«Lizenzen»
+&«Ee Fanger fir ze rotéieren · Zwee Fanger fir ze zoomen an ze pannen»
+&«Allgemeng»
+&«100% ass déi original Gréisst. D'Skaléierungsfaktoren ginn zesumme multiplizéiert.»
+&«Ikonendatenbank kopéieren»
+&«D'Kopie enthält d'Gréisst, d'Faarwen an den SVG aus dem aktuellen Entworf.»
+&«Navigatioun an Tools»
+&«Astellungen a Kontrollen»
+&«Faarf»
+&«Aktiv Faarf»
+&«Benotzerdefinéiert Ikonen»
+&«SVG Ikon erstellen»
+&«Ikonnumm»
+&«Benotzt en eenzegaartegen Numm ouni Leerzeechen. Buschtawen, Zuelen, Ënnersträicher (_) an Bindestrécher (-) sinn erlaabt.»
+&«Ikon läschen»
+&«Läschen confirméieren»
+&«Link kopéieren»
+&«Dëst Ikon gëtt an enger Iwwersetzung benotzt. Läscht als éischt de Link drop.»
+&«Ikonen am Text»
+&«Réckgängeg maachen»
+&«Nei maachen»
+&«Zeilennummeren»
+&«Zeilen ëmbriechen»
+&«Auswielen»
+&«Kopéieren»
+&«Läschen»
+&«Zeil»
+&«Ikon asetzen»
+&«Aktiv Faarf»
+&«Déi éischt Zeil setzt d'Sprooch. Ännert den Text tëscht « » ouni d'Zeilenreihenfolge z'änneren. Füügt SVG-Ikonen oder Linken nieft dem Text oder op senger Plaz an. Dir kënnt e puer Ikonen hannereneen asetzen. Bei enger Skala vun 100% ass d'Héicht vun der Ikon gläich wéi d'Schrëftgréisst. Tippt op e Beispill fir et ze kopéieren.»
+&«Konnt net späicheren. Reduzéiert d'Quantitéit un Daten.»
+&«Sprooch wielen»
+&«Faarwen»
+&«Modell»
+&«Querschnitt»
+&«Faarwen aus der Datei»
+&«Schied»
+&«Anti-Aliasing»
+&«Dateigréisst»
+&«Format»
+&«Meshes»
+&«Kanten»
+&«Breet · X»
+&«Längt · Y»
+&«Héicht · Z»
+&«Diagonal vun der Grenzkëscht»
+&«Geometrie»
+&«Punkte mat identesche Koordinaten ginn eemol pro Mesh gezielt. D'Kantezuel enthält Dräieckdiagonalen.»
+&«STL spezifizéiert keng Eenheeten. Eng Eenheet gëtt ugeholl als gläich 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Iwwer de Viewer»
+&«Berechnung…»
+&«D'Datei konnt net ofgeruff ginn. Luet et op Ärem Apparat erof a maacht et mat dem Dossier-Knäppchen op.»
+&«D'App huet keen Zougang zu der Datei ginn. Späichert se op Ärem Apparat a maacht se vum Dossier aus op.»
+&«D'Datei ass eidel. Luet se nach eng Kéier erof.»
+&«Konnt de Format net erkennen. Kontrolléiert d'Dateiendung.»
+&«Modellausgesinn»
+&«Szen»
+&«Qualitéit a Leeschtung»
+&«Interface»
+&«Raster»
+&«Integritéitskontroll»
+&«Verbonnen Deeler»
+&«Wielt eenzel Deeler baséiert op Verbindungen tëscht Eckpunkten.»
+&«Läschen»
+&«Den Objet aus der Szen ewechhuelen?»
+&«Déi ursprénglech Datei bleift onverännert.»
+&«Jo»
+&«Nee»
+&«Objet dréien»
+&«Distanz»
+&«Wénkel»
+&«Polylinn»
+&«Duerchmiesser»
+&«Eckpunkt»
+&«Kant»
+&«Uewerfläch»
+&«Punkt ewechhuelen»
+&«Ebene»
+&«Tippt op d'Achsen fir déi nächst Achs horizontal auszeriichten. Tippt nach eng Kéier fir duerch d'Siichten ze wiesselen. Dréckt an haalt d'Achsen fir eng vu sechs Richtungen ze wielen. Den Ofstand tëscht de Raster bleift um Bildschierm konstant. Benotzt d'Raster net fir Miessungen.»
+&«Tippt dräimol op en Deel fir en ze wielen. Tippt eemol fir en ofzewielen. D'Integritéitskontroll trennt déi net getrennt Deeler vum Mesh. D'Läschen vun engem Deel beaflosst nëmmen d'Szen.»
+&«Dir kënnt Querschnëtter kombinéieren. Tippt nach eng Kéier op den Tool fir se ze verstoppen oder wielt "Ausschalten" fir se zréckzesetzen. Fir en Wénkel ze moossen, wielt den zweeten Eckpunkt. Fir en Duerchmiesser ze moossen, wielt dräi Punkten um Krees. ΔXYZ weist d'Ënnerscheeder laanscht all Achs.»

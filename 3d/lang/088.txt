@@ -1,0 +1,132 @@
+🌐«FIL»
+&«Buksan ang file»
+&«Mga Setting»
+&«Pagkasyahin ang modelo sa view»
+&«Kamera»
+&«I-rotate ang modelo ng 90°»
+&«Cross section»
+&«Wireframe»
+&«Ruler»
+&«Impormasyon ng bagay»
+&«Editor ng icon»
+&«Pasadyang pagsasalin»
+&«Balik»
+&«I-save»
+&«Default»
+&«Kopyahin ang database»
+&«Laki ng icon»
+&«Wika»
+&«Demo model»
+&«Perspektibo»
+&«Orthographic projection»
+&«Isometric view»
+&«Baliktarin»
+&«I-off»
+&«Kalidad ng CAD mesh para sa mga bagong file»
+&«Resolusyon sa preview»
+&«Mabilis»
+&«Balanse»
+&«Detalyado»
+&«Maliwanag na background»
+&«Kamera mga palakol»
+&«Hindi mabuksan ang file. Suriin ang format at mga nilalaman nito.»
+&«Pagbubukas…»
+&«Pindutin ang dalawang punto sa ibabaw»
+&«Pindutin ang pangalawang punto»
+&«Mga yunit ng modelo»
+&«mm»
+&«Mga Punto»
+&«Mga Polygon (mga tatsulok)»
+&«Mga orihinal na sukat ng XYZ»
+&«I-drag gamit ang isang daliri upang malayang paikutin ang camera. Gumamit ng dalawang daliri upang mag-zoom at mag-pan. I-double tap ang isang bahagi upang mag-focus dito. Upang mag-zoom in, pindutin nang isang beses, pagkatapos ay pindutin muli at i-drag pababa. I-drag pataas upang mag-zoom out. Pindutin ang button ng frame upang magkasya ang buong modelo sa view.»
+&«Kinopya»
+&«Mga Format»
+&«Suriin ang iyong input»
+&«Background»
+&«Kanselahin ang pag-import»
+&«Preview»
+&«Mga Lisensya»
+&«Isang daliri para paikutin · Dalawang daliri para mag-zoom at mag-pan»
+&«Pangkalahatan»
+&«100% ang orihinal na laki. Ang mga scale factor ay pinarami nang magkasama.»
+&«Kopyahin ang database ng icon»
+&«Kasama sa kopya ang laki, mga kulay at SVG mula sa kasalukuyang draft.»
+&«Nabigasyon at mga tool»
+&«Mga setting at kontrol»
+&«Kulay»
+&«Aktibong kulay»
+&«Mga custom na icon»
+&«Gumawa ng SVG icon»
+&«Pangalan ng icon»
+&«Gumamit ng kakaibang pangalan na walang espasyo. Pinapayagan ang mga letra, numero, underscore (_) at gitling (-).»
+&«Burahin ang icon»
+&«Kumpirmahin ang pagbura»
+&«Kopyahin ang link»
+&«Ginagamit ang icon na ito sa isang pagsasalin. Alisin muna ang link dito.»
+&«Mga icon sa teksto»
+&«I-undo»
+&«Gawing muli»
+&«Mga numero ng linya»
+&«I-wrap ang mga linya»
+&«Piliin»
+&«Kopyahin»
+&«I-clear»
+&«Linya»
+&«Ipasok ang icon»
+&«Aktibong kulay»
+&«Ang unang linya ay nagtatakda ng wika. I-edit ang teksto sa pagitan ng « » nang hindi binabago ang pagkakasunud-sunod ng linya. Maglagay ng mga icon o link ng SVG sa tabi ng teksto o sa lugar nito. Maaari kang maglagay ng ilang icon nang sunud-sunod. Sa 100% na sukat, ang taas ng icon ay katumbas ng laki ng font. I-tap ang isang halimbawa upang kopyahin ito.»
+&«Hindi ma-save. Bawasan ang dami ng data.»
+&«Pumili ng wika»
+&«Mga Kulay»
+&«Modelo»
+&«Cross section»
+&«Mga Kulay mula sa file»
+&«Shadow»
+&«Anti-aliasing»
+&«Laki ng file»
+&«Format»
+&«Mga Mesh»
+&«Mga Gilid»
+&«Lapad · X»
+&«Haba · Y»
+&«Taas · Z»
+&«Diagonal ng bounding box»
+&«Geometry»
+&«Ang mga puntong may magkaparehong coordinate ay binibilang nang isang beses bawat mesh. Kasama sa bilang ng gilid ang mga diagonal ng tatsulok.»
+&«Hindi tinukoy ng STL ang mga yunit. Ang isang yunit ay ipinapalagay na katumbas ng 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Tungkol sa tumitingin»
+&«Kinakalkula…»
+&«Hindi makuha ang file. I-download ito sa iyong device at buksan ito gamit ang folder button.»
+&«Hindi binigyan ng app ng access ang file. I-save ito sa iyong device at buksan ito mula sa folder.»
+&«Walang laman ang file. I-download itong muli.»
+&«Hindi matukoy ang format. Suriin ang extension ng file.»
+&«Hitsura ng modelo»
+&«Eksena»
+&«Kalidad at pagganap»
+&«Interface»
+&«Grid»
+&«Pagsusuri ng integridad»
+&«Mga konektadong bahagi»
+&«Pumili ng mga indibidwal na bahagi batay sa mga koneksyon sa pagitan ng mga vertex.»
+&«Burahin»
+&«Alisin ang bagay mula sa eksena?»
+&«Ang orihinal na file ay mananatiling hindi magbabago.»
+&«Oo»
+&«Hindi»
+&«I-rotate ang bagay»
+&«Distansya»
+&«Anggulo»
+&«Polyline»
+&«Diametro»
+&«Vertex»
+&«Gilid»
+&«Ibabaw»
+&«Alisin ang punto»
+&«Plano»
+&«I-tap ang mga axe upang ihanay ang pinakamalapit na axis nang pahalang. I-tap muli upang i-cycle sa mga view. Pindutin nang matagal ang mga axe upang pumili ng isa sa anim na direksyon. Ang grid spacing ay nananatiling pare-pareho sa screen. Huwag gamitin ang grid para sa mga pagsukat.»
+&«I-tap ang isang bahagi nang tatlong beses upang piliin ito. I-tap nang isang beses upang alisin sa pagkakapili ito. Ang integrity check ay naghihiwalay sa mga hindi nakakonektang bahagi ng mesh. Ang pagtanggal ng isang bahagi ay nakakaapekto lamang sa eksena.»
+&«Maaari mong pagsamahin ang mga cross section. I-tap muli ang tool upang itago ang mga ito o piliin ang "I-off" upang i-reset ang mga ito. Upang sukatin ang isang anggulo, piliin ang vertex segundo. Upang sukatin ang isang diameter, pumili ng tatlong punto sa bilog. Ipinapakita ng ΔXYZ ang mga pagkakaiba sa bawat aksis.»

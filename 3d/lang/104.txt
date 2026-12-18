@@ -1,0 +1,132 @@
+🌐«MG»
+&«Sokafy ny rakitra»
+&«Fikirana»
+&«Ampifanaraho amin'ny fijery ny modely»
+&«Fakan-tsary»
+&«Ahodino 90° ny modely»
+&«Fizarana mifanapaka»
+&«Wireframe»
+&«Fitsipika fandrefesana»
+&«Fampahalalana momba ny zavatra»
+&«Tonian-dahatsoratra kisary»
+&«Fandikan-teny manokana»
+&«Miverina»
+&«Tehirizo»
+&«Default»
+&«Adikao ny angon-drakitra»
+&«Haben'ny kisary»
+&«Fiteny»
+&«Modely demo»
+&«Fijery»
+&«Fampisehoana ortografika»
+&«Fijery isometrika»
+&«Avadiho»
+&«Vonoy»
+&«Kalitao CAD mesh ho an'ny rakitra vaovao»
+&«Famahanana topimaso»
+&«Haingana»
+&«Mifandanja»
+&«Amin'ny antsipiriany»
+&«Lafiny mazava»
+&«Fakan-tsary axes»
+&«Tsy afaka nanokatra ny rakitra. Jereo ny endriny sy ny votoatiny.»
+&«Fanokafana…»
+&«Tsindrio teboka roa eo amin'ny velarana»
+&«Tsindrio ny teboka faharoa»
+&«Singa modely»
+&«mm»
+&«Teboka»
+&«Poligona (telozoro)»
+&«Refy XYZ tany am-boalohany»
+&«Tariho amin'ny rantsantanana iray mba hanodinana malalaka ny fakantsary. Ampiasao rantsantanana roa mba hanalehibe sy hanipy. Tsindrio indroa ny ampahany iray mba hifantohana aminy. Raha hanalehibe, tsindrio indray mandeha, dia tsindrio indray ary tariho midina. Tariho miakatra mba hanalehibe. Tsindrio ny bokotra frame mba hifanaraka amin'ny modely manontolo.»
+&«Nadika»
+&«Endrika»
+&«Jereo ny fampidiranao»
+&«Lahatsoratra ambadika»
+&«Hanafoana ny fanafarana»
+&«Topimaso»
+&«Fahazoan-dàlana»
+&«Rantsantanana iray hanodinana · Rantsantanana roa hanitatra sy hanindry»
+&«Ankapobeny»
+&«100% ny habe tany am-boalohany. Ampitomboina miaraka ireo anton-javatra mizana.»
+&«Adikao ny angon-drakitra kisary»
+&«Ny dika mitovy dia ahitana ny habe, ny loko ary ny SVG avy amin'ny drafitra ankehitriny.»
+&«Fitetezana sy fitaovana»
+&«Fikirana sy fanaraha-maso»
+&«Loko»
+&«Loko mavitrika»
+&«Kisary manokana»
+&«Mamorona kisary SVG»
+&«Anaran'ny kisary»
+&«Mampiasà anarana miavaka tsy misy elanelana. Azo atao ny litera, isa, tsipika ambany (_) ary tsipika ambany (-).»
+&«Famafana kisary»
+&«Hamafiso ny famafana»
+&«Adikao ny rohy»
+&«Ampiasaina amin'ny fandikan-teny ity kisary ity. Esory aloha ny rohy mankany aminy.»
+&«Kisary ao anaty lahatsoratra»
+&«Fanafoanana»
+&«Avereno»
+&«Laharana andalana»
+&«Fonosy ny andalana»
+&«Safidio»
+&«Adikao»
+&«Fafao»
+&«Andalana»
+&«Ampidiro kisary»
+&«Loko mavitrika»
+&«Ny andalana voalohany no mamaritra ny fiteny. Amboary ny lahatsoratra eo anelanelan'ny « » tsy manova ny filaharan'ny andalana. Ampidiro kisary na rohy SVG eo akaikin'ny lahatsoratra na eo amin'ny toerany. Azonao atao ny mampiditra kisary maromaro mifanesy. Amin'ny ambaratonga 100%, ny haavon'ny kisary dia mitovy amin'ny haben'ny endri-tsoratra. Tsindrio ohatra iray mba handikana azy.»
+&«Tsy afaka nitahiry. Ahena ny habetsaky ny angona.»
+&«Misafidiana fiteny»
+&«Loko»
+&«Modely»
+&«Fizarana mifanapaka»
+&«Loko avy amin'ny rakitra»
+&«Aloka»
+&«Anti-aliasing»
+&«Haben'ny rakitra»
+&«Endrika»
+&«Meshes»
+&«Sisiny»
+&«Sakany · X»
+&«Lava · Y»
+&«Haavo · Z»
+&«Diagonal boaty sisintany»
+&«Jeometrika»
+&«Isaina indray mandeha isaky ny mesh ny teboka mitovy koordinate. Tafiditra ao anatin'ny isan'ny sisiny ny diagonal telozoro.»
+&«Tsy mamaritra singa ny STL. Heverina ho mitovy amin'ny 1 mm ny singa iray.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Momba ny mpijery»
+&«Mikajy…»
+&«Tsy afaka naka ny rakitra. Ampidino ao amin'ny fitaovanao izany ary sokafy amin'ny alàlan'ny bokotra fampirimana.»
+&«Tsy nanome alalana hidirana amin'ny rakitra ny fampiharana. Tehirizo ao amin'ny fitaovanao izany ary sokafy avy amin'ny fampirimana.»
+&«Foana ny rakitra. Ampidino indray.»
+&«Tsy nahita ny endrika. Jereo ny fanitarana rakitra.»
+&«Endriky ny modely»
+&«Seho»
+&«Kalitao sy fahombiazana»
+&«Interface»
+&«Grid»
+&«Fanamarinana ny fahamarinan-toerana»
+&«Ireo singa mifandray»
+&«Misafidiana singa tsirairay mifototra amin'ny fifandraisana misy eo amin'ny tendrony.»
+&«Fafao»
+&«Esory amin'ny sehatra ve ilay zavatra?»
+&«Tsy hiova ny rakitra tany am-boalohany.»
+&«Eny»
+&«Tsia»
+&«Ahodino ny zavatra»
+&«Halavirana»
+&«Zoro»
+&«Polyline»
+&«Savaivony»
+&«Vertex»
+&«Sisiny»
+&«Velaran-tany»
+&«Esory ny teboka»
+&«Velarana fisaka»
+&«Tsindrio ny axes mba hampifanaraka mitsivalana ny axe akaiky indrindra. Tsindrio indray mba hivezivezy amin'ny fomba fijery. Tsindrio ary hazòny ny axes mba hisafidianana iray amin'ireo lalana enina. Mijanona ho tsy miova eo amin'ny efijery ny elanelan'ny grid. Aza ampiasaina amin'ny fandrefesana ny grid.»
+&«Tsindrio intelo ny ampahany iray mba hisafidianana azy. Tsindrio indray mandeha mba hanafoanana ny fisafidianana azy. Ny fanamarinana ny fahamarinan-toerana dia manasaraka ny ampahany tsy misaraka amin'ny mesh. Ny famafana ampahany iray dia misy fiantraikany amin'ny sehatra ihany.»
+&«Azonao atao ny mampiaraka ny fizarana. Tsindrio indray ny fitaovana mba hanafenana azy ireo na safidio ny "Vonoy" mba hamerenana azy ireo. Raha handrefesana zoro, safidio ny vertex faharoa. Raha handrefesana savaivony, safidio ny teboka telo eo amin'ny faribolana. Ny ΔXYZ dia mampiseho ny fahasamihafana eo amin'ny axe tsirairay.»

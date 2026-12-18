@@ -1,0 +1,132 @@
+🌐«HU»
+&«Fájl megnyitása»
+&«Beállítások»
+&«Modell illesztése a nézetbe»
+&«Kamera»
+&«Modell elforgatása 90°-kal»
+&«Keresztmetszet»
+&«Drótváz»
+&«Vonalzó»
+&«Objektuminformációk»
+&«Ikonszerkesztő»
+&«Egyéni fordítás»
+&«Vissza»
+&«Mentés»
+&«Alapértelmezett»
+&«Adatbázis másolása»
+&«Ikonméret»
+&«Nyelv»
+&«Demó modell»
+&«Perspektíva»
+&«Ortografikus vetítés»
+&«Izometrikus nézet»
+&«Invertálás»
+&«Kikapcsolás»
+&«CAD hálóminőség új fájlokhoz»
+&«Előnézeti felbontás»
+&«Gyors»
+&«Kiegyensúlyozott»
+&«Részletes»
+&«Világos háttér»
+&«Kamera tengelyek»
+&«Nem sikerült megnyitni a fájlt. Ellenőrizze a formátumát és a tartalmát.»
+&«Megnyitás…»
+&«Koppintson két pontra a felületen»
+&«Koppintson a második pontra»
+&«Modell mértékegységei»
+&«mm»
+&«Pontok»
+&«Sokszögek (háromszögek)»
+&«Eredeti XYZ méretek»
+&«Húzza az ujját egy ujjával a kamera szabad forgatásához. Nagyításhoz és pásztázáshoz két ujjal koppintson. Koppintson duplán egy részre a fókuszáláshoz. Nagyításhoz koppintson egyszer, majd érintse meg újra, és húzza lefelé. Húzza felfelé a kicsinyítéshez. Koppintson a keret gombra a teljes modell nézetbe igazításához.»
+&«Másolva»
+&«Formátumok»
+&«Bevitel ellenőrzése»
+&«Háttér»
+&«Importálás visszavonása»
+&«Előnézet»
+&«Licencek»
+&«Egy ujjal forgatható · Két ujjal nagyítható és mozgatható»
+&«Általános»
+&«A 100% az eredeti méret. A méretezési tényezők összeszorzódnak.»
+&«Ikonadatbázis másolása»
+&«A másolat tartalmazza az aktuális vázlat méretét, színeit és SVG-jét.»
+&«Navigáció és eszközök»
+&«Beállítások és vezérlők»
+&«Szín»
+&«Aktív szín»
+&«Egyéni ikonok»
+&«SVG ikon létrehozása»
+&«Ikon neve»
+&«Használjon egyedi nevet szóközök nélkül. Betűk, számok, aláhúzásjelek (_) és kötőjelek (-) megengedettek.»
+&«Törlés ikon»
+&«Törlés megerősítése»
+&«Link másolása»
+&«Ez az ikon fordításban használatos. Először távolítsa el a hozzá tartozó linket.»
+&«Ikonok a szövegben»
+&«Visszavonás»
+&«Újra»
+&«Sorszámozás»
+&«Sortörés»
+&«Kijelölés»
+&«Másolás»
+&«Törlés»
+&«Sor»
+&«Beszúrás ikon»
+&«Aktív szín»
+&«Az első sor állítja be a nyelvet. Szerkessze a « » közötti szöveget a sorrend megváltoztatása nélkül. Szúrjon be SVG ikonokat vagy linkeket a szöveg mellé vagy a helyére. Több ikont is beszúrhat egymásba. 100%-os méretezésnél az ikon magassága megegyezik a betűmérettel. Koppintson egy példára a másoláshoz.»
+&«Nem sikerült menteni. Csökkentse az adatmennyiséget.»
+&«Nyelv kiválasztása»
+&«Színek»
+&«Modell»
+&«Keresztmetszet»
+&«Színek fájlból»
+&«Árnyék»
+&«Élsimítás»
+&«Fájlméret»
+&«Formátum»
+&«Hálók»
+&«Élek»
+&«Szélesség · X»
+&«Hossz · Y»
+&«Magasság · Z»
+&«Határolókeret átlója»
+&«Geometria»
+&«Az azonos koordinátájú pontokat hálónként egyszer számolja a rendszer. Az élek száma magában foglalja a háromszögátlókat is.»
+&«Az STL nem ad meg mértékegységeket. Egy egység 1 mm-nek felel meg.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«A megjelenítőről»
+&«Számítás…»
+&«A fájl nem kérhető le. Töltsd le az eszközödre, és nyisd meg a mappa gombbal.»
+&«Az alkalmazás nem adott hozzáférést a fájlhoz. Mentsd el az eszközödre, és nyisd meg a mappából.»
+&«A fájl üres. Töltsd le újra.»
+&«Nem sikerült felismerni a formátumot. Ellenőrizd a fájlkiterjesztést.»
+&«Modell megjelenése»
+&«Jelenet»
+&«Minőség és teljesítmény»
+&«Felület»
+&«Rács»
+&«Integritásellenőrzés»
+&«Összekötött alkatrészek»
+&«Válassz ki egyes alkatrészeket a csúcspontok közötti kapcsolatok alapján.»
+&«Törlés»
+&«Eltávolítja az objektumot a jelenetből?»
+&«Az eredeti fájl változatlan marad.»
+&«Igen»
+&«Nem»
+&«Objektum elforgatása»
+&«Távolság»
+&«Szög»
+&«Vonallánc»
+&«Átmérő»
+&«Csúcspont»
+&«Él»
+&«Felület»
+&«Pont eltávolítása»
+&«Sík»
+&«Koppintson a tengelyekre a legközelebbi tengely vízszintes igazításához. Koppintson újra a nézetek közötti váltáshoz. Nyomja meg és tartsa lenyomva a tengelyeket a hat irány egyikének kiválasztásához. A rács távolsága állandó marad a képernyőn. Ne használja a rácsot mérésekhez.»
+&«Koppintson háromszor egy alkatrészre a kiválasztásához. Koppintson egyszer a kijelölés megszüntetéséhez. Az integritási ellenőrzés elválasztja a háló nem kapcsolódó részeit. Egy alkatrész törlése csak a jelenetet érinti.»
+&«Keresztmetszeteket kombinálhat. Koppintson ismét az eszközre az elrejtésükhöz, vagy válassza a „Kikapcsolás” lehetőséget a visszaállításukhoz. Szög méréséhez válassza ki a csúcspontot. Átmérő méréséhez válasszon ki három pontot a körön. A ΔXYZ az egyes tengelyek mentén mutat különbségeket.»

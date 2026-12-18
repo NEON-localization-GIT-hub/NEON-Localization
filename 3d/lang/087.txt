@@ -1,0 +1,132 @@
+🌐«MS»
+&«Buka fail»
+&«Tetapan»
+&«Padankan model dalam paparan»
+&«Kamera»
+&«Putar model sebanyak 90°»
+&«Keratan rentas»
+&«Bingkai dawai»
+&«Pembaris»
+&«Maklumat objek»
+&«Editor ikon»
+&«Terjemahan tersuai»
+&«Kembali»
+&«Simpan»
+&«Lalai»
+&«Salin pangkalan data»
+&«Saiz ikon»
+&«Bahasa»
+&«Model demo»
+&«Perspektif»
+&«Unjuran ortografik»
+&«Paparan isometrik»
+&«Songsangkan»
+&«Matikan»
+&«Kualiti jaringan CAD untuk fail baharu»
+&«Resolusi pratonton»
+&«Pantas»
+&«Seimbang»
+&«Terperinci»
+&«Latar belakang cahaya»
+&«Kamera paksi»
+&«Tidak dapat membuka fail. Semak format dan kandungannya.»
+&«Membuka…»
+&«Ketik dua titik pada permukaan»
+&«Ketik titik kedua»
+&«Unit model»
+&«mm»
+&«Titik»
+&«Poligon (segi tiga)»
+&«Dimensi XYZ asal»
+&«Seret dengan satu jari untuk memutarkan kamera dengan bebas. Gunakan dua jari untuk zum dan pan. Ketik dua kali bahagian untuk memfokuskannya. Untuk zum masuk, ketik sekali, kemudian sentuh sekali lagi dan seret ke bawah. Seret ke atas untuk zum keluar. Ketik butang bingkai untuk memuatkan keseluruhan model dalam paparan.»
+&«Disalin»
+&«Format»
+&«Semak input anda»
+&«Latar Belakang»
+&«Batalkan import»
+&«Pratonton»
+&«Lesen»
+&«Satu jari untuk memutar · Dua jari untuk zum dan pan»
+&«Umum»
+&«100% ialah saiz asal. Faktor skala didarabkan bersama.»
+&«Pangkalan data ikon salin»
+&«Salinan termasuk saiz, warna dan SVG daripada draf semasa.»
+&«Navigasi dan alatan»
+&«Tetapan dan kawalan»
+&«Warna»
+&«Warna aktif»
+&«Ikon tersuai»
+&«Cipta ikon SVG»
+&«Nama ikon»
+&«Gunakan nama unik tanpa jarak. Huruf, nombor, garis bawah (_) dan tanda sempang (-) dibenarkan.»
+&«Padam ikon»
+&«Sahkan pemadaman»
+&«Salin pautan»
+&«Ikon ini digunakan dalam terjemahan. Alih keluar pautan kepadanya terlebih dahulu.»
+&«Ikon dalam teks»
+&«Buat asal»
+&«Buat semula»
+&«Nombor baris»
+&«Balut baris»
+&«Pilih»
+&«Salin»
+&«Kosongkan»
+&«Baris»
+&«Sisip ikon»
+&«Warna aktif»
+&«Baris pertama menetapkan bahasa. Edit teks antara « » tanpa mengubah susunan baris. Sisip ikon atau pautan SVG di sebelah teks atau di tempatnya. Anda boleh memasukkan beberapa ikon dalam satu baris. Pada skala 100%, ketinggian ikon sama dengan saiz fon. Ketik contoh untuk menyalinnya.»
+&«Tidak dapat menyimpan. Kurangkan jumlah data.»
+&«Pilih bahasa»
+&«Warna»
+&«Model»
+&«Keratan rentas»
+&«Warna daripada fail»
+&«Bayang»
+&«Anti-aliasing»
+&«Saiz fail»
+&«Format»
+&«Jejaring»
+&«Tepi»
+&«Lebar · X»
+&«Panjang · Y»
+&«Tinggi · Z»
+&«Pepenjuru kotak sempadan»
+&«Geometri»
+&«Titik dengan koordinat yang sama dikira sekali setiap jejaring. Kiraan tepi termasuk pepenjuru segi tiga.»
+&«STL tidak menyatakan unit. Satu unit diandaikan bersamaan dengan 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Perihal pemapar»
+&«Mengira…»
+&«Tidak dapat mendapatkan semula fail. Muat turunnya ke peranti anda dan bukanya menggunakan butang folder.»
+&«Aplikasi tidak memberikan akses kepada fail tersebut. Simpannya ke peranti anda dan bukanya dari folder.»
+&«Fail kosong. Muat turunnya sekali lagi.»
+&«Tidak dapat mengesan format. Semak sambungan fail.»
+&«Rupa model»
+&«Pemandangan»
+&«Kualiti dan prestasi»
+&«Antara Muka»
+&«Grid»
+&«Semakan integriti»
+&«Bahagian yang disambungkan»
+&«Pilih bahagian individu berdasarkan sambungan antara bucu.»
+&«Padam»
+&«Alih keluar objek dari pemandangan?»
+&«Fail asal akan kekal tidak berubah.»
+&«Ya»
+&«Tidak»
+&«Putar objek»
+&«Jarak»
+&«Sudut»
+&«Poligaris»
+&«Diameter»
+&«Bucu»
+&«Tepi»
+&«Permukaan»
+&«Alih keluar titik»
+&«Satah»
+&«Ketik paksi untuk menyelaraskan paksi terdekat secara mendatar. Ketik sekali lagi untuk mengitar semula paparan. Tekan dan tahan paksi untuk memilih salah satu daripada enam arah. Jarak grid kekal malar pada skrin. Jangan gunakan grid untuk pengukuran.»
+&«Ketik bahagian tiga kali untuk memilihnya. Ketik sekali untuk menyahpilihnya. Pemeriksaan integriti memisahkan bahagian jaringan yang terputus sambungan. Memadamkan bahagian hanya menjejaskan pemandangan.»
+&«Anda boleh menggabungkan keratan rentas. Ketik alat sekali lagi untuk menyembunyikannya atau pilih “Matikan” untuk menetapkan semula. Untuk mengukur sudut, pilih bucu kedua. Untuk mengukur diameter, pilih tiga titik pada bulatan. ΔXYZ menunjukkan perbezaan di sepanjang setiap paksi.»

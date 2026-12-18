@@ -1,0 +1,132 @@
+🌐«LT»
+&«Atidaryti failą»
+&«Nustatymai»
+&«Pritaikyti modelį rodinyje»
+&«Kamera»
+&«Pasukti modelį 90°»
+&«Skerspjūvis»
+&«Vielinis karkasas»
+&«Liniuotė»
+&«Objekto informacija»
+&«Piktogramų redaktorius»
+&«Pasirinktinis vertimas»
+&«Atgal»
+&«Išsaugoti»
+&«Numatytasis»
+&«Kopijuoti duomenų bazę»
+&«Piktogramų dydis»
+&«Kalba»
+&«Demonstracinis modelis»
+&«Perspektyva»
+&«Ortografinė projekcija»
+&«Izometrinis vaizdas»
+&«Apversti»
+&«Išjungti»
+&«CAD tinklelio kokybė naujiems failams»
+&«Peržiūros raiška»
+&«Greitas»
+&«Subalansuotas»
+&«Detalus»
+&«Šviesus fonas»
+&«Kamera ašys»
+&«Nepavyko atidaryti failo. Patikrinkite jo formatą ir turinį.»
+&«Atidaroma…»
+&«Palieskite du taškus paviršiuje»
+&«Palieskite antrą tašką»
+&«Modelio vienetai»
+&«mm»
+&«Taškai»
+&«Daugiakampiai (trikampiai)»
+&«Originalūs XYZ matmenys»
+&«Vilkite vienu pirštu, kad laisvai pasuktumėte kamerą. Naudokite du pirštus, kad priartintumėte ir judintumėte panoramą. Dukart palieskite dalį, kad ją sufokusuotumėte. Norėdami priartinti, palieskite vieną kartą, tada palieskite dar kartą ir vilkite žemyn. Vilkite aukštyn, kad atitolintumėte. Palieskite kadro mygtuką, kad visas modelis tilptų rodinyje.»
+&«Nukopijuota»
+&«Formatai»
+&«Patikrinkite įvestį»
+&«Fonas»
+&«Atšaukti importavimą»
+&«Peržiūra»
+&«Licencijos»
+&«Vienas pirštas pasukimui · Du pirštai priartinimui ir panoraminimui»
+&«Bendra»
+&«100 % yra originalus dydis. Mastelio koeficientai dauginami.»
+&«Kopijuoti piktogramų duomenų bazę»
+&«Kopijoje yra dydis, spalvos ir SVG iš dabartinio juodraščio.»
+&«Navigacija ir įrankiai»
+&«Nustatymai ir valdikliai»
+&«Spalva»
+&«Aktyvi spalva»
+&«Pasirinktinės piktogramos»
+&«Sukurti SVG piktogramą»
+&«Piktogramos pavadinimas»
+&«Naudokite unikalų pavadinimą be tarpų. Leidžiami raidės, skaičiai, pabraukimai (_) ir brūkšneliai (-).»
+&«Ištrynimo piktograma»
+&«Patvirtinti ištrynimą»
+&«Kopijuoti nuorodą»
+&«Ši piktograma naudojama vertime. Pirmiausia pašalinkite nuorodą į ją.»
+&«Piktogramos tekste»
+&«Atšaukti»
+&«Atlikti iš naujo»
+&«Eilučių numeriai»
+&«Perkelti eilutes»
+&«Pasirinkti»
+&«Kopijuoti»
+&«Išvalyti»
+&«Eilutė»
+&«Įterpimo piktograma»
+&«Aktyvi spalva»
+&«Pirmoji eilutė nustato kalbą. Redaguokite tekstą tarp « » nekeisdami eilučių tvarkos. Įterpkite SVG piktogramas arba nuorodas šalia teksto arba jo vietoje. Galite įterpti kelias piktogramas iš eilės. Esant 100 % masteliui, piktogramos aukštis lygus šrifto dydžiui. Palieskite pavyzdį, kad jį nukopijuotumėte.»
+&«Nepavyko išsaugoti. Sumažinkite duomenų kiekį.»
+&«Pasirinkite kalbą»
+&«Spalvos»
+&«Modelis»
+&«Skerspjūvis»
+&«Spalvos iš failo»
+&«Šešėlis»
+&«Antialiasingas»
+&«Failo dydis»
+&«Formatas»
+&«Tinkleliai»
+&«Briaunos»
+&«Plotis · X»
+&«Ilgis · Y»
+&«Aukštis · Z»
+&«Ribojamosios dėžės įstrižainė»
+&«Geometrija»
+&«Taškai su vienodomis koordinatėmis skaičiuojami vieną kartą kiekviename tinkle. Briaunų skaičius apima ir trikampių įstrižaines.»
+&«STL nenurodo vienetų. Vienas vienetas laikomas lygiu 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Apie peržiūros programą»
+&«Skaičiuojama…»
+&«Nepavyko gauti failo. Atsisiųskite jį į savo įrenginį ir atidarykite naudodami aplanko mygtuką.»
+&«Programa nesuteikė prieigos prie failo. Išsaugokite jį savo įrenginyje ir atidarykite iš aplanko.»
+&«Failas tuščias. Atsisiųskite jį dar kartą.»
+&«Nepavyko aptikti formato. Patikrinkite failo plėtinį.»
+&«Modelio išvaizda»
+&«Scenos vaizdas»
+&«Kokybė ir našumas»
+&«Sąsaja»
+&«Tinklelis»
+&«Vientisumo patikrinimas»
+&«Sujungtos dalys»
+&«Pasirinkite atskiras dalis pagal ryšius tarp viršūnių.»
+&«Ištrinti»
+&«Pašalinti objektą iš scenos?»
+&«Originalus failas liks nepakitęs.»
+&«Taip»
+&«Ne»
+&«Pasukti objektą»
+&«Atstumas»
+&«Kampas»
+&«Polilinija»
+&«Skersmuo»
+&«Viršūnė»
+&«Briauna»
+&«Paviršius»
+&«Pašalinti tašką»
+&«Plokštuma»
+&«Palieskite ašis, kad artimiausią ašį sulygiuotumėte horizontaliai. Palieskite dar kartą, kad perjungtumėte rodinius. Paspauskite ir palaikykite ašis, kad pasirinktumėte vieną iš šešių krypčių. Tinklelio tarpai ekrane išlieka pastovūs. Nenaudokite tinklelio matavimams.»
+&«Palieskite dalį tris kartus, kad ją pasirinktumėte. Palieskite vieną kartą, kad ją panaikintumėte. Vientisumo patikra atskiria nesujungtas tinklelio dalis. Dalies ištrynimas paveikia tik sceną.»
+&«Galite sujungti skerspjūvius. Palieskite įrankį dar kartą, kad juos paslėptumėte, arba pasirinkite „Išjungti“, kad juos nustatytumėte iš naujo. Norėdami išmatuoti kampą, pasirinkite viršūnę sekundės dalimi. Norėdami išmatuoti skersmenį, pasirinkite tris taškus apskritime. ΔXYZ rodo skirtumus išilgai kiekvienos ašies.»

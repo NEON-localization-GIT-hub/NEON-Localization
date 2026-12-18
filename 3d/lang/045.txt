@@ -1,0 +1,132 @@
+🌐«GD»
+&«Fosgail faidhle»
+&«Roghainnean»
+&«Cuir modail san t-sealladh»
+&«Camara»
+&«Cuairtich modail 90°»
+&«Earrann-tarsainn»
+&«Frèam-uèir»
+&«Rùilear»
+&«Fiosrachadh mu nì»
+&«Deasaiche ìomhaighean»
+&«Eadar-theangachadh gnàthaichte»
+&«Air ais»
+&«Sàbhail»
+&«Bun-roghainn»
+&«Dèan lethbhreac den stòr-dàta»
+&«Meud ìomhaigh»
+&«Cànan»
+&«Modail taisbeanaidh»
+&«Sealladh»
+&«Ro-mheasadh ortagrafach»
+&«Sealladh isometric»
+&«Bun-thionndaidh»
+&«Cuir dheth»
+&«Càileachd mogaill CAD airson faidhlichean ùra»
+&«Rùn ro-shealladh»
+&«Luath»
+&«Cothromach»
+&«Mion-fhiosrachaidh»
+&«Cùl-raon soilleir»
+&«Camara aisealan»
+&«Cha b’ urrainnear am faidhle fhosgladh. Thoir sùil air a chruth agus a shusbaint.»
+&«A’ fosgladh…»
+&«Tap air dà phuing air an uachdar»
+&«Tap air an dàrna puing»
+&«Aonadan modail»
+&«mm»
+&«Puingean»
+&«Poileagan (triantan)»
+&«Meudan XYZ tùsail»
+&«Slaod le aon mheur gus an camara a thionndadh gu saor. Cleachd dà mheur gus gluasad agus gluasad gu pana. Tap dà uair air pàirt gus fòcas a chuir air. Gus gluasad a-steach, tap aon uair, an uairsin suathadh a-rithist agus slaod sìos. Slaod suas gus gluasad a-mach. Tap air a’ phutan frèam gus am modail gu lèir a chur san t-sealladh.»
+&«Air a chopaigeadh»
+&«Cruthan»
+&«Thoir sùil air an cuir-a-steach agad»
+&«Cùl-fhiosrachadh»
+&«Sguir dheth in-mhalairt»
+&«Ro-shealladh»
+&«Ceadan»
+&«Aon mheur airson rothladh · Dà mheur airson zoom agus pan»
+&«Coitcheann»
+&«Is e 100% am meud tùsail. Tha na factaran sgèile air an iomadachadh còmhla.»
+&«Dèan lethbhreac de stòr-dàta ìomhaighean»
+&«Tha am meud, na dathan agus SVG bhon dreachd làithreach anns an lethbhreac.»
+&«Seòladh agus innealan»
+&«Roghainnean agus smachdan»
+&«Dath»
+&«Dath gnìomhach»
+&«Ìomhaighean gnàthaichte»
+&«Cruthaich ìomhaigh SVG»
+&«Ainm ìomhaigh»
+&«Cleachd ainm sònraichte gun àiteachan. Tha litrichean, àireamhan, fo-loidhnichean (_) agus ceanglaichean (-) ceadaichte.»
+&«Ìomhaigh sguabaidh às»
+&«Dearbhaich an sguabadh às»
+&«Dèan lethbhreac den cheangal»
+&«Tha an ìomhaigh seo air a chleachdadh ann an eadar-theangachadh. Thoir air falbh an ceangal thuige an toiseach.»
+&«Ìomhaighean ann an teacsa»
+&«Neo-dhèan»
+&«Ath-dhèan»
+&«Àireamhan loidhne»
+&«Paisg loidhnichean»
+&«Tagh»
+&«Dèan lethbhreac»
+&«Glan»
+&«Loidhne»
+&«Cuir a-steach ìomhaigh»
+&«Dath gnìomhach»
+&«Bidh a’ chiad loidhne a’ suidheachadh a’ chànain. Deasaich an teacsa eadar « » gun òrdugh nan loidhnichean atharrachadh. Cuir a-steach ìomhaighean no ceanglaichean SVG ri taobh an teacsa no na àite. Faodaidh tu grunn ìomhaighean a chuir a-steach ann an sreath. Aig sgèile 100%, tha àirde na h-ìomhaigh co-ionann ri meud a’ chruth-clò. Tap air eisimpleir gus a chopaigeadh.»
+&«Cha b’ urrainnear a shàbhaladh. Lùghdaich meud an dàta.»
+&«Tagh cànan»
+&«Dathan»
+&«Modail»
+&«Earrann-tarsainn»
+&«Dathan bhon fhaidhle»
+&«Sgàil»
+&«Anti-aliasing»
+&«Meud faidhle»
+&«Cruth»
+&«Mogaill»
+&«Oirean»
+&«Leud · X»
+&«Fad · Y»
+&«Àirde · Z»
+&«Trastan bogsa crìche»
+&«Geoimeatraidh»
+&«Tha puingean le co-chomharran co-ionann air an cunntadh aon uair gach mogal. Tha cunntadh nan oirean a’ toirt a-steach trastainnean triantan.»
+&«Chan eil STL a’ sònrachadh aonadan. Thathas a’ gabhail ris gu bheil aon aonad co-ionann ri 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Mu dheidhinn an neach-amhairc»
+&«A’ tomhas…»
+&«Cha b’ urrainnear am faidhle fhaighinn air ais. Luchdaich sìos e chun inneal agad agus fosgail e le bhith a’ cleachdadh a’ phutan pasgan.»
+&«Cha tug an aplacaid cothrom air an fhaidhle. Sàbhail e chun inneal agad agus fosgail e bhon phasgan.»
+&«Tha am faidhle falamh. Luchdaich sìos e a-rithist.»
+&«Cha b’ urrainnear an cruth a lorg. Thoir sùil air leudachadh an fhaidhle.»
+&«Coltas a’ mhodail»
+&«Sealladh»
+&«Càileachd agus coileanadh»
+&«Eadar-aghaidh»
+&«Griod»
+&«Sgrùdadh ionracais»
+&«Pàirtean ceangailte»
+&«Tagh pàirtean fa leth stèidhichte air ceanglaichean eadar mullaichean.»
+&«Sguab às»
+&«An nì a thoirt air falbh bhon t-sealladh?»
+&«Fuirichidh am faidhle tùsail gun atharrachadh.»
+&«Tha»
+&«Chan eil»
+&«Cuairtich nì»
+&«Astar»
+&«Ceàrn»
+&«Poile-loidhne»
+&«Trast-thomhas»
+&«Cnoc-mhullaich»
+&«Oir»
+&«Uachdar»
+&«Thoir air falbh puing»
+&«Plèana»
+&«Tap air na h-aisealan gus an ais as fhaisge a cho-thaobhadh gu còmhnard. Tap a-rithist gus rothaireachd tro sheallaidhean. Brùth is cum na h-aisealan gus aon de shia stiùiridhean a thaghadh. Bidh eadar-ama a’ ghriod a’ fuireach seasmhach air an sgrion. Na cleachd a’ ghriod airson tomhasan.»
+&«Tap air pàirt trì tursan gus a thaghadh. Tap aon uair gus a dhì-thaghadh. Bidh an sgrùdadh ionracais a’ sgaradh phàirtean neo-cheangailte den mhogal. Chan eil buaidh aig cuir às do phàirt ach air an t-sealladh.»
+&«Faodaidh tu earrannan-tarsainn a chur còmhla. Tap air an inneal a-rithist gus an fhalach no tagh “Cuir dheth” gus an ath-shuidheachadh. Gus ceàrn a thomhas, tagh an dàrna cnoc-mhullaich. Gus trast-thomhas a thomhas, tagh trì puingean air a’ chearcall. Tha ΔXYZ a’ sealltainn nan eadar-dhealachaidhean air gach ais.»

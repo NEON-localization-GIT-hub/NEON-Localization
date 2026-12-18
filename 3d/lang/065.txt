@@ -1,0 +1,132 @@
+🌐«KU»
+&«Pelê veke»
+&«Mîheng»
+&«Modelê li gorî dîtinê bicîh bike»
+&«Kamera»
+&«Modelê bi 90° bizivirîne»
+&«Beşa xaçerêyî»
+&«Çarçoveya têl»
+&«Rastkêş»
+&«Agahiyên objeyê»
+&«Edîtorê îkonan»
+&«Wergera xwerû»
+&«Paşve»
+&«Tomar bike»
+&«Xwerû»
+&«Databasê kopî bike»
+&«Mezinahiya îkonê»
+&«Ziman»
+&«Modela demo»
+&«Perspektîf»
+&«Projeksiyona ortographîk»
+&«Dîtina îzometrîk»
+&«Berevajî bike»
+&«Vemirîne»
+&«Kalîteya torê ya CAD ji bo pelên nû»
+&«Çareseriya pêşdîtinê»
+&«Lez»
+&«Hevsengkirî»
+&«Bi hûrgilî»
+&«Paşxaneya ronî»
+&«Kamera eksen»
+&«Pelê nekarî veke. Format û naveroka wê kontrol bike.»
+&«Vekirin…»
+&«Du xalên li ser rûyê bikirtînin»
+&«Xala duyemîn bikirtînin»
+&«Yekîneyên modelê»
+&«mm»
+&«Xal»
+&«Pirgoşe (sêgoşe)»
+&«Pîvanên XYZ yên orîjînal»
+&«Bi tiliyekê kaş bikin da ku kamerayê bi azadî bizivirînin. Ji bo zoomkirin û pankirinê du tiliyan bikar bînin. Ji bo balkişandina ser beşekê du caran bikirtînin. Ji bo zoomkirinê, carekê bikirtînin, dûv re dîsa bikirtînin û ber bi jêr ve bikirtînin. Ji bo zoomkirinê ber bi jor ve bikirtînin. Bişkoja çarçoveyê bikirtînin da ku tevahiya modelê di dîmenê de bicîh bike.»
+&«Kopîkirî»
+&«Format»
+&«Têketina xwe kontrol bike»
+&«Paşxane»
+&«Îthalatê betal bike»
+&«Pêşdîtin»
+&«Lîsans»
+&«Tiliyekî ji bo zivirandinê · Du tiliyî ji bo zoomkirin û pankirinê»
+&«Giştî»
+&«%100 mezinahiya orîjînal e. Faktorên pîvanê bi hev re têne zêdekirin.»
+&«Databasa îkonan kopî bike»
+&«Kopî mezinahî, reng û SVG ji reşnivîsa heyî vedihewîne.»
+&«Navîgasyon û amûr»
+&«Mîheng û kontrol»
+&«Reng»
+&«Rengê çalak»
+&«Îkonên xwerû»
+&«Îkona SVG biafirîne»
+&«Navê îkonê»
+&«Navekî bêhempa bêyî valahî bikar bîne. Tîp, hejmar, xêzên jêrîn (_) û xêzên xêzkirinê (-) destûr in.»
+&«Îkona jêbirin»
+&«Jêbirinê piştrast bike»
+&«Girêdana kopî bike»
+&«Ev îkon di wergerê de tê bikar anîn. Pêşî girêdana wê jê bike.»
+&«Îkon di nivîsê de»
+&«Vegerandin»
+&«Dubarekirin»
+&«Hejmarên rêzan»
+&«Xêzan pêçandin»
+&«Hilbijêre»
+&«Kopî bike»
+&«Paqij bike»
+&«Xet»
+&«Îkonê têxe»
+&«Rengê çalak»
+&«Xeta yekem ziman destnîşan dike. Nivîsê di navbera « » de bêyî guhertina rêza rêzan biguherîne. Îkon an girêdanên SVG li kêleka nivîsê an li şûna wê têxe. Hûn dikarin çend îkonan di rêzekê de têxe. Di pîvana 100% de, bilindahiya îkonê bi mezinahiya tîpan re wekhev e. Ji bo kopîkirina wê mînakek bikirtînin.»
+&«Nekarî tomar bike. Mîqdara daneyan kêm bike.»
+&«Ziman hilbijêre»
+&«Reng»
+&«Model»
+&«Beşa xaçerêyî»
+&«Rengên ji pelê»
+&«Sî»
+&«Dijî-alîaskirin»
+&«Mezinahiya pelê»
+&«Format»
+&«Tor»
+&«Qirax»
+&«Firehî · X»
+&«Dirêjahî · Y»
+&«Bilindahî · Z»
+&«Diyagonala qutiya sînordar»
+&«Geometrî»
+&«Xalên bi koordînatên wekhev ji bo her torekê carekê têne jimartin. Jimara qiraxan diyagonalên sêgoşeyî jî dihewîne.»
+&«STL yekîneyan diyar nake. Yekîneyek wekî 1 mm tê hesibandin.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Derbarê temaşevan de»
+&«Hesabkirin…»
+&«Pelê nekarî were wergirtin. Dakêşin ser cîhaza xwe û bi karanîna bişkoka peldankê vekin.»
+&«Sepanê gihîştina pelê nedaye. Wê li cîhaza xwe hilînin û ji peldankê vekin.»
+&«Pel vala ye. Dîsa dakêşin.»
+&«Format nehat tespîtkirin. Dirêjkirina pelê kontrol bikin.»
+&«Xuyabûna modelê»
+&«Dîmen»
+&«Kalîte û performans»
+&«Navrû»
+&«Tor»
+&«Kontrolkirina yekparebûnê»
+&«Parçeyên girêdayî»
+&«Parçeyên takekesî li gorî girêdanên di navbera lûtkeyan de hilbijêrin.»
+&«Jêbirin»
+&«Tiştê ji dîmenê derxînin?»
+&«Pelê orîjînal dê bê guhertin bimîne.»
+&«Erê»
+&«Na»
+&«Tişta bizivirîne»
+&«Dûrî»
+&«Goşe»
+&«Polîxet»
+&«Qûtre»
+&«Serî»
+&«Qirax»
+&«Rû»
+&«Xalê jê bibe»
+&«Rûbera rast»
+&«Ji bo hevrêzkirina eksena herî nêzîk bi awayekî horizontî, li ser tewereyan bikirtînin. Ji bo gerandina dîtinan dîsa bikirtînin. Ji bo hilbijartina yek ji şeş aliyan, li ser tewereyan bikirtînin û bigirin. Mesafeya torê li ser ekranê sabît dimîne. Ji bo pîvandinê torê bikar neynin.»
+&«Ji bo hilbijartina wê perçeyek sê caran bikirtînin. Ji bo betalkirina hilbijartinê carekê bikirtînin. Kontrola yekparebûnê beşên qutkirî yên torê ji hev vediqetîne. Jêbirina perçeyek tenê bandorê li dîmenê dike.»
+&«Hûn dikarin beşên xaçerêyî bikin yek. Ji bo veşartina wan amûrê dîsa bikirtînin an jî ji bo vesazkirina wan "Vemirandin" hilbijêrin. Ji bo pîvandina goşeyekê, serê çirkeyê hilbijêrin. Ji bo pîvandina qûtreyekê, sê xal li ser çemberê hilbijêrin. ΔXYZ cudahîyên li ser her eksena nîşan dide.»

@@ -1,0 +1,132 @@
+🌐«SU»
+&«Buka file»
+&«Setélan»
+&«Paskeun modél dina tampilan»
+&«Kaméra»
+&«Puterkeun modél ku 90°»
+&«Penampang»
+&«Wireframe»
+&«Panggaris»
+&«Inpormasi objék»
+&«Éditor ikon»
+&«Tarjamahan khusus»
+&«Balik»
+&«Simpen»
+&«Standar»
+&«Salin database»
+&«Ukuran ikon»
+&«Basa»
+&«Modél démo»
+&«Perspektif»
+&«Proyéksi ortografis»
+&«Tampilan isometrik»
+&«Balikkeun»
+&«Pareuman»
+&«Kualitas bolong CAD pikeun file anyar»
+&«Résolusi pratinjau»
+&«Gancang»
+&«Saimbang»
+&«Rinci»
+&«Latar tukang cahaya»
+&«Kaméra sumbu»
+&«Teu tiasa muka file. Pariksa format sareng eusina.»
+&«Muka…»
+&«Ketok dua titik dina permukaan»
+&«Ketok titik kadua»
+&«Unit modél»
+&«mm»
+&«Titik»
+&«Poligon (segitiga)»
+&«Diménsi XYZ asli»
+&«Sered ku hiji ramo pikeun muterkeun kaméra sacara bébas. Anggo dua ramo pikeun ngazum sareng ngageser. Ketok dua kali bagian pikeun fokus kana éta. Pikeun ngazum, ketok sakali, teras toél deui sareng sered ka handap. Sered ka luhur pikeun ngazum kaluar. Ketok tombol pigura pikeun nyocogkeun sadaya modél dina tampilan.»
+&«Disalin»
+&«Format»
+&«Pariksa input anjeun»
+&«Latar»
+&«Batalkeun impor»
+&«Pratinjau»
+&«Lisénsi»
+&«Hiji ramo pikeun muterkeun · Dua ramo pikeun ngazum sareng ngageser»
+&«Umum»
+&«100% nyaéta ukuran aslina. Faktor skala dikalikeun babarengan.»
+&«Salin database ikon»
+&«Salinan ngawengku ukuran, warna sareng SVG tina draf ayeuna.»
+&«Navigasi sareng alat»
+&«Setélan sareng kontrol»
+&«Warna»
+&«Warna aktif»
+&«Ikon khusus»
+&«Jieun ikon SVG»
+&«Ngaran ikon»
+&«Anggo nami unik tanpa spasi. Hurup, angka, garis handap (_) sareng tanda hubung (-) diidinan.»
+&«Hapus ikon»
+&«Konfirmasi ngahapus»
+&«Salin tautan»
+&«Ikon ieu dianggo dina tarjamahan. Cabut tautan ka dinya heula.»
+&«Ikon dina téks»
+&«Batalkeun»
+&«Balikkeun»
+&«Nomer baris»
+&«Bungkus baris»
+&«Pilih»
+&«Salin»
+&«Hapus»
+&«Baris»
+&«Lebetkeun ikon»
+&«Warna aktif»
+&«Baris kahiji nangtukeun basa. Édit téks antara « » tanpa ngarobih urutan baris. Lebetkeun ikon SVG atanapi tautan di gigireun téks atanapi di tempatna. Anjeun tiasa nyelapkeun sababaraha ikon dina hiji jajar. Dina skala 100%, jangkungna ikon sami sareng ukuran font. Ketok conto pikeun nyalinna.»
+&«Teu tiasa disimpen. Ngurangan jumlah data.»
+&«Pilih basa»
+&«Warna»
+&«Modél»
+&«Penampang»
+&«Warna tina file»
+&«Kalangkang»
+&«Anti-aliasing»
+&«Ukuran file»
+&«Format»
+&«Bolong»
+&«Tepi»
+&«Lebar · X»
+&«Panjang · Y»
+&«Jangkung · Z»
+&«Diagonal kotak wates»
+&«Géométri»
+&«Titik-titik kalayan koordinat anu sami diitung sakali per bolong. Jumlah ujung kalebet diagonal segitiga.»
+&«STL henteu nangtukeun unit. Hiji unit dianggap sami sareng 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Ngeunaan nu ningali»
+&«Ngitung…»
+&«Teu tiasa mendakan file éta. Unduh kana alat anjeun teras buka nganggo tombol folder.»
+&«Aplikasi henteu masihan aksés kana file éta. Simpen kana alat anjeun teras buka tina folder éta.»
+&«Filena kosong. Unduh deui.»
+&«Teu tiasa ngadeteksi formatna. Pariksa éksténsi file.»
+&«Penampilan modél»
+&«Adegan»
+&«Kualitas sareng kinerja»
+&«Antarbeungeut»
+&«Grid»
+&«Pamariksaan integritas»
+&«Bagian anu nyambung»
+&«Pilih bagian individu dumasar kana sambungan antara simpul.»
+&«Hapus»
+&«Hapus objék tina adegan?»
+&«File aslina bakal tetep teu robih.»
+&«Muhun»
+&«Henteu»
+&«Muterkeun objék»
+&«Jarak»
+&«Sudut»
+&«Poligaris»
+&«Diaméter»
+&«Verteks»
+&«Tepi»
+&«Beungeut»
+&«Hapus titik»
+&«Bidang»
+&«Ketok sumbu pikeun ngajajarkeun sumbu pangdeukeutna sacara horizontal. Ketok deui pikeun ngaliwatkeun pandangan. Pencét terus tahan sumbu pikeun milih salah sahiji tina genep arah. Jarak grid tetep konstan dina layar. Entong nganggo grid pikeun pangukuran.»
+&«Ketok bagian tilu kali pikeun milihna. Ketok sakali pikeun ngabatalkeun pilihanana. Pamariksaan integritas misahkeun bagian anu teu nyambung tina bolong. Ngahapus bagian ngan mangaruhan pamandangan.»
+&«Anjeun tiasa ngagabungkeun potongan melintang. Ketok alat deui pikeun nyumputkeunana atanapi pilih "Pareuman" pikeun ngaresetana. Pikeun ngukur sudut, pilih titik kadua. Pikeun ngukur diaméter, pilih tilu titik dina bunderan. ΔXYZ némbongkeun bédana sapanjang unggal sumbu.»

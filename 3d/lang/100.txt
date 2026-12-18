@@ -1,0 +1,132 @@
+🌐«SO»
+&«Fur faylka»
+&«Dejinta»
+&«Ku habboon qaabka muuqaalka»
+&«Kamarada»
+&«Ku wareeji qaabka 90°»
+&«Qaybta isdhaafka ah»
+&«Fiilada Wireframe»
+&«Mastarad»
+&«Macluumaadka walxaha»
+&«Tifaftiraha astaanta»
+&«Turjumaad gaar ah»
+&«Dib u celi»
+&«Keydi»
+&«Caadi ah»
+&«Nuqul xogta kaydka»
+&«Cabbirka astaanta»
+&«Luqad»
+&«Qaabka demo»
+&«Aragti»
+&«Saadaasha qaab-dhismeedka»
+&«Aragtida isometric»
+&«Dib u rog»
+&«Dami»
+&«Tayada shabagga CAD ee faylasha cusub»
+&«Xallinta Horudhaca»
+&«Dhakhso badan»
+&«Dheelitiran»
+&«Faahfaahin»
+&«Asalka iftiinka»
+&«Kamarada faasas»
+&«Ma furi karin faylka. Hubi qaabkiisa iyo waxa ku jira.»
+&«Furitaan…»
+&«Taabo laba dhibcood oo dusha sare ah»
+&«Taabo barta labaad»
+&«Cutubyada Moodeelka»
+&«mm»
+&«Dhibco»
+&«Polygons (saddex-xagal)»
+&«Cabbirrada asalka ah ee XYZ»
+&«Ku jiid hal far si aad kamaradda si xor ah ugu wareejiso. Isticmaal laba farood si aad u weyneyso oo aad u duubto. Laba jeer taabo qayb si aad diiradda u saarto. Si aad u weyneyso, taabo hal mar, ka dibna taabo mar kale oo hoos u jiid. Kor u jiid si aad u weyneyso. Taabo badhanka qaab-dhismeedka si aad ugu habboonaato qaabka oo dhan ee muuqaalka.»
+&«La koobiyeeyay»
+&«Qaababka»
+&«Hubi gelintaada»
+&«Asalka»
+&«Jooji soo dejinta»
+&«Horudhac»
+&«Ruqsadaha»
+&«Hal far si loo wareejiyo · Laba farood si loo zoom gareeyo loona duubo»
+&«Guud»
+&«100% waa cabbirka asalka ah. Arrimaha miisaanka ayaa la isku dhuftaa.»
+&«Nuqul ka samee kaydka xogta astaanta»
+&«Nuqulka waxaa ku jira cabbirka, midabada iyo SVG laga soo qaatay qabyada hadda jirta.»
+&«Jihaynta iyo qalabka»
+&«Dejinta iyo kontaroolada»
+&«Midabka»
+&«Midab firfircoon»
+&«Astaamaha gaarka ah»
+&«Samee astaanta SVG»
+&«Magaca astaanta»
+&«Isticmaal magac gaar ah oo aan lahayn meelo bannaan. Xarfaha, lambarrada, hoosta hoose (_) iyo xariiqyada (-) waa la oggol yahay.»
+&«Tirtir astaanta»
+&«Xaqiiji tirtirka»
+&«Nuqul xiriiriye»
+&«Astaantan waxaa loo isticmaalaa turjumaad. Marka hore ka saar xiriirka.»
+&«Astaamo ku jira qoraalka»
+&«Ka noqo»
+&«Dib u celi»
+&«Lambarada xariiqda»
+&«Khadadka duuban»
+&«Xullo»
+&«Nuqul»
+&«Nadiifi»
+&«Khad»
+&«Geli astaanta»
+&«Midab firfircoon»
+&«Khadadka koowaad wuxuu dejiyaa luqadda. Wax ka beddel qoraalka u dhexeeya « » adigoon beddelin nidaamka xariiqda. Geli astaamaha SVG ama xiriiriyeyaasha ku xiga qoraalka ama meeshiisa. Waxaad gelin kartaa dhowr astaamood oo isku xiga. Miisaanka 100%, dhererka astaanta wuxuu la mid yahay cabbirka farta. Taabo tusaale si aad u nuquliso.»
+&«Ma keydin karin. Yaree tirada xogta.»
+&«Dooro luqadda»
+&«Midabada»
+&«Moodel»
+&«Qaybta isdhaafka ah»
+&«Midabada laga soo qaatay faylka»
+&«Hooska»
+&«Ka-hortagga kala-soocidda»
+&«Cabbirka faylka»
+&«Qaabka»
+&«Meshes»
+&«Geesaha»
+&«Ballaca · X»
+&«Dhererka · Y»
+&«Dhererka · Z»
+&«Sanduuqa xadka leh ee geesoodka ah»
+&«Joomatari»
+&«Dhibco leh isku-duwayaal isku mid ah ayaa la tiriyaa hal mar shabaq kasta. Tirada geesaha waxaa ku jira geesoodyo saddex-xagal ah.»
+&«STL ma cayimin cutubyada. Hal cutub ayaa loo malaynayaa inuu la mid yahay 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Ku saabsan daawadaha»
+&«Xisaabinta…»
+&«Lama soo ceshan karin faylka. Ku soo dejiso qalabkaaga oo ku fur badhanka faylka.»
+&«Barnaamijku ma uusan siinin marin u helidda faylka. Ku keydi qalabkaaga oo ka fur faylka.»
+&«Faylku waa madhan yahay. Dib u soo dejiso.»
+&«Ma ogaan karo qaabka. Hubi kordhinta faylka.»
+&«Muuqaalka moodeelka»
+&«Muuqaal»
+&«Tayada iyo waxqabadka»
+&«Is-dhexgalka»
+&«Shabakad»
+&«Hubinta daacadnimada»
+&«Qaybaha isku xiran»
+&«Xulo qaybo gaar ah iyadoo lagu saleynayo isku xirka u dhexeeya geesaha.»
+&«Tirtir»
+&«Shayga ka saar goobta?»
+&«Faylka asalka ah isma beddeli doono.»
+&«Haa»
+&«Maya»
+&«Wareeji shayga»
+&«Masaafada»
+&«Xagal»
+&«Polyline»
+&«Dhexroor»
+&«Dooxada»
+&«Gees»
+&«Dusha sare»
+&«Ka saar barta»
+&«Sagxad siman»
+&«Taabo faasaska si aad si toosan ugu toosiso dhidibka ugu dhow. Taabo mar kale si aad u wareegto aragtida. Riix oo qabo faasaska si aad u doorato mid ka mid ah lix jiho. Kala fogaanshaha shabaqyadu wuxuu ku sii jiraa mid joogto ah shaashadda. Ha u isticmaalin shabaqyada cabbiraadda.»
+&«Taabo qayb saddex jeer si aad u doorato. Taabo hal mar si aad uga saarto doorashada. Hubinta daacadnimada waxay kala saartaa qaybaha go'an ee shabaqyada. Tirtiridda qayb waxay kaliya saameysaa goobta.»
+&«Waxaad isku dari kartaa qaybaha isgoyska. Taabo qalabka mar kale si aad u qariso ama dooro "Dami" si aad dib ugu dejiso. Si aad u cabbirto xagal, dooro ilbiriqsiga xiga. Si aad u cabbirto dhexroor, dooro saddex dhibcood oo ku yaal goobada. ΔXYZ waxay muujinaysaa kala duwanaanshaha ku teedsan dhidib kasta.»

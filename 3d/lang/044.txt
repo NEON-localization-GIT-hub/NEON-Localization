@@ -1,0 +1,132 @@
+🌐«GA»
+&«Oscail comhad»
+&«Socruithe»
+&«Oiriúnaigh an tsamhail don radharc»
+&«Ceamara»
+&«Rothlaigh an tsamhail 90°»
+&«Trasghearradh»
+&«Sreangfhráma»
+&«Rialóir»
+&«Faisnéis faoin réada»
+&«Eagarthóir deilbhíní»
+&«Aistriúchán saincheaptha»
+&«Ar ais»
+&«Sábháil»
+&«Réamhshocrú»
+&«Cóipeáil bunachar sonraí»
+&«Méid na deilbhíní»
+&«Teanga»
+&«Samhail taispeána»
+&«Peirspictíocht»
+&«Teilgean ortagrafach»
+&«Radharc isiméadrach»
+&«Inbhéartaigh»
+&«Múch»
+&«Cáilíocht mogalra CAD do chomhaid nua»
+&«Taifeach réamhamhairc»
+&«Gasta»
+&«Cothrom»
+&«Mionsonraithe»
+&«Cúlra geal»
+&«Ceamara aiseanna»
+&«Níorbh fhéidir an comhad a oscailt. Seiceáil a fhormáid agus a bhfuil ann.»
+&«Ag oscailt…»
+&«Beartaíonn dhá phointe ar an dromchla»
+&«Beartaíonn an dara pointe»
+&«Aonaid mhúnla»
+&«mm»
+&«Pointí»
+&«Polagáin (triantáin)»
+&«Toisí XYZ bunaidh»
+&«Tarraing le méar amháin chun an ceamara a rothlú go saor. Úsáid dhá mhéar chun súmáil isteach agus panáil. Beartaíonn faoi dhó ar chuid chun díriú air. Chun súmáil isteach, beartaíonn uair amháin, ansin déan teagmháil arís agus tarraing síos. Tarraing suas chun súmáil amach. Beartaíonn an cnaipe fráma chun an tsamhail iomlán a fheistiú i radharc.»
+&«Cóipeáilte»
+&«Formáidí»
+&«Seiceáil d’ionchur»
+&«Cúlra»
+&«Cealaigh allmhairiú»
+&«Réamhamharc»
+&«Ceadúnais»
+&«Méar amháin le rothlú · Dhá mhéar le súmáil isteach agus le panáil»
+&«Ginearálta»
+&«Is é 100% an méid bunaidh. Déantar na fachtóirí scála a iolrú le chéile.»
+&«Bunachar sonraí deilbhíní a chóipeáil»
+&«Áirítear leis an gcóip an méid, na dathanna agus an SVG ón dréacht reatha.»
+&«Nascleanúint agus uirlisí»
+&«Socruithe agus rialuithe»
+&«Dath»
+&«Dath gníomhach»
+&«Deilbhíní saincheaptha»
+&«Deilbhín SVG a chruthú»
+&«Ainm deilbhín»
+&«Úsáid ainm uathúil gan spásanna. Ceadaítear litreacha, uimhreacha, fo-línte (_) agus fleiscíní (-).»
+&«Deilbhín scriosta»
+&«Deimhnigh scriosadh»
+&«Cóipeáil nasc»
+&«Úsáidtear an deilbhín seo in aistriúchán. Bain an nasc chuige ar dtús.»
+&«Deilbhíní sa téacs»
+&«Cealaigh»
+&«Athdhéan»
+&«Uimhreacha líne»
+&«Línte fillte»
+&«Roghnaigh»
+&«Cóipeáil»
+&«Glan»
+&«Líne»
+&«Deilbhín cuir isteach»
+&«Dath gníomhach»
+&«Socraíonn an chéad líne an teanga. Cuir an téacs idir « » in eagar gan ord na líne a athrú. Cuir deilbhíní SVG nó naisc in aice leis an téacs nó ina áit. Is féidir leat roinnt deilbhíní a chur isteach i ndiaidh a chéile. Ag scála 100%, is ionann airde an deilbhín agus méid an chló. Tapáil sampla chun é a chóipeáil.»
+&«Níorbh fhéidir sábháil. Laghdaigh méid na sonraí.»
+&«Roghnaigh teanga»
+&«Dathanna»
+&«Múnla»
+&«Trasghearradh»
+&«Dathanna ón gcomhad»
+&«Scáth»
+&«Frith-ailiasú»
+&«Méid comhaid»
+&«Formáid»
+&«Mogaill»
+&«Imill»
+&«Leithead · X»
+&«Fad · Y»
+&«Airde · Z»
+&«Trasnán bosca teorann»
+&«Geoiméadracht»
+&«Déantar pointí le comhordanáidí comhionanna a chomhaireamh uair amháin in aghaidh an mhogaill. Áirítear trasnáin triantáin sa chomhaireamh imeall.»
+&«Ní shonraíonn STL aonaid. Glactar leis go bhfuil aonad amháin cothrom le 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Maidir leis an lucht féachana»
+&«Ag ríomh…»
+&«Níorbh fhéidir an comhad a aisghabháil. Íoslódáil é chuig do ghléas agus oscail é ag baint úsáide as an gcnaipe fillteáin.»
+&«Níor dheonaigh an aip rochtain ar an gcomhad. Sábháil é chuig do ghléas agus oscail é ón bhfillteán.»
+&«Tá an comhad folamh. Íoslódáil arís é.»
+&«Níorbh fhéidir an fhormáid a bhrath. Seiceáil síneadh an chomhaid.»
+&«Cuma an mhúnla»
+&«Radharc»
+&«Cáilíocht agus feidhmíocht»
+&«Comhéadan»
+&«Eangach»
+&«Seiceáil ionracais»
+&«Páirteanna ceangailte»
+&«Roghnaigh páirteanna aonair bunaithe ar naisc idir buaicphointí.»
+&«Scrios»
+&«Bain an réad ón radharc?»
+&«Fanfaidh an comhad bunaidh gan athrú.»
+&«Tá»
+&«Níl»
+&«Rothlaigh réad»
+&«Fad»
+&«Uillinn»
+&«Polalíne»
+&«Trastomhas»
+&«Buaicphointe»
+&«Imeall»
+&«Dromchla»
+&«Bain pointe»
+&«Plána»
+&«Beartaigh na haiseanna chun an ais is gaire a ailíniú go cothrománach. Beartaigh arís chun rothlú trí na radhairc. Brúigh agus coinnigh na haiseanna chun ceann amháin de shé threo a roghnú. Fanann spásáil eangaí tairiseach ar an scáileán. Ná húsáid an eangach le haghaidh tomhais.»
+&«Beartaigh cuid trí huaire chun í a roghnú. Beartaigh uair amháin chun í a dhíroghnú. Scarann an seiceáil sláine codanna dícheangailte den mhogalra. Ní dhéanann scriosadh cuid difear ach don radharc.»
+&«Is féidir leat trasghearrthacha a chomhcheangal. Beartaigh an uirlis arís chun iad a cheilt nó roghnaigh “Múch” chun iad a athshocrú. Chun uillinn a thomhas, roghnaigh an dara buaicphointe. Chun trastomhas a thomhas, roghnaigh trí phointe ar an gciorcal. Taispeánann ΔXYZ na difríochtaí feadh gach ais.»

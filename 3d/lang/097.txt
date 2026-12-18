@@ -1,0 +1,132 @@
+🌐«ZU»
+&«Vula ifayela»
+&«Izilungiselelo»
+&«Imodeli yokulingana ibonakala»
+&«Ikhamera»
+&«Jikelezisa imodeli ngo-90°»
+&«Isigaba esiphambeneyo»
+&«Uhlaka lwentambo»
+&«Irula»
+&«Ulwazi lwento»
+&«Umhleli wesithonjana»
+&«Ukuhumusha okwenziwe ngokwezifiso»
+&«Emuva»
+&«Londoloza»
+&«Okuzenzakalelayo»
+&«Kopisha isizindalwazi»
+&«Usayizi wesithonjana»
+&«Ulimi»
+&«Imodeli yedemo»
+&«Umbono»
+&«Ukuqagela kwe-Orthographic»
+&«Ukubuka kwe-Isometric»
+&«Guqula»
+&«Cisha»
+&«Ikhwalithi ye-CAD mesh yamafayela amasha»
+&«Ukulungiswa kokubuka kuqala»
+&«Okusheshayo»
+&«Okulinganiselayo»
+&«Okuningiliziwe»
+&«Ingemuva elikhanyayo»
+&«Ikhamera ama-axes»
+&«Ayikwazanga ukuvula ifayela. Hlola ifomethi yalo nokuqukethwe kwalo.»
+&«Iyavula…»
+&«Thepha amaphuzu amabili ebusweni»
+&«Thepha iphuzu lesibili»
+&«Amayunithi emodeli»
+&«mm»
+&«Amaphuzu»
+&«Ama-polygon (onxantathu)»
+&«Ubukhulu bokuqala be-XYZ»
+&«Hudula ngomunwe owodwa ukuze ujikeleze ikhamera ngokukhululeka. Sebenzisa iminwe emibili ukuze usondeze bese upheqa. Thepha kabili ingxenye ukuze ugxile kuyo. Ukuze usondeze, thepha kanye, bese uthinta futhi bese uhudula phansi. Hudula phezulu ukuze usondeze. Thepha inkinobho yohlaka ukuze uvumelane nayo yonke imodeli ebonakala.»
+&«Kukopishiwe»
+&«Amafomethi»
+&«Hlola okufakayo»
+&«Ingemuva»
+&«Khansela ukungenisa»
+&«Ukubuka kuqala»
+&«Amalayisense»
+&«Umunwe owodwa wokujikeleza · Iminwe emibili yokusondeza nokufaka ipani»
+&«Okuvamile»
+&«Usayizi wokuqala ongu-100%. Izici zesikali ziphindaphindwa ndawonye.»
+&«Isizindalwazi sesithonjana sokukopisha»
+&«Ikhophi ifaka usayizi, imibala kanye ne-SVG kusukela kokusalungiswa kwamanje.»
+&«Ukuzulazula namathuluzi»
+&«Izilungiselelo nezilawuli»
+&«Umbala»
+&«Umbala osebenzayo»
+&«Izithonjana ezenziwe ngokwezifiso»
+&«Dala isithonjana se-SVG»
+&«Igama lesithonjana»
+&«Sebenzisa igama elihlukile elingenazikhala. Izinhlamvu, izinombolo, ama-underscore (_) nama-hyphen (-) avunyelwe.»
+&«Susa isithonjana»
+&«Qinisekisa ukususwa»
+&«Kopisha isixhumanisi»
+&«Lesi sithonjana sisetshenziswa ekuhumusheni. Susa isixhumanisi kuso kuqala.»
+&«Izithonjana embhalweni»
+&«Hlehlisa»
+&«Yenza kabusha»
+&«Izinombolo zomugqa»
+&«Songa imigqa»
+&«Khetha»
+&«Kopisha»
+&«Sula»
+&«Umugqa»
+&«Faka isithonjana»
+&«Umbala osebenzayo»
+&«Umugqa wokuqala usetha ulimi. Hlela umbhalo phakathi kwe-« » ngaphandle kokushintsha ukuhleleka komugqa. Faka izithonjana ze-SVG noma izixhumanisi eceleni kombhalo noma endaweni yawo. Ungafaka izithonjana eziningana zilandelana. Ngesilinganiso esingu-100%, ukuphakama kwesithonjana kulingana nosayizi wefonti. Thepha isibonelo ukuze usikopishe.»
+&«Ayikwazanga ukulondoloza. Yehlisa inani ledatha.»
+&«Khetha ulimi»
+&«Imibala»
+&«Imodeli»
+&«Isigaba esiphambeneyo»
+&«Imibala evela kufayela»
+&«Umthunzi»
+&«Ukulwa nokuhlukaniswa»
+&«Usayizi wefayela»
+&«Ifomethi»
+&«Ama-Meshes»
+&«Imiphetho»
+&«Ububanzi · X»
+&«Ubude · Y»
+&«Ukuphakama · Z»
+&«Ibhokisi eligobile eliqondile»
+&«Ijiyometri»
+&«Amaphuzu anezixhumanisi ezifanayo abalwa kanye nge-mesh ngayinye. Inani lomphetho lihlanganisa ama-diagonal kanxantathu.»
+&«I-STL ayicacisi amayunithi. Iyunithi eyodwa ithathwa njengelingana no-1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Mayelana nombukeli»
+&«Ukubala…»
+&«Ayikwazanga ukuthola ifayela. Yilande kudivayisi yakho bese uyivula usebenzisa inkinobho yefolda.»
+&«Uhlelo lokusebenza aluzange lunikeze ukufinyelela kufayela. Ligcine kudivayisi yakho bese ulivula kusuka kufolda.»
+&«Ifayela alinalutho. Lilande futhi.»
+&«Ayikwazanga ukuthola ifomethi. Hlola isandiso sefayela.»
+&«Ukubukeka kwemodeli»
+&«Isimo»
+&«Ikhwalithi nokusebenza»
+&«Isixhumanisi»
+&«Igridi»
+&«Ukuhlola ubuqotho»
+&«Izingxenye ezixhunyiwe»
+&«Khetha izingxenye ngazinye ngokusekelwe ekuxhumaneni phakathi kwama-vertices.»
+&«Susa»
+&«Susa into endaweni yesehlakalo?»
+&«Ifayela lokuqala lizohlala lingashintshiwe.»
+&«Yebo»
+&«Cha»
+&«Jikelezisa into»
+&«Ibanga»
+&«I-engeli»
+&«I-Polyline»
+&«Ububanzi»
+&«I-Vertex»
+&«Unqenqema»
+&«Ubuso»
+&«Susa iphuzu»
+&«Indawo eyisicaba»
+&«Thepha ama-axes ukuze uvumelanise i-axis eseduze ngokuvundlile. Thepha futhi ukuze ujikeleze ukubuka. Cindezela bese ubamba ama-axes ukuze ukhethe enye yezindlela eziyisithupha. Isikhala segridi sihlala singaguquguquki esikrinini. Ungasebenzisi igridi ukuze ulinganise.»
+&«Thepha ingxenye kathathu ukuze uyikhethe. Thepha kanye ukuze ungayikhethi. Ukuhlola ubuqotho kuhlukanisa izingxenye ezingaxhunyiwe ze-mesh. Ukususa ingxenye kuthinta kuphela indawo.»
+&«Ungahlanganisa izingxenye eziphambene. Thepha ithuluzi futhi ukuze uzifihle noma ukhethe okuthi “Cima” ukuze uzisethe kabusha. Ukuze ulinganise i-engeli, khetha i-vertex yesibili. Ukuze ulinganise ububanzi, khetha amaphuzu amathathu kumbuthano. I-ΔXYZ ikhombisa umehluko ku-axis ngayinye.»

@@ -1,0 +1,132 @@
+🌐«AF»
+&«Maak lêer oop»
+&«Instellings»
+&«Pas model in sig»
+&«Kamera»
+&«Draai model met 90°»
+&«Dwarssnit»
+&«Draadraam»
+&«Liniaal»
+&«Objekinligting»
+&«Ikoonredigeerder»
+&«Pasgemaakte vertaling»
+&«Terug»
+&«Stoor»
+&«Standaard»
+&«Kopieer databasis»
+&«Ikoongrootte»
+&«Taal»
+&«Demomodel»
+&«Perspektief»
+&«Ortografiese projeksie»
+&«Isometriese aansig»
+&«Omkeer»
+&«Skakel af»
+&«CAD-maaskwaliteit vir nuwe lêers»
+&«Voorskouresolusie»
+&«Vinnig»
+&«Gebalanseerd»
+&«Gedetailleerd»
+&«Ligte agtergrond»
+&«Kamera asse»
+&«Kon nie die lêer oopmaak nie. Kontroleer die formaat en inhoud daarvan.»
+&«Maak oop…»
+&«Tik twee punte op die oppervlak»
+&«Tik die tweede punt»
+&«Modeleenhede»
+&«mm»
+&«Punte»
+&«Veelhoeke (driehoeke)»
+&«Oorspronklike XYZ-afmetings»
+&«Sleep met een vinger om die kamera vrylik te draai. Gebruik twee vingers om te zoem en te pan. Dubbeltik op 'n deel om daarop te fokus. Om in te zoem, tik een keer, raak dan weer aan en sleep af. Sleep op om uit te zoem. Tik die raamknoppie om die hele model in sig te pas.»
+&«Gekopieer»
+&«Formate»
+&«Kontroleer jou invoer»
+&«Agtergrond»
+&«Kanselleer invoer»
+&«Voorskou»
+&«Lisensies»
+&«Een vinger om te roteer · Twee vingers om te zoem en te pan»
+&«Algemeen»
+&«100% is die oorspronklike grootte. Die skaalfaktore word vermenigvuldig.»
+&«Kopieer ikoondatabasis»
+&«Die kopie sluit die grootte, kleure en SVG van die huidige konsep in.»
+&«Navigasie en gereedskap»
+&«Instellings en kontroles»
+&«Kleur»
+&«Aktiewe kleur»
+&«Pasgemaakte ikone»
+&«Skep SVG-ikoon»
+&«Ikoonnaam»
+&«Gebruik 'n unieke naam sonder spasies. Letters, syfers, onderstrepe (_) en koppeltekens (-) word toegelaat.»
+&«Vee-ikoon uit»
+&«Bevestig verwydering»
+&«Kopieer skakel»
+&«Hierdie ikoon word in 'n vertaling gebruik. Verwyder eers die skakel daarna.»
+&«Ikone in teks»
+&«Ongedaan maak»
+&«Herdoen»
+&«Lynnommers»
+&«Omvou lyne»
+&«Kies»
+&«Kopieer»
+&«Vee uit»
+&«Lyn»
+&«Voeg ikoon in»
+&«Aktiewe kleur»
+&«Die eerste lyn stel die taal. Wysig die teks tussen « » sonder om die lynvolgorde te verander. Voeg SVG-ikone of skakels langs die teks of in sy plek in. Jy kan verskeie ikone in 'n ry invoeg. Teen 100% skaal is die ikoonhoogte gelyk aan die lettergrootte. Tik op 'n voorbeeld om dit te kopieer.»
+&«Kon nie stoor nie. Verminder die hoeveelheid data.»
+&«Kies taal»
+&«Kleure»
+&«Model»
+&«Dwarssnit»
+&«Kleure van lêer»
+&«Skaduwee»
+&«Anti-aliasing»
+&«Lêergrootte»
+&«Formaat»
+&«Netwerke»
+&«Kante»
+&«Breedte · X»
+&«Lengte · Y»
+&«Hoogte · Z»
+&«Begrensboks-diagonaal»
+&«Meetkunde»
+&«Punte met identiese koördinate word een keer per net getel. Die randtelling sluit driehoek-diagonale in.»
+&«STL spesifiseer nie eenhede nie. Een eenheid word aanvaar as gelyk aan 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Oor die kyker»
+&«Bereken…»
+&«Kon nie die lêer ophaal nie. Laai dit af na jou toestel en maak dit oop met die vouerknoppie.»
+&«Die toepassing het nie toegang tot die lêer verleen nie. Stoor dit op jou toestel en maak dit oop vanaf die vouer.»
+&«Die lêer is leeg. Laai dit weer af.»
+&«Kon nie die formaat opspoor nie. Kontroleer die lêeruitbreiding.»
+&«Modelvoorkoms»
+&«Toneel»
+&«Kwaliteit en werkverrigting»
+&«Koppelvlak»
+&«Rooster»
+&«Integriteitstoets»
+&«Verbonde dele»
+&«Kies individuele dele gebaseer op verbindings tussen hoekpunte.»
+&«Vee uit»
+&«Verwyder die voorwerp van die toneel?»
+&«Die oorspronklike lêer sal onveranderd bly.»
+&«Ja»
+&«Nee»
+&«Roteer voorwerp»
+&«Afstand»
+&«Hoek»
+&«Polilyn»
+&«Deursnee»
+&«Hoekpunt»
+&«Rand»
+&«Oppervlak»
+&«Verwyder punt»
+&«Vlak»
+&«Tik die asse om die naaste as horisontaal in lyn te bring. Tik weer om deur aansigte te blaai. Druk en hou die asse in om een van ses rigtings te kies. Roosterafstand bly konstant op die skerm. Moenie die rooster vir metings gebruik nie.»
+&«Tik 'n deel drie keer om dit te kies. Tik een keer om dit te dekies. Die integriteitstoets skei losgekoppelde dele van die maas. Die verwydering van 'n deel beïnvloed slegs die toneel.»
+&«Jy kan dwarssnitte kombineer. Tik weer die gereedskap om hulle weg te steek of kies "Skakel af" om hulle terug te stel. Om 'n hoek te meet, kies die hoekpunt sekonde. Om 'n deursnee te meet, kies drie punte op die sirkel. ΔXYZ toon die verskille langs elke as.»

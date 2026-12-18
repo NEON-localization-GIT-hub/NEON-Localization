@@ -1,0 +1,132 @@
+🌐«SN»
+&«Vhura faira»
+&«Zvirongwa»
+&«Fit modhi iri kuonekwa»
+&«Kamera»
+&«Tenderedza modhi ne90°»
+&«Cross section»
+&«Wireframe»
+&«Ruler»
+&«Ruzivo rwechinhu»
+&«Icon editor»
+&«Custom translation»
+&«Back»
+&«Sevha»
+&«Default»
+&«Copy database»
+&«Icon size»
+&«Language»
+&«Demo model»
+&«Perspective»
+&«Orthographic projection»
+&«Isometric view»
+&«Invert»
+&«Dema»
+&«CAD mesh quality yemafaira matsva»
+&«Preview resolution»
+&«Fast»
+&«Balanced»
+&«Detailed»
+&«Light background»
+&«Camera maaxes»
+&«Haana kukwanisa kuvhura faira. Tarisa mafomati aro nezviri mukati.»
+&«Kuvhura…»
+&«Dzvanya mapoinzi maviri pamusoro»
+&«Dzvanya poindi yechipiri»
+&«Mayunitsi emuenzaniso»
+&«mm»
+&«Mapoinzi»
+&«Mapolygons (triangles)»
+&«Zviyero zvepakutanga zveXYZ»
+&«Dhonza nemunwe mumwe chete kuti utenderedze kamera zvakasununguka. Shandisa minwe miviri kuti zoom uye pani. Dzvanya kaviri chikamu kuti utarise pairi. Kuti zoom in, tinya kamwe chete, wobva wabata zvakare wodhonza pasi. Dhonza kumusoro kuti zoom out. Dzvanya bhatani refuremu kuti ikwane modhi yese iri kuoneka.»
+&«Yakakopwa»
+&«Mafomati»
+&«Tarisa zvawakanyora»
+&«Kumashure»
+&«Dzima kupinda»
+&«Ongororo»
+&«Marezenisi»
+&«Munwe mumwe wekutenderedza · Zvigunwe zviviri zvekuzoom uye kurongedza»
+&«Zvakajairika»
+&«100% ndiyo saizi yekutanga. Zviyero zvechiyero zvinowedzerwa pamwe chete.»
+&«Dhatabhesi yechiratidzo chekukopa»
+&«Kopi inosanganisira saizi, mavara uye SVG kubva pakudhirowa kwazvino.»
+&«Kufamba uye maturusi»
+&«Magadzirirwo uye zvidzoreso»
+&«Ruvara»
+&«Ruvara rwunoshanda»
+&«Zviratidzo zvecustom»
+&«Gadzira chiratidzo cheSVG»
+&«Zita rechiratidzo»
+&«Shandisa zita rakasiyana risina nzvimbo. Mabhii, nhamba, ma underscores (_) uye hyphens (-) zvinotenderwa.»
+&«Bvisa chiratidzo»
+&«Simbisa kubviswa»
+&«Kopa chinongedzo»
+&«Ichi chiratidzo chinoshandiswa mukushandura. Bvisa chinongedzo kwachiri kutanga.»
+&«Zviratidzo zviri murugwaro»
+&«Dzorera»
+&«Dzokorora»
+&«Nhamba dzemitsara»
+&«Putira mitsetse»
+&«Sarudza»
+&«Kopa»
+&«Bvisa»
+&«Mutsetse»
+&«Isa chiratidzo»
+&«Ruvara rwunoshanda»
+&«Mutsetse wekutanga unoisa mutauro. Rongedza rugwaro pakati pe « » pasina kuchinja kurongeka kwemutsetse. Isa zviratidzo zveSVG kana zvinongedzo padivi perugwaro kana panzvimbo yarwo. Unogona kuisa zviratidzo zvakati wandei mumutsara. Pachiyero che100%, kukwirira kwechiratidzo kwakaenzana nehukuru hwefonti. Dzvanya muenzaniso kuti ukope.»
+&«Haikwanise kuchengetedza. Deredza huwandu hwedata.»
+&«Sarudza mutauro»
+&«Mavara»
+&«Model»
+&«Cross section»
+&«Mavara kubva kufaira»
+&«Mvuri»
+&«Anti-aliasing»
+&«Saizi yefaira»
+&«Fomati»
+&«Meshes»
+&«Edges»
+&«Upamhi · X»
+&«Kureba · Y»
+&«Kureba · Z»
+&«Bounding box diagonal»
+&«Geometry»
+&«Points ane ma coordinates akafanana anoverengwa kamwe chete pa mesh. Kuverengwa kwe edge kunosanganisira triangle diagonals.»
+&«STL haitauri ma units. Unit imwe inofungidzirwa kuti yakaenzana ne 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Nezvemuoni»
+&«Kuverenga…»
+&«Haana kukwanisa kutora faira. Dhawunirodha kumudziyo wako worivhura uchishandisa bhatani refolda.»
+&«App haina kupa mukana wekuwana faira. Richengetedze kumudziyo wako worivhura kubva kufolda.»
+&«Faira harina chinhu. Ridhawunirodha zvakare.»
+&«Haana kukwanisa kuona fomati. Tarisa kuwedzerwa kwefaira.»
+&«Chitarisiko chemuenzaniso»
+&«Chiitiko»
+&«Hunhu uye mashandiro»
+&«Interface»
+&«Grid»
+&«Kuongorora Kutendeseka»
+&«Zvikamu zvakabatana»
+&«Sarudza zvikamu zvega zvega zvichibva pakubatana pakati pema vertice.»
+&«Bvisa»
+&«Bvisa chinhu panzvimbo?»
+&«Faira rekutanga richaramba risina kuchinja.»
+&«Hongu»
+&«Kwete»
+&«Tenderedza chinhu»
+&«Kureba»
+&«Angle»
+&«Polyline»
+&«Dhayamita»
+&«Vertex»
+&«Edge»
+&«Surface»
+&«Bvisa poindi»
+&«Denga rakati sandara»
+&«Dzvanya ma axes kuti urongedze axis iri pedyo yakatwasuka. Dzvanya zvakare kuti utenderere kuburikidza nemaonero. Dzvanya uye bata ma axes kuti usarudze imwe yenzira nhanhatu. Grid spacing inoramba iripo pachiratidziro. Usashandise grid pakuyera.»
+&«Dzvanya chikamu katatu kuti uchisarudze. Dzvanya kamwe chete kuti ubvise chisarudzo. Kuongorora kutendeseka kunoparadzanisa zvikamu zvisina kubatana zve mesh. Kubvisa chikamu kunokanganisa chiitiko chete.»
+&«Unogona kusanganisa zvikamu zvemuchinjikwa. Dzvanya chishandiso zvakare kuti uzvivanze kana kusarudza "Dzima" kuti uzvigadzirise patsva. Kuti uedze angle, sarudza vertex yechipiri. Kuti uedze dhayamita, sarudza mapoinzi matatu padenderedzwa. ΔXYZ inoratidza misiyano iri padivi pega rega.»

@@ -1,0 +1,132 @@
+🌐«CA»
+&«Obre el fitxer»
+&«Configuració»
+&«Ajusta el model a la vista»
+&«Càmera»
+&«Gira el model 90°»
+&«Secció transversal»
+&«Estructura de filferro»
+&«Regle»
+&«Informació de l'objecte»
+&«Editor d'icones»
+&«Traducció personalitzada»
+&«Enrere»
+&«Desa»
+&«Per defecte»
+&«Copia la base de dades»
+&«Mida de la icona»
+&«Idioma»
+&«Model de demostració»
+&«Perspectiva»
+&«Projecció ortogràfica»
+&«Vista isomètrica»
+&«Inverteix»
+&«Desactiva»
+&«Qualitat de la malla CAD per a fitxers nous»
+&«Resolució de previsualització»
+&«Ràpid»
+&«Equilibrat»
+&«Detallat»
+&«Fons clar»
+&«Càmera eixos»
+&«No s'ha pogut obrir el fitxer. Comproveu-ne el format i el contingut.»
+&«Obrint…»
+&«Toqueu dos punts a la superfície»
+&«Toqueu el segon punt»
+&«Unitats del model»
+&«mm»
+&«Punts»
+&«Polígons (triangles)»
+&«Dimensions XYZ originals»
+&«Arrossegueu amb un dit per girar la càmera lliurement. Utilitzeu dos dits per fer zoom i panoràmica. Toqueu dues vegades una part per enfocar-la. Per ampliar, toqueu una vegada i torneu a tocar i arrossegueu cap avall. Arrossegueu cap amunt per allunyar. Toqueu el botó del marc per ajustar tot el model a la vista.»
+&«Copiat»
+&«Formats»
+&«Revisa l'entrada»
+&«Fons»
+&«Cancel·la la importació»
+&«Previsualització»
+&«Llicències»
+&«Un dit per girar · Dos dits per fer zoom i panoràmica»
+&«General»
+&«El 100% és la mida original. Els factors d'escala es multipliquen.»
+&«Copia la base de dades d'icones»
+&«La còpia inclou la mida, els colors i l'SVG de l'esborrany actual.»
+&«Navegació i eines»
+&«Configuració i controls»
+&«Color»
+&«Color actiu»
+&«Icones personalitzades»
+&«Crea una icona SVG»
+&«Nom de la icona»
+&«Utilitza un nom únic sense espais. Es permeten lletres, números, subratllats (_) i guions (-).»
+&«Icona Suprimeix»
+&«Confirma la supressió»
+&«Copia l'enllaç»
+&«Aquesta icona s'utilitza en una traducció. Primer elimina l'enllaç.»
+&«Icones al text»
+&«Desfés»
+&«Refés»
+&«Números de línia»
+&«Ajusta línies»
+&«Selecciona»
+&«Copia»
+&«Esborra»
+&«Línia»
+&«Icona Insereix»
+&«Color actiu»
+&«La primera línia defineix l'idioma. Edita el text entre « » sense canviar l'ordre de les línies. Insereix icones o enllaços SVG al costat del text o al seu lloc. Pots inserir diverses icones seguides. A una escala del 100 %, l'alçada de la icona és igual a la mida de la lletra. Toca un exemple per copiar-lo.»
+&«No s'ha pogut desar. Redueix la quantitat de dades.»
+&«Trieu l'idioma»
+&«Colors»
+&«Model»
+&«Secció transversal»
+&«Colors del fitxer»
+&«Ombra»
+&«Antialiàsing»
+&«Mida del fitxer»
+&«Format»
+&«Malles»
+&«Vores»
+&«Amplada · X»
+&«Longitud · Y»
+&«Alçada · Z»
+&«Diagonal del quadre delimitador»
+&«Geometria»
+&«Els punts amb coordenades idèntiques es compten una vegada per malla. El recompte de vores inclou les diagonals dels triangles.»
+&«STL no especifica unitats. Se suposa que una unitat és igual a 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Quant al visor»
+&«Calculant…»
+&«No s'ha pogut recuperar el fitxer. Baixeu-lo al vostre dispositiu i obriu-lo amb el botó de carpeta.»
+&«L'aplicació no ha donat accés al fitxer. Deseu-lo al vostre dispositiu i obriu-lo des de la carpeta.»
+&«El fitxer està buit. Torneu-lo a baixar.»
+&«No s'ha pogut detectar el format. Comproveu l'extensió del fitxer.»
+&«Aparença del model»
+&«Escena»
+&«Qualitat i rendiment»
+&«Interfície»
+&«Graella»
+&«Comprovació d'integritat»
+&«Parts connectades»
+&«Seleccioneu parts individuals en funció de les connexions entre vèrtexs.»
+&«Suprimir»
+&«Suprimir l'objecte de l'escena?»
+&«El fitxer original romandrà sense canvis.»
+&«Sí»
+&«No»
+&«Gira objecte»
+&«Distància»
+&«Angle»
+&«Polilínia»
+&«Diàmetre»
+&«Vèrtex»
+&«Vora»
+&«Superfície»
+&«Elimina punt»
+&«Pla»
+&«Toca els eixos per alinear l'eix més proper horitzontalment. Torna a tocar per anar canviant de vista. Prem i mantén premut els eixos per triar una de les sis direccions. L'espaiat de la quadrícula es manté constant a la pantalla. No utilitzis la quadrícula per a mesures.»
+&«Toca una part tres vegades per seleccionar-la. Toca una vegada per desseleccionar-la. La comprovació d'integritat separa les parts desconnectades de la malla. Eliminar una part només afecta l'escena.»
+&«Pots combinar seccions transversals. Torna a tocar l'eina per ocultar-les o tria "Desactiva" per restablir-les. Per mesurar un angle, selecciona el vèrtex en segon lloc. Per mesurar un diàmetre, selecciona tres punts del cercle. ΔXYZ mostra les diferències al llarg de cada eix.»

@@ -1,0 +1,132 @@
+🌐«VEC»
+&«Verzi file»
+&«Inpostasion»
+&«Inquadra el modeło»
+&«Tèlecamera»
+&«Fà zirar el modeło de 90°»
+&«Sesion»
+&«Modeło a fiłi»
+&«Riga»
+&«Informasion so l’ogeto»
+&«Editor de icone»
+&«Tradusion personałizada»
+&«Indrìo»
+&«Salva»
+&«Predefinìo»
+&«Copia ła baze de dati»
+&«Grandesa de łe icone»
+&«Łengua»
+&«Modeło de prova»
+&«Prospetiva»
+&«Proiesion ortogràfega»
+&«Vista izomètrega»
+&«Inverti»
+&«Dezativa»
+&«Cuałità de ła maja CAD par i file che vien»
+&«Risolusion de l’anteprima»
+&«Svelto»
+&«Biłansà»
+&«Detajà»
+&«Sfondo ciaro»
+&«Asi de ła tèlecamera»
+&«No se pol verzer el file. Controła el formato e el contenùo.»
+&«Drio verzer…»
+&«Toca do ponti de ła superfisie»
+&«Toca el secondo ponto»
+&«Unità del modeło»
+&«mm»
+&«Ponti»
+&«Połìgoni (triàngołi)»
+&«Mizure inisiałi XYZ»
+&«Strasina co un déo par far zirar ła tèlecamera. Co do déi te pol ingrandir e spostar. Toca do volte un toco par métarlo a fogo. Par ingrandir, toca na volta, ritoca e strasina in zo. Strasina in su par inpicołir. El boton de ła corniza fa védar tuto el modeło.»
+&«Copià»
+&«Formati»
+&«Controła i dati inserìi»
+&«Sfondo»
+&«Anuła l’inportasion»
+&«Anteprima»
+&«Łisense»
+&«Un déo par zirar · Do par ingrandir e spostar»
+&«Zenerałe»
+&«100 % xe ła grandesa orizinałe. I fatori de scała se moltiplica.»
+&«Copia ła baze de icone»
+&«Ła copia ga drento ła grandesa, i cołori e el SVG de ła bosa de deso.»
+&«Navigasion e strumenti»
+&«Inpostasion e comandi»
+&«Cołor»
+&«Cołor ativo»
+&«Icone personałizade»
+&«Crea na icona SVG»
+&«Nome de l’icona»
+&«Dòpara un nome ùnico sensa spasi. Te pol doparar łétare, nùmari, _ e -.»
+&«Cava l’icona»
+&«Conferma ła cansełasion»
+&«Copia el cołegamento»
+&«Sta icona ła xe doparada inte na tradusion. Cava prima el cołegamento.»
+&«Icone inte’l testo»
+&«Anuła»
+&«Rifà»
+&«Nùmari de riga»
+&«Va a cao»
+&«Sieli»
+&«Copia»
+&«Svoda»
+&«Riga»
+&«Inserisi na icona»
+&«Cołor ativo»
+&«Ła prima riga ła indica ła łengua. Canbia el testo tra « » sensa canbiar l’òrdine de łe righe. Meti icone SVG o cołegamenti rento el testo o al so posto. Te pol métar pì icone de fiła. Al 100 % l’altesa de l’icona xe ła grandesa del caràtere. Toca un ezénpio par copiarlo.»
+&«No se pol salvar. Ridusi ła cuantità de dati.»
+&«Sieli ła łengua»
+&«Cołori»
+&«Modeło»
+&«Sesion»
+&«Cołori dal file»
+&«Onbra»
+&«Lisadura dei bordi»
+&«Grandesa del file»
+&«Formato»
+&«Maje»
+&«Spìgołi»
+&«Łarghesa · X»
+&«Łonghesa · Y»
+&«Altesa · Z»
+&«Diagonàłe del parałełepìpedo che contien el modeło»
+&«Zeometrìa»
+&«I ponti co łe stese coordanade i vien contài na volta par maja. I spìgołi i conprende łe diagonàłi dei triàngołi.»
+&«STL no indica łe unità. Se considera 1 unità cofà 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Informasion sul vizuałizador»
+&«Drio calcołar…»
+&«No se pol ciapar el file. Descàrgało sul dispositivo e vèrziło col boton de ła carteła.»
+&«L’aplicasion no ła ga dà aceso al file. Sàlvało sul dispositivo e vèrziło da ła carteła.»
+&«El file xe vodo. Descàrgało da novo.»
+&«Formato mìa riconosùo. Controła l’estension del file.»
+&«Aspeto del modeło»
+&«Sena»
+&«Cuałità e prestasion»
+&«Interfasa»
+&«Griłia»
+&«Controło de integrità»
+&«Tochi cołegài»
+&«Sieli i tochi secondo i cołegamenti tra i vèrtisi.»
+&«Canseła»
+&«Cavar l’ogeto da ła sena?»
+&«El file orizinałe no canbiarà.»
+&«Sì»
+&«No»
+&«Fà zirar l’ogeto»
+&«Distansa»
+&«Àngoło»
+&«Łinea spesada»
+&«Diàmetro»
+&«Vèrtise»
+&«Spìgoło»
+&«Superfisie»
+&«Cava el ponto»
+&«Pian»
+&«Toca i asi par métar in orizontàłe l’ase pì vizin. Toca da novo par canbiar vista. Tien fracà par siełer una de sie diresion. El paso de ła griłia el resta fiso sul schermo e no serve par mizurar.»
+&«Toca un toco tre volte par siełerlo e na volta par cavar ła sełesion. El controło de integrità el separa i tochi mìa cołegài de ła maja. Cansełar canbia soło ła sena.»
+&«Te pol conbinar łe sesion. Toca da novo el strumento par sconderłe o sieli «Dezativa» par azerarłe. Par l’àngoło sieli el vèrtise par secondo. Par el diàmetro sieli tre ponti sul sércio. ΔXYZ mostra ła diferensa su ogni ase.»

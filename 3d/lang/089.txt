@@ -1,0 +1,132 @@
+🌐«JV»
+&«Bukak berkas»
+&«Setelan»
+&«Pasake model ing tampilan»
+&«Kamera»
+&«Puter model 90°»
+&«Penampang melintang»
+&«Wireframe»
+&«Penggaris»
+&«Informasi obyek»
+&«Editor ikon»
+&«Terjemahan khusus»
+&«Mundur»
+&«Simpen»
+&«Baku»
+&«Salin basis data»
+&«Ukuran ikon»
+&«Basa»
+&«Model demo»
+&«Perspektif»
+&«Proyeksi ortografis»
+&«Tampilan isometrik»
+&«Walik»
+&«Pateni»
+&«Kualitas mesh CAD kanggo berkas anyar»
+&«Resolusi pratinjau»
+&«Cepet»
+&«Seimbang»
+&«Rinci»
+&«Latar mburi padhang»
+&«Kamera sumbu»
+&«Ora bisa mbukak file. Priksa format lan isine.»
+&«Mbukak…»
+&«Tutul rong titik ing lumahing»
+&«Tutul titik kapindho»
+&«Unit model»
+&«mm»
+&«Titik»
+&«Poligon (segitiga)»
+&«Dimensi XYZ asli»
+&«Seret nganggo siji driji kanggo muter kamera kanthi bebas. Gunakake rong driji kanggo nggedhekake lan nggeser. Tutul kaping pindho bagean kanggo fokus. Kanggo nggedhekake, tutul sapisan, banjur tutul maneh lan seret mudhun. Seret munggah kanggo nggedhekake. Tutul tombol pigura supaya cocog karo kabeh model ing tampilan.»
+&«Disalin»
+&«Format»
+&«Priksa input sampeyan»
+&«Latar mburi»
+&«Batal impor»
+&«Pratinjau»
+&«Lisensi»
+&«Siji driji kanggo muter · Rong driji kanggo nggedhekake lan nggeser»
+&«Umum»
+&«100% minangka ukuran asli. Faktor skala dikalikan bebarengan.»
+&«Salin basis data ikon»
+&«Salinan kalebu ukuran, warna lan SVG saka draf saiki.»
+&«Navigasi lan alat»
+&«Setelan lan kontrol»
+&«Werna»
+&«Werna aktif»
+&«Ikon khusus»
+&«Gawe ikon SVG»
+&«Jeneng ikon»
+&«Gunakake jeneng unik tanpa spasi. Huruf, angka, garis bawah (_) lan tanda hubung (-) diidini.»
+&«Busak lambang»
+&«Konfirmasi pambusakan»
+&«Salin pranala»
+&«Lambang iki digunakake ing terjemahan. Busak pranala menyang lambang kasebut dhisik.»
+&«Lambang ing teks»
+&«Batal»
+&«Baleni»
+&«Nomer baris»
+&«Bungkus baris»
+&«Pilih»
+&«Salin»
+&«Busak»
+&«Baris»
+&«Sisipake lambang»
+&«Werna aktif»
+&«Baris pisanan nyetel basa. Sunting teks ing antarane « » tanpa ngganti urutan baris. Sisipake lambang utawa pranala SVG ing jejere teks utawa ing panggonane. Sampeyan bisa nyisipake sawetara lambang ing saurutan. Ing skala 100%, dhuwur lambang padha karo ukuran font. Tutul conto kanggo nyalin.»
+&«Ora bisa nyimpen. Kurangi jumlah data.»
+&«Pilih basa»
+&«Werna»
+&«Model»
+&«Penampang melintang»
+&«Werna saka berkas»
+&«Bayangan»
+&«Anti-aliasing»
+&«Ukuran berkas»
+&«Format»
+&«Mesh»
+&«Pinggiran»
+&«Jembar · X»
+&«Dawa · Y»
+&«Dhuwur · Z»
+&«Diagonal kothak wates»
+&«Geometri»
+&«Titik kanthi koordinat sing padha diitung sapisan saben mesh. Cacah pinggiran kalebu diagonal segitiga.»
+&«STL ora nemtokake unit. Siji unit dianggep padha karo 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Babagan sing ndeleng»
+&«Ngitung…»
+&«Ora bisa njupuk berkas. Unduh menyang piranti sampeyan lan bukak nganggo tombol folder.»
+&«Aplikasi ora menehi akses menyang file kasebut. Simpen menyang piranti sampeyan lan bukak saka folder kasebut.»
+&«File kosong. Unduh maneh.»
+&«Ora bisa ndeteksi format. Priksa ekstensi file.»
+&«Penampilan model»
+&«Pemandangan»
+&«Kualitas lan kinerja»
+&«Antarmuka»
+&«Grid»
+&«Pamriksaan integritas»
+&«Bagean sing disambungake»
+&«Pilih bagean individu adhedhasar sambungan antarane simpul.»
+&«Busak»
+&«Copot obyek saka pemandangan?»
+&«File asli bakal tetep ora owah.»
+&«Ya»
+&«Ora»
+&«Muter obyek»
+&«Jarak»
+&«Sudut»
+&«Poligaris»
+&«Diameter»
+&«Verteks»
+&«Pinggir»
+&«Permukaan»
+&«Copot titik»
+&«Bidang»
+&«Tutul sumbu kanggo nyetel sumbu paling cedhak kanthi horisontal. Tutul maneh kanggo muter tampilan. Pencet terus sumbu kanggo milih salah siji saka enem arah. Jarak kisi tetep konstan ing layar. Aja nggunakake kisi kanggo pangukuran.»
+&«Tutul bagean kaping telu kanggo milih. Tutul sapisan kanggo mbatalake pilihan. Pamriksaan integritas misahake bagean bolong sing ora pedhot. Mbusak bagean mung mengaruhi pemandangan.»
+&«Sampeyan bisa nggabungake potongan melintang. Tutul alat maneh kanggo ndhelikake utawa pilih "Pateni" kanggo ngreset. Kanggo ngukur sudut, pilih titik kapindho. Kanggo ngukur diameter, pilih telung titik ing bunderan. ΔXYZ nuduhaké prabédan ing saben sumbu.»

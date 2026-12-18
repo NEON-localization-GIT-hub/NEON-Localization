@@ -1,0 +1,132 @@
+🌐«XH»
+&«Vula ifayile»
+&«Useto»
+&«Imodeli ehambelanayo ibonakala»
+&«Ikhamera»
+&«Jikelezisa imodeli nge-90°»
+&«Icandelo elinqamlezileyo»
+&«Ifreyimu yentambo»
+&«Irula»
+&«Ulwazi lwento»
+&«Umhleli we icon»
+&«Uguqulelo olwenziwe ngokwezifiso»
+&«Buyela ngasemva»
+&«Gcina»
+&«Okungagqibekanga»
+&«Kopisha isiseko sedatha»
+&«Ubungakanani be icon»
+&«Ulwimi»
+&«Imodeli yedemo»
+&«Umbono»
+&«Uqikelelo lwe-orthographic»
+&«Umbono we-isometric»
+&«Invert»
+&«Cima»
+&«Umgangatho we-CAD mesh kwiifayile ezintsha»
+&«Isisombululo sokujonga kwangaphambili»
+&«Ukukhawuleza»
+&«Ibhalansi»
+&«Iinkcukacha»
+&«Imvelaphi ekhanyayo»
+&«Ikhamera ii-axes»
+&«Ayikwazanga ukuvula ifayile. Jonga ifomathi yayo kunye nomxholo wayo.»
+&«Ivula…»
+&«Cofa amanqaku amabini kumphezulu»
+&«Cofa indawo yesibini»
+&«Iiyunithi zemodeli»
+&«mm»
+&«Amanqaku»
+&«Iipolygons (iinxantathu)»
+&«Ubukhulu be-XYZ yoqobo»
+&«Tsala ngomnwe omnye ukuze ujikeleze ikhamera ngokukhululekileyo. Sebenzisa iminwe emibini ukuze usondeze kwaye uphenye. Cofa kabini inxalenye ukuze ugxile kuyo. Ukuze usondeze, cofa kube kanye, uze ucinezele kwakhona kwaye utsale ezantsi. Tsala phezulu ukuze usondeze. Cofa iqhosha lesakhelo ukuze uvumelane nomzekelo wonke obonakalayo.»
+&«Ikopishiwe»
+&«Iifomathi»
+&«Jonga igalelo lakho»
+&«Imvelaphi»
+&«Rhoxisa ukungenisa»
+&«Umboniso-ngaphambili»
+&«Iilayisenisi»
+&«Umnwe omnye wokujikeleza · Iminwe emibini yokusondeza kunye nepani»
+&«Jikelele»
+&«I-100% bubungakanani bokuqala. Izinto zesikali ziphindaphindwa kunye.»
+&«Isiseko sedatha se icon»
+&«Ikopi ibandakanya ubungakanani, imibala kunye ne-SVG kwidrafti yangoku.»
+&«Ukuhambahamba kunye nezixhobo»
+&«Useto kunye nolawulo»
+&«Umbala»
+&«Umbala osebenzayo»
+&«Iimpawu ezenziwe ngokwezifiso»
+&«Yenza i icon ye-SVG»
+&«Igama le icon»
+&«Sebenzisa igama elahlukileyo elingenazithuba. Oonobumba, amanani, ama-underscores (_) kunye nama-hyphens (-) avumelekile.»
+&«Cima uphawu»
+&«Qinisekisa ukucima»
+&«Khuphela ikhonkco»
+&«Olu phawu lusetyenziswa ekuguquleleni. Susa ikhonkco kulo kuqala.»
+&«Iimpawu ezikwisicatshulwa»
+&«Hlehlisa»
+&«Phinda wenze»
+&«Amanani emigca»
+&«Songa imigca»
+&«Khetha»
+&«Kopisha»
+&«Cima»
+&«Umgca»
+&«Faka uphawu»
+&«Umbala osebenzayo»
+&«Umgca wokuqala useta ulwimi. Hlela umbhalo phakathi kwe « » ngaphandle kokutshintsha ulandelelwano lomgca. Faka iimpawu ze-SVG okanye amakhonkco ecaleni kombhalo okanye endaweni yawo. Ungafaka iimpawu ezininzi ngokulandelelana. Kwi-100% scale, ukuphakama kophawu kulingana nobungakanani befonti. Cofa umzekelo ukuze uwukopishe.»
+&«Ayikwazanga ukugcina. Yehlisa inani ledatha.»
+&«Khetha ulwimi»
+&«Imibala»
+&«Imodeli»
+&«Icandelo elinqamlezileyo»
+&«Imibala evela kwifayile»
+&«Umthunzi»
+&«Ukuchasana nokungahambelani»
+&«Ubungakanani befayile»
+&«Ifomathi»
+&«IiMeshes»
+&«Imiphetho»
+&«Ububanzi · X»
+&«Ubude · Y»
+&«Ubude · Z»
+&«Umgca webhokisi ejikelezayo»
+&«Ijiyometri»
+&«Amanqaku anee-coordinates ezifanayo abalwa kube kanye nge-mesh nganye. Inani lomphetho liquka ii-diagonals ezintathu.»
+&«I-STL ayichazi iiyunithi. Iyunithi enye ithathwa njenge-1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Malunga nombukeli»
+&«Ukubala…»
+&«Ayikwazanga ukufumana ifayile. Yikhuphele kwisixhobo sakho kwaye uyivule usebenzisa iqhosha lefolda.»
+&«Usetyenziso aluzange lunike imvume yokufikelela kwifayile. Yigcine kwisixhobo sakho kwaye uyivule kwifolda.»
+&«Ifayile ayinanto. Yikhuphele kwakhona.»
+&«Ayikwazanga ukubona ifomathi. Jonga ulwandiso lwefayile.»
+&«Imbonakalo yemodeli»
+&«Indawo»
+&«Umgangatho kunye nokusebenza»
+&«Ujongano»
+&«Igridi»
+&«Ukujonga ukuthembeka»
+&«Iindawo eziqhagamshelweyo»
+&«Khetha iindawo ezizimeleyo ngokusekelwe kunxibelelwano phakathi kwee-vertices.»
+&«Cima»
+&«Susa into kwindawo?»
+&«Ifayile yokuqala iya kuhlala ingatshintshanga.»
+&«Ewe»
+&«Hayi»
+&«Jikelezisa into»
+&«Umgama»
+&«I-engile»
+&«I-Polyline»
+&«Ububanzi»
+&«I-Vertex»
+&«Umphetho»
+&«Umphezulu»
+&«Susa indawo»
+&«Umphezulu othe tyaba»
+&«Cofa ii-axes ukuze ulungelelanise i-axis ekufutshane ngokuthe tye. Cofa kwakhona ukuze ujikeleze iimbono. Cinezela kwaye ubambe ii-axes ukuze ukhethe enye yeendlela ezintandathu. Isithuba segridi sihlala singaguquki kwisikrini. Musa ukusebenzisa igridi ukulinganisa.»
+&«Cofa inxalenye kathathu ukuze uyikhethe. Cofa kube kanye ukuze ungayikhethi. Ukujonga ingqibelelo kwahlula iindawo ezingaxhunywanga ze-mesh. Ukususa inxalenye kuchaphazela kuphela indawo.»
+&«Ungadibanisa amacandelo anqamlezileyo. Cofa isixhobo kwakhona ukuze uzifihle okanye ukhethe "Cima" ukuze uzisete kwakhona. Ukulinganisa i-engile, khetha i-vertex yesibini. Ukulinganisa ububanzi, khetha amanqaku amathathu kwisangqa. I-ΔXYZ ibonisa umahluko kwi-axis nganye.»

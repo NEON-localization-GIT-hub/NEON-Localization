@@ -1,0 +1,132 @@
+🌐«AZ»
+&«Faylı açın»
+&«Parametrlər»
+&«Modeli görünüşə uyğunlaşdırın»
+&«Kamera»
+&«Modeli 90° fırladın»
+&«Kəsişmə»
+&«Çərçivə»
+&«Xətkeş»
+&«Obyekt məlumatı»
+&«İkon redaktoru»
+&«Xüsusi tərcümə»
+&«Geri»
+&«Yadda saxla»
+&«Varsayılan»
+&«Verilənlər bazasını kopyalayın»
+&«İkon ölçüsü»
+&«Dil»
+&«Demo model»
+&«Perspektiv»
+&«Orfoqrafik proyeksiya»
+&«İzometrik görünüş»
+&«Ters çevirin»
+&«Söndürün»
+&«Yeni fayllar üçün CAD tor keyfiyyəti»
+&«Önizləmə qətnaməsi»
+&«Sürətli»
+&«Balanslaşdırılmış»
+&«Ətraflı»
+&«İşıqlı fon»
+&«Kamera oxlar»
+&«Faylı açmaq mümkün olmadı. Formatını və məzmununu yoxlayın.»
+&«Açılır...»
+&«Səthdə iki nöqtəyə toxunun»
+&«İkinci nöqtəyə toxunun»
+&«Model vahidləri»
+&«mm»
+&«Nöqtələr»
+&«Çoxbucaqlılar (üçbucaqlar)»
+&«Orijinal XYZ ölçüləri»
+&«Kameranı sərbəst şəkildə fırlatmaq üçün bir barmağınızla sürüşdürün. Yaxınlaşdırmaq və çevirmək üçün iki barmağınızdan istifadə edin. Bir hissəyə fokuslanmaq üçün iki dəfə vurun. Yaxınlaşdırmaq üçün bir dəfə vurun, sonra yenidən toxunun və aşağı sürüşdürün. Yaxınlaşdırmaq üçün yuxarı sürüşdürün. Bütün modeli görünüşə uyğunlaşdırmaq üçün çərçivə düyməsinə toxunun.»
+&«Kopyalandı»
+&«Formatlar»
+&«Daxil etdiyinizi yoxlayın»
+&«Arxa plan»
+&«İdxalı ləğv edin»
+&«Önizləmə»
+&«Lisenziyalar»
+&«Döndürmək üçün bir barmaq · Böyütmək və çevirmək üçün iki barmaq»
+&«Ümumi»
+&«100% orijinal ölçüdür. Miqyas faktorları birlikdə vurulur.»
+&«İşarə verilənlər bazasını kopyalayın»
+&«Kopya cari qaralamadan ölçü, rənglər və SVG-ni ehtiva edir.»
+&«Naviqasiya və alətlər»
+&«Parametrlər və idarəetmə vasitələri»
+&«Rəng»
+&«Aktiv rəng»
+&«Xüsusi işarələr»
+&«SVG işarəsi yaradın»
+&«İşarənin adı»
+&«Boşluq olmadan unikal bir ad istifadə edin. Hərflərə, rəqəmlərə, alt xətlərə (_) və defislərə (-) icazə verilir.»
+&«Silinmə işarəsi»
+&«Silinməni təsdiqləyin»
+&«Linki kopyalayın»
+&«Bu işarə tərcümədə istifadə olunur. Əvvəlcə ona keçidi silin.»
+&«Mətndəki işarələr»
+&«Geri qaytarın»
+&«Təkrarlayın»
+&«Sətir nömrələri»
+&«Sətirləri sarın»
+&«Seçin»
+&«Kopyalayın»
+&«Silin»
+&«Sətir»
+&«Daxil edin işarəsi»
+&«Aktiv rəng»
+&«Birinci sətir dili təyin edir. Sətir sırasını dəyişdirmədən « » arasındakı mətni redaktə edin. SVG işarələrini və ya linklərini mətnin yanına və ya yerinə daxil edin. Bir sıraya bir neçə işarə əlavə edə bilərsiniz. 100% miqyasda işarənin hündürlüyü şrift ölçüsünə bərabərdir. Kopyalamaq üçün nümunəyə toxunun.»
+&«Yadda saxlanıla bilmədi. Məlumatların miqdarını azaldın.»
+&«Dil seçin»
+&«Rənglər»
+&«Model»
+&«Kəsişmə»
+&«Fayldan rənglər»
+&«Kölgə»
+&«Təkmilləşdirməyə qarşı»
+&«Fayl ölçüsü»
+&«Format»
+&«Torlar»
+&«Kənarlar»
+&«Eni · X»
+&«Uzunluq · Y»
+&«Hündürlük · Z»
+&«Sərhəd qutusunun diaqonalı»
+&«Həndəsə»
+&«Eyni koordinatları olan nöqtələr tor üçün bir dəfə sayılır. Kənar sayına üçbucaq diaqonalları daxildir.»
+&«STL vahidlər göstərmir. Bir vahidin 1 mm-ə bərabər olduğu qəbul edilir.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«İzləyici haqqında»
+&«Hesablanır…»
+&«Faylı əldə etmək mümkün olmadı. Cihazınıza yükləyin və qovluq düyməsini istifadə edərək açın.»
+&«Tətbiq fayla giriş icazəsi vermədi. Cihazınıza saxlayın və qovluqdan açın.»
+&«Fayl boşdur. Yenidən yükləyin.»
+&«Formatı aşkar etmək mümkün olmadı. Fayl uzantısını yoxlayın.»
+&«Modelin görünüşü»
+&«Səhnə»
+&«Keyfiyyət və performans»
+&«İnterfeys»
+&«Şəbəkə»
+&«Bütövlük yoxlanışı»
+&«Qoşulmuş hissələr»
+&«Təpə nöqtələri arasındakı əlaqələrə əsasən fərdi hissələri seçin.»
+&«Silin»
+&«Obyekti səhnədən silmək?»
+&«Orijinal fayl dəyişməz qalacaq.»
+&«Bəli»
+&«Xeyr»
+&«Obyekti fırladın»
+&«Məsafə»
+&«Bucaq»
+&«Çoxxətli xətt»
+&«Diametr»
+&«Təpə»
+&«Kənar»
+&«Səth»
+&«Nöqtəni silin»
+&«Müstəvi»
+&«Ən yaxın oxu üfüqi şəkildə hizalamaq üçün oxlara toxunun. Görünüşlər arasında dövr etmək üçün yenidən toxunun. Altı istiqamətdən birini seçmək üçün oxlara basıb saxlayın. Şəbəkə aralığı ekranda sabit qalır. Ölçmələr üçün şəbəkədən istifadə etməyin.»
+&«Bir hissəni seçmək üçün onu üç dəfə vurun. Seçimi ləğv etmək üçün bir dəfə vurun. Bütövlük yoxlaması şəbəkənin ayrılmış hissələrini ayırır. Bir hissənin silinməsi yalnız mənzərəyə təsir göstərir.»
+&«Kəsişmələri birləşdirə bilərsiniz. Onları gizlətmək üçün alətə yenidən toxunun və ya yenidən qurmaq üçün "Söndür" seçin. Bir bucağı ölçmək üçün təpənin ikinci hissəsini seçin. Diametri ölçmək üçün dairədə üç nöqtə seçin. ΔXYZ hər ox boyunca fərqləri göstərir.»

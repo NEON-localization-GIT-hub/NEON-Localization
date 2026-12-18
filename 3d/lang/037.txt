@@ -1,0 +1,132 @@
+🌐«SQ»
+&«Hap skedarin»
+&«Cilësimet»
+&«Përshtat modelin në pamje»
+&«Kamera»
+&«Rrotull modelin me 90°»
+&«Prerje tërthore»
+&«Kornizë teli»
+&«Vizore»
+&«Informacion mbi objektin»
+&«Redaktor i ikonave»
+&«Përkthim i personalizuar»
+&«Prapa»
+&«Ruaj»
+&«Parazgjedhur»
+&«Kopjo bazën e të dhënave»
+&«Madhësia e ikonës»
+&«Gjuha»
+&«Modeli demo»
+&«Perspektivë»
+&«Projeksion ortografik»
+&«Pamje izometrike»
+&«Inverto»
+&«Çaktivizo»
+&«Cilësia e rrjetës CAD për skedarët e rinj»
+&«Rezolucioni i pamjes paraprake»
+&«I shpejtë»
+&«I ekuilibruar»
+&«I detajuar»
+&«Sfond i çelët»
+&«Kamera boshtet»
+&«Nuk mundi ta hapte skedarin. Kontrolloni formatin dhe përmbajtjen e tij.»
+&«Duke hapur…»
+&«Prekni dy pika në sipërfaqe»
+&«Prekni pikën e dytë»
+&«Njësitë e modelit»
+&«mm»
+&«Pikat»
+&«Poligone (trekëndësha)»
+&«Dimensionet origjinale XYZ»
+&«Zvarritni me një gisht për të rrotulluar kamerën lirisht. Përdorni dy gishta për të zmadhuar dhe zhvendosur. Prekni dy herë një pjesë për t'u fokusuar në të. Për të zmadhuar, prekni një herë, pastaj prekni përsëri dhe tërhiqni poshtë. Zvarritni lart për të zvogëluar. Prekni butonin e kornizës për të përshtatur të gjithë modelin në pamje.»
+&«Kopjuar»
+&«Formatet»
+&«Kontrolloni të dhënat tuaja»
+&«Sfondi»
+&«Anulo importimin»
+&«Parapamje»
+&«Licencat»
+&«Një gisht për të rrotulluar · Dy gishta për të zmadhuar dhe zhvendosur pamjen»
+&«Të përgjithshme»
+&«100% është madhësia origjinale. Faktorët e shkallëzimit shumëzohen së bashku.»
+&«Kopjoni bazën e të dhënave të ikonave»
+&«Kopja përfshin madhësinë, ngjyrat dhe SVG-në nga drafti aktual.»
+&«Navigimi dhe mjetet»
+&«Cilësimet dhe kontrollet»
+&«Ngjyra»
+&«Ngjyra aktive»
+&«Ikona të personalizuara»
+&«Krijo ikonë SVG»
+&«Emri i ikonës»
+&«Përdorni një emër unik pa hapësira. Lejohen shkronja, numra, nënvizime (_) dhe viza ndarëse (-).»
+&«Fshij ikonën»
+&«Konfirmo fshirjen»
+&«Kopjo lidhjen»
+&«Kjo ikonë përdoret në një përkthim. Hiqni lidhjen për të më parë.»
+&«Ikona në tekst»
+&«Anulo»
+&«Ribëj»
+&«Numrat e rreshtave»
+&«Mbështill rreshtat»
+&«Zgjidh»
+&«Kopjo»
+&«Fshij»
+&«Rresht»
+&«Vendos ikonën»
+&«Ngjyra aktive»
+&«Rreshti i parë përcakton gjuhën. Modifikoni tekstin midis « » pa ndryshuar rendin e rreshtave. Vendosni ikona ose lidhje SVG pranë tekstit ose në vend të tij. Mund të futni disa ikona në një rresht. Në shkallë 100%, lartësia e ikonës është e barabartë me madhësinë e shkronjave. Prekni një shembull për ta kopjuar.»
+&«Nuk mundi ta ruante. Zvogëloni sasinë e të dhënave.»
+&«Zgjidhni gjuhën»
+&«Ngjyrat»
+&«Modeli»
+&«Prerje tërthore»
+&«Ngjyrat nga skedari»
+&«Hija»
+&«Anti-aliasing»
+&«Madhësia e skedarit»
+&«Formati»
+&«Rrjetat»
+&«Skajet»
+&«Gjerësia · X»
+&«Gjatësia · Y»
+&«Lartësia · Z»
+&«Diagonalja e kutisë kufizuese»
+&«Gjeometria»
+&«Pikat me koordinata identike numërohen një herë për rrjetë. Numërimi i skajeve përfshin diagonalet e trekëndëshit.»
+&«STL nuk specifikon njësi. Një njësi supozohet të jetë e barabartë me 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Rreth shikuesit»
+&«Duke llogaritur…»
+&«Skedari nuk mund të rikuperohej. Shkarkojeni në pajisjen tuaj dhe hapeni duke përdorur butonin e dosjes.»
+&«Aplikacioni nuk dha qasje në skedar. Ruajeni në pajisjen tuaj dhe hapeni nga dosja.»
+&«Skedari është bosh. Shkarkojeni përsëri.»
+&«Nuk mundi ta zbulojë formatin. Kontrolloni zgjatimin e skedarit.»
+&«Pamja e modelit»
+&«Skena»
+&«Cilësia dhe performanca»
+&«Ndërfaqja»
+&«Rrjeta»
+&«Kontrolli i integritetit»
+&«Pjesët e lidhura»
+&«Zgjidhni pjesët individuale bazuar në lidhjet midis kulmeve.»
+&«Fshij»
+&«Të hiqet objekti nga skena?»
+&«Skedari origjinal do të mbetet i pandryshuar.»
+&«Po»
+&«Jo»
+&«Rrotulloni objektin»
+&«Distanca»
+&«Këndi»
+&«Vija polifonike»
+&«Diametri»
+&«Kulmi»
+&«Skaji»
+&«Sipërfaqja»
+&«Hiqni pikën»
+&«Plani»
+&«Prekni boshtet për të rreshtuar boshtin më të afërt horizontalisht. Prekni përsëri për të kaluar nëpër pamje. Shtypni dhe mbani shtypur boshtet për të zgjedhur një nga gjashtë drejtimet. Hapësira e rrjetës mbetet konstante në ekran. Mos e përdorni rrjetën për matje.»
+&«Prekni një pjesë tre herë për ta zgjedhur atë. Prekni një herë për ta çzgjedhur atë. Kontrolli i integritetit ndan pjesët e shkëputura të rrjetës. Fshirja e një pjese ndikon vetëm në skenë.»
+&«Mund të kombinoni prerjet tërthore. Prekni përsëri mjetin për t'i fshehur ato ose zgjidhni "Fik" për t'i rivendosur ato. Për të matur një kënd, zgjidhni kulmin e sekondës. Për të matur një diametër, zgjidhni tre pika në rreth. ΔXYZ tregon ndryshimet përgjatë secilit bosht.»

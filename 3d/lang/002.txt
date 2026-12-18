@@ -1,0 +1,132 @@
+🌐«PL»
+&«Otwórz plik»
+&«Ustawienia»
+&«Dopasuj model do widoku»
+&«Kamera»
+&«Obróć model o 90°»
+&«Przekrój poprzeczny»
+&«Model szkieletowy»
+&«Linijka»
+&«Informacje o obiekcie»
+&«Edytor ikon»
+&«Tłumaczenie niestandardowe»
+&«Wstecz»
+&«Zapisz»
+&«Domyślne»
+&«Kopiuj bazę danych»
+&«Rozmiar ikony»
+&«Język»
+&«Model demonstracyjny»
+&«Perspektywa»
+&«Rzut ortograficzny»
+&«Widok izometryczny»
+&«Odwróć»
+&«Wyłącz»
+&«Jakość siatki CAD dla nowych plików»
+&«Rozdzielczość podglądu»
+&«Szybka»
+&«Zrównoważona»
+&«Szczegółowa»
+&«Jasna Tło»
+&«Osie kamery»
+&«Nie można otworzyć pliku. Sprawdź jego format i zawartość.»
+&«Otwieranie…»
+&«Dotknij dwóch punktów na powierzchni»
+&«Dotknij drugiego punktu»
+&«Jednostki modelu»
+&«mm»
+&«Punkty»
+&«Wielokąty (trójkąty)»
+&«Oryginalne wymiary XYZ»
+&«Przeciągnij jednym palcem, aby swobodnie obracać kamerę. Użyj dwóch palców, aby powiększać i przesuwać. Dwukrotnie dotknij fragmentu, aby ustawić na nim ostrość. Aby powiększyć, dotknij raz, a następnie dotknij ponownie i przeciągnij w dół. Przeciągnij w górę, aby pomniejszyć. Dotknij przycisku ramki, aby zmieścił się cały model w widoku.»
+&«Skopiowano»
+&«Formaty»
+&«Sprawdź wprowadzone dane»
+&«Tło»
+&«Anuluj import»
+&«Podgląd»
+&«Licencje»
+&«Jeden palec do obracania · Dwa palce do powiększania i przesuwania»
+&«Ogólne»
+&«100% to rozmiar oryginalny. Współczynniki skali są mnożone.»
+&«Kopiuj bazę danych ikon»
+&«Kopia zawiera rozmiar, kolory i plik SVG z bieżącej wersji roboczej.»
+&«Nawigacja i narzędzia»
+&«Ustawienia i elementy sterujące»
+&«Kolor»
+&«Aktywny kolor»
+&«Niestandardowe ikony»
+&«Utwórz ikonę SVG»
+&«Nazwa ikony»
+&«Użyj unikalnej nazwy bez spacji. Dozwolone są litery, cyfry, podkreślenia (_) i myślniki (-).»
+&«Ikona usuwania»
+&«Potwierdź usunięcie»
+&«Kopiuj link»
+&«Ta ikona jest używana w tłumaczeniu. Najpierw usuń do niej link.»
+&«Ikony w tekście»
+&«Cofnij»
+&«Ponów»
+&«Numery wierszy»
+&«Zawijaj wiersze»
+&«Zaznacz»
+&«Kopiuj»
+&«Wyczyść»
+&«Wiersz»
+&«Ikona wstawiania»
+&«Aktywny kolor»
+&«Pierwszy wiersz ustawia język. Edytuj tekst między znakami « » bez zmiany kolejności wierszy. Wstaw ikony lub linki SVG obok tekstu lub w jego miejsce. Możesz wstawić kilka ikon w rzędzie. W skali 100% wysokość ikony jest równa rozmiarowi czcionki. Dotknij przykładu, aby go skopiować.»
+&«Nie można zapisać. Zmniejsz ilość danych.»
+&«Wybierz język»
+&«Kolory»
+&«Model»
+&«Przekrój poprzeczny»
+&«Kolory z pliku»
+&«Cień»
+&«Antyaliasing»
+&«Rozmiar pliku»
+&«Format»
+&«Siatki»
+&«Krawędzie»
+&«Szerokość · X»
+&«Długość · Y»
+&«Wysokość · Z»
+&«Przekątna pola ograniczającego»
+&«Geometria»
+&«Punkty o identycznych współrzędnych są liczone raz na siatkę. Liczba krawędzi obejmuje przekątne trójkątów.»
+&«STL nie określa jednostek. Przyjmuje się, że jedna jednostka równa się 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Informacje o przeglądarce»
+&«Obliczanie…»
+&«Nie można pobrać pliku. Pobierz go na urządzenie i otwórz za pomocą przycisku folderu.»
+&«Aplikacja nie udzieliła dostępu do pliku. Zapisz go na urządzeniu i otwórz z folderu.»
+&«Plik jest pusty. Pobierz go ponownie.»
+&«Nie można wykryć formatu. Sprawdź rozszerzenie pliku.»
+&«Wygląd modelu»
+&«Scena»
+&«Jakość i wydajność»
+&«Interfejs»
+&«Siatka»
+&«Kontrola integralności»
+&«Połączone części»
+&«Wybierz poszczególne części na podstawie połączeń między wierzchołkami.»
+&«Usuń»
+&«Usunąć obiekt ze sceny?»
+&«Oryginalny plik pozostanie niezmieniony.»
+&«Tak»
+&«Nie»
+&«Obróć obiekt»
+&«Odległość»
+&«Kąt»
+&«Polilinia»
+&«Średnica»
+&«Wierzchołek»
+&«Krawędź»
+&«Powierzchnia»
+&«Usuń punkt»
+&«Płaszczyzna»
+&«Dotknij osi, aby wyrównać najbliższą oś poziomo. Dotknij ponownie, aby przełączać się między widokami. Naciśnij i przytrzymaj osie, aby wybrać jeden z sześciu kierunków. Odstępy między siatkami pozostają stałe na ekranie. Nie używaj siatki do pomiarów.»
+&«Dotknij części trzy razy, aby ją zaznaczyć. Dotknij raz, aby ją odznaczyć. Kontrola integralności oddziela odłączone części siatki. Usunięcie części wpływa tylko na scenę.»
+&«Możesz łączyć przekroje. Dotknij narzędzia ponownie, aby je ukryć lub wybierz „Wyłącz”, aby je zresetować. Aby zmierzyć kąt, wybierz drugi wierzchołek. Aby zmierzyć średnicę, wybierz trzy punkty na okręgu. ΔXYZ pokazuje różnice wzdłuż każdej osi.»

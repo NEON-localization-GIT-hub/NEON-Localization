@@ -1,0 +1,132 @@
+🌐«ES»
+&«Abrir archivo»
+&«Configuración»
+&«Ajustar modelo a la vista»
+&«Cámara»
+&«Rotar modelo 90°»
+&«Sección transversal»
+&«Estructura alámbrica»
+&«Regla»
+&«Información del objeto»
+&«Editor de iconos»
+&«Traducción personalizada»
+&«Atrás»
+&«Guardar»
+&«Predeterminado»
+&«Copiar base de datos»
+&«Tamaño del icono»
+&«Idioma»
+&«Modelo de demostración»
+&«Perspectiva»
+&«Proyección ortográfica»
+&«Vista isométrica»
+&«Invertir»
+&«Desactivar»
+&«Calidad de la malla CAD para archivos nuevos»
+&«Resolución de vista previa»
+&«Rápido»
+&«Equilibrado»
+&«Detallado»
+&«Ligero Fondo»
+&«Ejes de la cámara»
+&«No se pudo abrir el archivo. Compruebe su formato y contenido.»
+&«Abriendo…»
+&«Toque dos puntos en la superficie»
+&«Toque el segundo punto»
+&«Unidades del modelo»
+&«mm»
+&«Puntos»
+&«Polígonos (triángulos)»
+&«Dimensiones XYZ originales»
+&«Arrastre con un dedo para girar la cámara libremente. Use dos dedos para acercar y alejar la imagen. Toque dos veces una parte para enfocarla. Para acercar la imagen, toque una vez, luego toque de nuevo y arrastre hacia abajo. Arrastre hacia arriba para alejar la imagen. Toque el botón de marco para ajustar todo el modelo a la vista.»
+&«Copiado»
+&«Formatos»
+&«Revisar entrada»
+&«Fondo»
+&«Cancelar importación»
+&«Vista previa»
+&«Licencias»
+&«Un dedo para rotar · Dos dedos para hacer zoom y desplazar»
+&«General»
+&«El 100% es el tamaño original. Los factores de escala se multiplican entre sí.»
+&«Copiar base de datos de iconos»
+&«La copia incluye el tamaño, los colores y el SVG del borrador actual.»
+&«Navegación y herramientas»
+&«Configuración y controles»
+&«Color»
+&«Color activo»
+&«Iconos personalizados»
+&«Crear icono SVG»
+&«Nombre del icono»
+&«Utilice un nombre único sin espacios. Se permiten letras, números, guiones bajos (_) y guiones (-).»
+&«Eliminar icono»
+&«Confirmar eliminación»
+&«Copiar enlace»
+&«Este icono se utiliza en una traducción. Elimine primero el enlace.»
+&«Iconos en el texto»
+&«Deshacer»
+&«Rehacer»
+&«Números de línea»
+&«Ajustar líneas»
+&«Seleccionar»
+&«Copiar»
+&«Borrar»
+&«Línea»
+&«Insertar icono»
+&«Color activo»
+&«La primera línea establece el idioma. Edite el texto entre « » sin cambiar el orden de las líneas. Inserte iconos SVG o enlaces junto al texto o en su lugar. Puede insertar varios iconos seguidos. Al 100 % de escala, la altura del icono es igual al tamaño de la fuente. Toque un ejemplo para copiarlo.»
+&«No se pudo guardar. Reduzca la cantidad de datos.»
+&«Seleccionar idioma»
+&«Colores»
+&«Modelo»
+&«Sección transversal»
+&«Colores del archivo»
+&«Sombra»
+&«Suavizado de bordes»
+&«Tamaño del archivo»
+&«Formato»
+&«Mallas»
+&«Aristas»
+&«Ancho · X»
+&«Largo · Y»
+&«Alto · Z»
+&«Diagonal del cuadro delimitador»
+&«Geometría»
+&«Los puntos con coordenadas idénticas se cuentan una vez por malla. El recuento de aristas incluye las diagonales de los triángulos.»
+&«STL no especifica unidades. Se asume que una unidad equivale a 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Acerca del visor»
+&«Calculando…»
+&«No se pudo recuperar el archivo. Descárgalo en tu dispositivo y ábrelo con el botón de carpeta.»
+&«La aplicación no ha concedido acceso al archivo. Guárdalo en tu dispositivo y ábrelo desde la carpeta.»
+&«El archivo está vacío. Descárgalo de nuevo.»
+&«No se ha detectado el formato. Comprueba la extensión del archivo.»
+&«Apariencia del modelo»
+&«Escena»
+&«Calidad y rendimiento»
+&«Interfaz»
+&«Cuadrícula»
+&«Comprobación de integridad»
+&«Partes conectadas»
+&«Selecciona partes individuales según las conexiones entre vértices.»
+&«Eliminar»
+&«¿Eliminar el objeto de la escena?»
+&«El archivo original permanecerá sin cambios.»
+&«Sí»
+&«No»
+&«Rotar objeto»
+&«Distancia»
+&«Ángulo»
+&«Polilínea»
+&«Diámetro»
+&«Vértice»
+&«Arista»
+&«Superficie»
+&«Eliminar punto»
+&«Plano»
+&«Toca los ejes para alinear el eje más cercano horizontalmente. Toca de nuevo para alternar entre las vistas. Mantén pulsados los ejes para elegir una de las seis direcciones. El espaciado de la cuadrícula permanece constante en pantalla. No uses la cuadrícula para realizar mediciones.»
+&«Toca una parte tres veces para seleccionarla. Toca una vez para deseleccionarla. La comprobación de integridad separa las partes desconectadas de la malla. Eliminar una parte solo afecta a la escena.»
+&«Puedes combinar secciones transversales. Toca la herramienta de nuevo para ocultarlas o elige «Desactivar» para restablecerlas. Para medir un ángulo, selecciona el segundo vértice. Para medir un diámetro, selecciona tres puntos en el círculo. ΔXYZ muestra las diferencias a lo largo de cada eje.»

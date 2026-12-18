@@ -1,0 +1,132 @@
+🌐«OC»
+&«Dobrir un fichièr»
+&«Paramètres»
+&«Enquadrar lo modèl»
+&«Camèra»
+&«Far virar lo modèl de 90°»
+&«Copa»
+&«Fil de fèrre»
+&«Règla»
+&«Informacions sus l’objècte»
+&«Editor d’icònas»
+&«Traduccion personalizada»
+&«Tornar»
+&«Enregistrar»
+&«Per defaut»
+&«Copiar la basa de donadas»
+&«Talha de las icònas»
+&«Lenga»
+&«Modèl de demostracion»
+&«Perspectiva»
+&«Projeccion ortografica»
+&«Vista isometrica»
+&«Inversar»
+&«Desactivar»
+&«Qualitat del malhatge CAD pels fichièrs venents»
+&«Resolucion de l’apercebut»
+&«Rapid»
+&«Equilibrat»
+&«Detalhat»
+&«Fons clar»
+&«Axes de la camèra»
+&«Impossible de dobrir lo fichièr. Verificatz lo format e lo contengut.»
+&«Dobertura…»
+&«Tocatz dos punts de la susfàcia»
+&«Tocatz lo segond punt»
+&«Unitats del modèl»
+&«mm»
+&«Punts»
+&«Poligòns (triangles)»
+&«Dimensions inicialas XYZ»
+&«Fasètz lisar un det per far virar liurament la camèra. Amb dos dets, fasètz un zoom o un desplaçament. Tocatz dos còps una pèça per la metre al punt. Per agrandir, tocatz un còp, tornatz tocar e lisatz cap aval. Lisatz cap amont per reduire. Lo boton del cadre mòstra lo modèl entièr.»
+&«Copiat»
+&«Formats»
+&«Verificatz las donadas picadas»
+&«Fons»
+&«Anullar l’importacion»
+&«Apercebut»
+&«Licéncias»
+&«Un det per virar · Dos pel zoom e lo desplaçament»
+&«General»
+&«100 % es la talha iniciala. Los factors d’escala se multiplican.»
+&«Copiar la basa d’icònas»
+&«La còpia conten la talha, las colors e lo SVG del borrolhon actual.»
+&«Navegacion e aisinas»
+&«Paramètres e comandas»
+&«Color»
+&«Color activa»
+&«Icònas personalizadas»
+&«Crear una icòna SVG»
+&«Nom de l’icòna»
+&«Causissètz un nom unic sens espacis. Letras, chifras, _ e - son admeses.»
+&«Suprimir l’icòna»
+&«Confirmar la supression»
+&«Copiar lo ligam»
+&«Aquesta icòna es utilizada dins una traduccion. Levatz d’en primièr lo ligam.»
+&«Icònas dins lo tèxte»
+&«Desfar»
+&«Refar»
+&«Numèros de linha»
+&«Retorn a la linha»
+&«Causir»
+&«Copiar»
+&«Escafar»
+&«Linha»
+&«Inserir una icòna»
+&«Color activa»
+&«La primièra linha indica la lenga. Modificatz lo tèxte entre « » sens cambiar l’òrdre de las linhas. Inserissètz d’icònas SVG o de ligams al costat del tèxte o a sa plaça. Podètz inserir mantuna icòna de seguida. A 100 %, la nautor de l’icòna es egala a la talha de la poliça. Tocatz un exemple per lo copiar.»
+&«Enregistrament impossible. Redusissètz la quantitat de donadas.»
+&«Causir la lenga»
+&«Colors»
+&«Modèl»
+&«Copa»
+&«Colors del fichièr»
+&«Ombra»
+&«Alisatge»
+&«Talha del fichièr»
+&«Format»
+&«Malhatges»
+&«Arèstas»
+&«Largor · X»
+&«Longor · Y»
+&«Nautor · Z»
+&«Diagonala de la boita englobanta»
+&«Geometria»
+&«Los punts amb de coordenadas identicas son comptats un còp per malhatge. Las arèstas inclòdon las diagonalas dels triangles.»
+&«STL indica pas cap d’unitat. Una unitat val 1 mm per convencion.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«A prepaus del visualizador»
+&«Calcul…»
+&«Impossible d’obténer lo fichièr. Telecargatz-lo sul periferic e dobrissètz-lo amb lo boton del dorsièr.»
+&«L’aplicacion a pas donat accès al fichièr. Enregistratz-lo sul periferic e dobrissètz-lo dempuèi lo dorsièr.»
+&«Lo fichièr es void. Tornatz-lo telecargar.»
+&«Format desconegut. Verificatz l’extension del fichièr.»
+&«Aspècte del modèl»
+&«Scèna»
+&«Qualitat e performància»
+&«Interfàcia»
+&«Grasilha»
+&«Verificacion de l’integritat»
+&«Parts connectadas»
+&«Causir las parts segon los ligams entre los soms.»
+&«Suprimir»
+&«Levar l’objècte de la scèna ?»
+&«Lo fichièr original demorarà intacte.»
+&«Òc»
+&«Non»
+&«Far virar l’objècte»
+&«Distància»
+&«Angle»
+&«Linha copada»
+&«Diamètre»
+&«Som»
+&«Arèsta»
+&«Susfàcia»
+&«Levar lo punt»
+&«Plan»
+&«Tocatz los axes per alinhar lo mai pròche a l’orizontala. Tornatz tocar per cambiar de vista. Mantenguètz lo det per causir una de las sièis direccions. Lo pas de la grasilha demòra fix a l’ecran. L’utilizetz pas per mesurar.»
+&«Tocatz una pèça tres còps per la seleccionar e un còp per la desseleccionar. La verificacion de l’integritat separa las parts desconnectadas del malhatge. La supression modifica pas que la scèna.»
+&«Las copas se pòdon combinar. Tornatz tocar l’aisina per las amagar o causissètz «Desactivar» per las reïnicializar. Per l’angle, marcatz lo som en segond. Pel diamètre, marcatz tres punts del cercle. ΔXYZ indica la diferéncia sus cada axe.»

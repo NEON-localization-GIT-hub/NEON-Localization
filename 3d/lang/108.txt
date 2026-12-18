@@ -1,0 +1,132 @@
+🌐«RW»
+&«Fungura dosiye»
+&«Igenamiterere»
+&«Ishusho ry'icyitegererezo rigaragara»
+&«Kamera»
+&«Zungurutsa icyitegererezo kuri 90°»
+&«Igice cyambukiranya»
+&«Umuyoboro w'icyuma»
+&«Agacamurongo»
+&«Amakuru y'ikintu»
+&«Umuhinduzi w'inyuguti»
+&«Ubuhinduzi bwihariye»
+&«Inyuma»
+&«Bika»
+&«Bisanzwe»
+&«Kopi y'ububiko bw'amakuru»
+&«Ingano y'icyitegererezo»
+&«Ururimi»
+&«Umuyoboro w'icyitegererezo»
+&«Uko bigaragara»
+&«Ishusho y'inyuguti»
+&«Ishusho ya Isometric»
+&«Ihindura»
+&«Zimya»
+&«Ubwiza bwa CAD mesh kuri dosiye nshya»
+&«Isuzuma ry'ishusho»
+&«Yihuta»
+&«Ifite Ingano»
+&«Irambuye»
+&«Inyuma y'urumuri»
+&«Kamera imihoro»
+&«Ntabwo yashoboye gufungura dosiye. Reba imiterere yayo n'ibiyikubiyemo.»
+&«Gufungura…»
+&«Kanda ku ngingo ebyiri hejuru»
+&«Kanda ku ngingo ya kabiri»
+&«Ibice by'icyitegererezo»
+&«mm»
+&«Ingingo»
+&«Polygone (impandeshatu)»
+&«Ingano za XYZ z'umwimerere»
+&«Kura n'urutoki rumwe kugira ngo uzunguruke kamera neza. Koresha intoki ebyiri kugira ngo wongere kandi ushyireho. Kanda kabiri ku gice kugira ngo ucyibandeho. Kugira ngo wongere, kanda rimwe, hanyuma wongere ukoreho hanyuma ukure hasi. Kura hejuru kugira ngo wongere. Kanda kuri buto ya frame kugira ngo uhuze na moderi yose igaragara.»
+&«Byakopiwe»
+&«Imiterere»
+&«Reba ibyo washyize mu bikorwa»
+&«Inyuma»
+&«Hagarika kwinjiza»
+&«Isuzuma»
+&«Uburenganzira»
+&«Urutoki rumwe rwo kuzunguruka · Intoki ebyiri zo gukurura no gupanura»
+&«Rusange»
+&«100% ni ingano y'umwimerere. Ibintu bipima bikubye hamwe.»
+&«Ububiko bw'amashusho ya kopi»
+&«Kopi irimo ingano, amabara na SVG kuva ku mpapuro zisanzwe.»
+&«Uburyo bwo kugenda n'ibikoresho»
+&«Igenamiterere n'igenzura»
+&«Ibara»
+&«Ibara rikora»
+&«Udushusho twihariye»
+&«Kurema agashusho ka SVG»
+&«Izina ry'agashusho»
+&«Koresha izina ryihariye ridafite umwanya. Inyuguti, imibare, utudomo duto (_) n'utudomo (-) birabyemerewe.»
+&«Gusiba agashushanyo»
+&«Emeza gusiba»
+&«Kopisha agasanduku»
+&«Aka gasanduku gakoreshwa mu guhindura. Kuramo agasanduku kakajyamo mbere na mbere.»
+&«Udushushanyo mu nyandiko»
+&«Gukuraho»
+&«Ongera ukore»
+&«Imibare y'imirongo»
+&«Gupfunyika imirongo»
+&«Hitamo»
+&«Kopi»
+&«Gusiba»
+&«Umurongo»
+&«Shyiramo agasanduku»
+&«Ibara rikora»
+&«Umurongo wa mbere ushyiraho ururimi. Hindura umwandiko hagati ya « » udahinduye umurongo. Shyiramo utumenyetso twa SVG cyangwa amahuza iruhande rw'umwandiko cyangwa mu mwanya wawo. Ushobora gushyiramo utumenyetso twinshi mu murongo. Ku gipimo cya 100%, uburebure bw'agasanduku bungana n'ingano y'inyuguti. Kanda ku rugero kugira ngo urwikosore.»
+&«Ntibyashobokaga kubika. Gabanya umubare w'amakuru.»
+&«Hitamo ururimi»
+&«Amabara»
+&«Icyitegererezo»
+&«Igice cyambukiranya»
+&«Amabara ava kuri dosiye»
+&«Igicucu»
+&«Kurwanya gutandukanya imiterere»
+&«Ingano ya dosiye»
+&«Imiterere»
+&«Uduce tw'inyuma»
+&«Impande»
+&«Ubugari · X»
+&«Uburebure · Y»
+&«Uburebure · Z»
+&«Agasanduku k'inyuma k'inyuma»
+&«Jeometri»
+&«Ingingo zifite aho zihurira zisa zibarwa rimwe kuri meshi. Umubare w'impande urimo utundi duce tw'inyuma.»
+&«STL ntabwo igaragaza utundi duce. Igice kimwe gifatwa ko kingana na mm 1.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Ibyerekeye umureba»
+&«Kubara…»
+&«Ntabwo yashoboye kugarura dosiye. Kuramo mu gikoresho cyawe hanyuma uyifungure ukoresheje buto ya dosiye.»
+&«Porogaramu ntiyahaye uburenganzira bwo kugera kuri dosiye. Yibike mu gikoresho cyawe hanyuma uyifungure uvuye muri dosiye.»
+&«Idosiye irimo ubusa. Ongera uyikuremo.»
+&«Ntabwo yashoboye kubona imiterere. Reba umuyoboro wa dosiye.»
+&«Imiterere y'icyitegererezo»
+&«Aho ibintu biri»
+&«Ubwiza n'imikorere»
+&«Interineti»
+&«Grid»
+&«Kugenzura ubuziranenge»
+&«Ibice bihujwe»
+&«Hitamo ibice bimwe na bimwe hashingiwe ku miyoboro iri hagati y'interuro.»
+&«Gusiba»
+&«Kuraho ikintu aho ibintu biri?»
+&«Dosiye y'umwimerere izakomeza kuba idahinduka.»
+&«Yego»
+&«Oya»
+&«Zunguruza ikintu»
+&«Intera»
+&«Inguni»
+&«Umurongo wa Polyline»
+&«Diameter»
+&«Vertex»
+&«Inkombe»
+&«Ubuso»
+&«Kuraho agace»
+&«Ubuso burambuye»
+&«Kanda ku migozi kugira ngo uhuze umurongo wegereye mu buryo butambitse. Kanda ongera uzunguruke mu buryo bwo kureba. Kanda ufate imigozi kugira ngo uhitemo kimwe mu byerekezo bitandatu. Intera y'urusobe rw'amadirishya iguma ihoraho kuri ecran. Ntugakoreshe grid mu bipimo.»
+&«Kanda ku gice inshuro eshatu kugira ngo ukihitemo. Kanda rimwe kugira ngo ukivaneho. Igenzura ry'ubuziranenge ritandukanya ibice bya mesh bitandukanyijwe. Gusiba igice bigira ingaruka gusa ku gice.»
+&«Ushobora guhuza ibice bifatanye. Ongera ukanda kuri igikoresho kugira ngo uhishe cyangwa uhitemo "Zimya" kugira ngo ubisubizeho. Kugira ngo upime inguni, hitamo igice cya kabiri. Kugira ngo upime diameter, hitamo ingingo eshatu ku ruziga. ΔXYZ igaragaza itandukaniro riri kuri buri ruhande.»

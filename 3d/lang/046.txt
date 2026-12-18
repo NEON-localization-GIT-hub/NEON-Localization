@@ -1,0 +1,132 @@
+🌐«MT»
+&«Iftaħ fajl»
+&«Settings»
+&«Waħħal il-mudell fil-vista»
+&«Kamera»
+&«Dawwar il-mudell b'90°»
+&«Sezzjoni trasversali»
+&«Wireframe»
+&«Riga»
+&«Informazzjoni dwar l-oġġett»
+&«Editur tal-ikoni»
+&«Traduzzjoni personalizzata»
+&«Lura»
+&«Issejvja»
+&«Default»
+&«Ikkopja d-database»
+&«Daqs tal-ikona»
+&«Lingwa»
+&«Mudell demo»
+&«Perspettiva»
+&«Projezzjoni ortografika»
+&«Veduta iżometrika»
+&«Aqleb»
+&«Itfi»
+&«Kwalità tal-malja CAD għal fajls ġodda»
+&«Riżoluzzjoni tal-previżjoni»
+&«Veloċi»
+&«Ibbilanċjat»
+&«Dettaljat»
+&«Sfond ċar»
+&«Kamera assi»
+&«Ma stajtx niftaħ il-fajl. Iċċekkja l-format u l-kontenut tiegħu.»
+&«Qed jiftaħ…»
+&«Tektek żewġ punti fuq il-wiċċ»
+&«Tektek it-tieni punt»
+&«Unitajiet tal-mudell»
+&«mm»
+&«Punti»
+&«Poligoni (trijangoli)»
+&«Dimensjonijiet oriġinali XYZ»
+&«Iddreggja b'subgħajk biex iddawwar il-kamera liberament. Uża żewġ swaba' biex tagħmel zoom u pan. Tektek darbtejn parti biex tiffoka fuqha. Biex tagħmel zoom in, tektek darba, imbagħad tmiss mill-ġdid u ddreggja 'l isfel. Iddreggja 'l fuq biex tagħmel zoom out. Tektek il-buttuna tal-qafas biex il-mudell kollu jkun fil-vista.»
+&«Ikkupjat»
+&«Formati»
+&«Iċċekkja l-input tiegħek»
+&«Sfond»
+&«Ikkanċella l-importazzjoni»
+&«Previżjoni»
+&«Liċenzji»
+&«Saba' waħda biex iddawwar · Żewġ swaba' biex tagħmel zoom u pan»
+&«Ġenerali»
+&«100% huwa d-daqs oriġinali. Il-fatturi tal-iskala huma mmultiplikati flimkien.»
+&«Ikkopja d-database tal-ikoni»
+&«Il-kopja tinkludi d-daqs, il-kuluri u l-SVG mill-abbozz attwali.»
+&«Navigazzjoni u għodod»
+&«Settings u kontrolli»
+&«Kulur»
+&«Kulur attiv»
+&«Ikoni personalizzati»
+&«Oħloq ikona SVG»
+&«Isem tal-ikona»
+&«Uża isem uniku mingħajr spazji. Ittri, numri, underscores (_) u hyphens (-) huma permessi.»
+&«Ikona tat-tħassir»
+&«Ikkonferma t-tħassir»
+&«Ikkopja l-link»
+&«Din l-ikona tintuża fi traduzzjoni. Neħħi l-link għaliha l-ewwel.»
+&«Ikoni fit-test»
+&«Ħassar»
+&«Erġa' agħmel»
+&«Numri tal-linji»
+&«Kebbeb il-linji»
+&«Agħżel»
+&«Ikkopja»
+&«Neħħi»
+&«Linja»
+&«Ikona tad-daħħal»
+&«Kulur attiv»
+&«L-ewwel linja tissettja l-lingwa. Editja t-test bejn « » mingħajr ma tbiddel l-ordni tal-linji. Daħħal ikoni jew links SVG ħdejn it-test jew minfloku. Tista' ddaħħal diversi ikoni f'ringiela. Fuq skala ta' 100%, l-għoli tal-ikona huwa ugwali għad-daqs tat-tipa. Tektek eżempju biex tikkopjah.»
+&«Ma stajtx issalva. Naqqas l-ammont ta' dejta.»
+&«Agħżel il-lingwa»
+&«Kuluri»
+&«Mudell»
+&«Sezzjoni trasversali»
+&«Kuluri mill-fajl»
+&«Dell»
+&«Anti-aliasing»
+&«Daqs tal-fajl»
+&«Format»
+&«Malji»
+&«Truf»
+&«Wisa' · X»
+&«Tul · Y»
+&«Għoli · Z»
+&«Djagonali tal-kaxxa tal-konfini»
+&«Ġeometrija»
+&«Punti b'koordinati identiċi jingħaddu darba għal kull malja. L-għadd tat-truf jinkludi d-djagonali tat-trijangoli.»
+&«STL ma jispeċifikax unitajiet. Unità waħda hija preżunta li hija ugwali għal 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Dwar il-viżiera»
+&«Kalkolu...»
+&«Ma setax jiġi rkuprat il-fajl. Niżżlu fuq it-tagħmir tiegħek u iftħu billi tuża l-buttuna tal-fowlder.»
+&«L-app ma tatx aċċess għall-fajl. Issejvjah fuq it-tagħmir tiegħek u iftħu mill-fowlder.»
+&«Il-fajl huwa vojt. Erġa' niżżlu.»
+&«Ma setax jinstab il-format. Iċċekkja l-estensjoni tal-fajl.»
+&«Dehra tal-mudell»
+&«Xena»
+&«Kwalità u prestazzjoni»
+&«Interfaċċja»
+&«Grilja»
+&«Verifika tal-integrità»
+&«Partijiet konnessi»
+&«Agħżel partijiet individwali bbażati fuq konnessjonijiet bejn il-vertiċi.»
+&«Ħassar»
+&«Tneħħi l-oġġett mix-xena?»
+&«Il-fajl oriġinali jibqa' l-istess.»
+&«Iva»
+&«Le»
+&«Dawwar oġġett»
+&«Distanza»
+&«Angolu»
+&«Polilinja»
+&«Dijametru»
+&«Vertiċi»
+&«Tarf»
+&«Wiċċ»
+&«Neħħi punt»
+&«Pjan»
+&«Tektek l-assi biex tallinja l-eqreb assi orizzontalment. Tektek mill-ġdid biex tiċċirkola bejn il-veduti. Agħfas u żomm l-assi biex tagħżel waħda minn sitt direzzjonijiet. L-ispazjar tal-grilja jibqa' kostanti fuq l-iskrin. Tużax il-grilja għall-kejl.»
+&«Tektek parti tliet darbiet biex tagħżilha. Tektek darba biex tneħħi l-għażla tagħha. Il-verifika tal-integrità tifred partijiet skonnettjati tal-malja. It-tħassir ta' parti jaffettwa biss ix-xena.»
+&«Tista' tgħaqqad sezzjonijiet trasversali. Tektek l-għodda mill-ġdid biex taħbihom jew agħżel "Itfi" biex tirrisettjahom. Biex tkejjel angolu, agħżel it-tieni vertiċi. Biex tkejjel dijametru, agħżel tliet punti fuq iċ-ċirku. ΔXYZ juri d-differenzi tul kull assi.»

@@ -1,0 +1,132 @@
+🌐«ET»
+&«Ava fail»
+&«Seaded»
+&«Mudeli sobitamine vaatesse»
+&«Kaamera»
+&«Mudeli pööramine 90° võrra»
+&«Ristlõige»
+&«Traatvõrk»
+&«Joonlaud»
+&«Objekti teave»
+&«Ikooniredaktor»
+&«Kohandatud tõlge»
+&«Tagasi»
+&«Salvesta»
+&«Vaikimisi»
+&«Andmebaasi kopeerimine»
+&«Ikooni suurus»
+&«Keel»
+&«Demomudel»
+&«Perspektiiv»
+&«Ortograafiline projektsioon»
+&«Isomeetriline vaade»
+&«Pööra ümber»
+&«Lülita välja»
+&«CAD-võrgusilma kvaliteet uute failide jaoks»
+&«Eelvaate eraldusvõime»
+&«Kiire»
+&«Tasakaalustatud»
+&«Detailne»
+&«Hele taust»
+&«Kaamera teljed»
+&«Faili avamine ebaõnnestus. Kontrollige selle vormingut ja sisu.»
+&«Avamine…»
+&«Puudutage kahte punkti pinnal»
+&«Puudutage teist punkti»
+&«Mudeli ühikud»
+&«mm»
+&«Punktid»
+&«Polügoonid (kolmnurgad)»
+&«Algsed XYZ-mõõtmed»
+&«Kaamera vabaks pööramiseks lohistage ühe sõrmega. Suumimiseks ja panoraamimiseks kasutage kahte sõrme. Teravustamise alustamiseks topeltpuudutage osa. Suumimiseks puudutage üks kord, seejärel puudutage uuesti ja lohistage alla. Suumimiseks lohistage üles. Kogu mudeli vaatesse mahutamiseks puudutage raami nuppu.»
+&«Kopeeritud»
+&«Vormingud»
+&«Kontrollige sisendit»
+&«Taust»
+&«Tühista importimine»
+&«Eelvaade»
+&«Litsentsid»
+&«Üks sõrm pööramiseks · Kaks sõrme suumimiseks ja panoraamimiseks»
+&«Üldine»
+&«100% on algne suurus. Skaalategurid korrutatakse kokku.»
+&«Kopeeri ikoonide andmebaas»
+&«Koopia sisaldab praeguse mustandi suurust, värve ja SVG-d.»
+&«Navigeerimine ja tööriistad»
+&«Seaded ja juhtnupud»
+&«Värv»
+&«Aktiivne värv»
+&«Kohandatud ikoonid»
+&«Loo SVG ikoon»
+&«Ikooni nimi»
+&«Kasutage unikaalset nime ilma tühikuteta. Lubatud on tähed, numbrid, alakriipsud (_) ja sidekriipsud (-).»
+&«Kustutamise ikoon»
+&«Kustutamise kinnitamine»
+&«Lingi kopeerimine»
+&«Seda ikooni kasutatakse tõlkes. Eemaldage esmalt link sellele.»
+&«Tekstis olevad ikoonid»
+&«Võta tagasi»
+&«Tee uuesti»
+&«Reanumbrid»
+&«Rea murdmine»
+&«Vali»
+&«Kopeeri»
+&«Tühjenda»
+&«Rida»
+&«Lisamise ikoon»
+&«Aktiivne värv»
+&«Esimene rida määrab keele. Redigeerige teksti märkide « » vahel ilma reajärjekorda muutmata. Lisage SVG ikoone või linke teksti kõrvale või selle asemele. Saate lisada mitu ikooni ritta. 100% skaalal võrdub ikooni kõrgus fondi suurusega. Näite kopeerimiseks puudutage seda.»
+&«Salvestamine ebaõnnestus. Vähendage andmete hulka.»
+&«Keele valimine»
+&«Värvid»
+&«Mudel»
+&«Ristlõige»
+&«Värvid failist»
+&«Vari»
+&«Antialiasing»
+&«Faili suurus»
+&«Formaat»
+&«Võrgusilmad»
+&«Servad»
+&«Laius · X»
+&«Pikkus · Y»
+&«Kõrgus · Z»
+&«Piirava kasti diagonaal»
+&«Geomeetria»
+&«Identsete koordinaatidega punkte loendatakse üks kord võrgusilma kohta. Servade arv hõlmab ka kolmnurkade diagonaale.»
+&«STL ei määra ühikuid. Eeldatakse, et üks ühik on võrdne 1 mm-ga.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Vaataja kohta»
+&«Arvutamine…»
+&«Faili ei õnnestunud alla laadida. Laadige see oma seadmesse alla ja avage see kaustanupu abil.»
+&«Rakendus ei andnud failile juurdepääsu. Salvestage see oma seadmesse ja avage see kaustast.»
+&«Fail on tühi. Laadige see uuesti alla.»
+&«Vormingut ei õnnestunud tuvastada. Kontrollige faililaiendit.»
+&«Mudeli välimus»
+&«Stseen»
+&«Kvaliteet ja jõudlus»
+&«Liides»
+&«Ruudustik»
+&«Terviklikkuse kontroll»
+&«Ühendatud osad»
+&«Valige üksikud osad tippude vaheliste ühenduste põhjal.»
+&«Kustuta»
+&«Kas eemaldada objekt stseenist?»
+&«Algne fail jääb muutmata.»
+&«Jah»
+&«Ei»
+&«Objekti pööramine»
+&«Kaugus»
+&«Nurk»
+&«Polüjoon»
+&«Läbimõõt»
+&«Tipppunkt»
+&«Serv»
+&«Pind»
+&«Punkti eemaldamine»
+&«Tasand»
+&«Lähima telje horisontaalseks joondamiseks puudutage telgi. Vaadete vahel liikumiseks puudutage uuesti. Kuue suuna valimiseks vajutage ja hoidke telgi all. Ruudustiku vahekaugus jääb ekraanil konstantseks. Ärge kasutage ruudustikku mõõtmiseks.»
+&«Detaili valimiseks puudutage seda kolm korda. Valiku tühistamiseks puudutage üks kord. Terviklikkuse kontroll eraldab võrgu lahtiühendatud osad. Detaili kustutamine mõjutab ainult stseeni.»
+&«Saate ristlõikeid kombineerida. Nende peitmiseks puudutage tööriista uuesti või lähtestamiseks valige „Lülita välja“. Nurga mõõtmiseks valige tipp teine. Läbimõõdu mõõtmiseks valige ringil kolm punkti. ΔXYZ näitab erinevusi piki iga telge.»

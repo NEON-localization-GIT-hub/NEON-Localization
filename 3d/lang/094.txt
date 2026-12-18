@@ -1,0 +1,132 @@
+🌐«HAW»
+&«Wehe i ka faila»
+&«Nā hoʻonohonoho»
+&«Hoʻokomo i ke kumu hoʻohālike i ka ʻike»
+&«Kāmela»
+&«Hoʻohuli i ke kumu hoʻohālike ma 90°»
+&«ʻĀpana kea»
+&«Wireframe»
+&«Rula»
+&«ʻIke mea»
+&«Hoʻoponopono ikona»
+&«Unuhi maʻamau»
+&«Hoʻi»
+&«Mālama»
+&«Paʻamau»
+&«Kope i ka waihona ʻikepili»
+&«Nui ikona»
+&«ʻŌlelo»
+&«Kumu hoʻohālike hōʻike»
+&«Kuanaʻike»
+&«Hoʻolālā orthographic»
+&«Nānā isometric»
+&«Hoʻohuli»
+&«E hoʻopau»
+&«ʻAno mesh CAD no nā faila hou»
+&«Hoʻonā mua»
+&«Wikiwiki»
+&«Kaulike»
+&«Kikoʻī»
+&«Hope mālamalama»
+&«Kāmela nā koʻi»
+&«ʻAʻole hiki ke wehe i ka faila. E nānā i kona ʻano a me nā ʻike.»
+&«Ke wehe nei…»
+&«E pā i ʻelua mau kiko ma ka ʻili»
+&«E pā i ka lua o ka kiko»
+&«Nā anakahi hoʻohālike»
+&«mm»
+&«Nā kiko»
+&«Nā Polygons (nā huinakolu)»
+&«Nā ana XYZ kumu»
+&«E kauō me hoʻokahi manamana lima e hoʻohuli manuahi i ke kāmela. E hoʻohana i ʻelua manamana lima e hoʻonui a me ka pan. E pā pālua i kahi ʻāpana e kālele ai ma luna. No ka hoʻonui ʻana, e pā i hoʻokahi manawa, a laila e pā hou a kauō i lalo. E kauō i luna e hoʻonui. E pā i ke pihi mōlina e kūpono i ke kumu hoʻohālike holoʻokoʻa i ka ʻike.»
+&«Kope ʻia»
+&«Nā ʻAno Hana»
+&«E nānā i kāu hoʻokomo»
+&«Ka Hope»
+&«Hoʻōki i ka lawe ʻana mai»
+&«Nānā mua»
+&«Nā Laikini»
+&«Hoʻokahi manamana lima e hoʻohuli · ʻElua manamana lima e hoʻonui a hoʻololi»
+&«Nui»
+&«100% ka nui kumu. Hoʻonui pū ʻia nā kumu unahi.»
+&«Kope i ka waihona ʻikepili ikona»
+&«Hoʻokomo pū ke kope i ka nui, nā kala a me SVG mai ka palapala hoʻolālā o kēia manawa.»
+&«Hoʻokele a me nā mea hana»
+&«Nā hoʻonohonoho a me nā mana»
+&«Waihoʻoluʻu»
+&«Waihoʻoluʻu hana»
+&«Nā ikona maʻamau»
+&«Hana i ka ikona SVG»
+&«Inoa ikona»
+&«E hoʻohana i kahi inoa kū hoʻokahi me ka ʻole o nā hakahaka. ʻAe ʻia nā leka, nā helu, nā underscore (_) a me nā hyphens (-).»
+&«Holoi i ka ikona»
+&«Hōʻoia i ka holoi ʻana»
+&«Kope loulou»
+&«Hoʻohana ʻia kēia ikona i kahi unuhi. Wehe mua i ka loulou iā ia.»
+&«Nā ikona ma ke kikokikona»
+&«Hoʻopau»
+&«Hana hou»
+&«Nā helu laina»
+&«ʻŌwili i nā laina»
+&«Koho»
+&«Kope»
+&«Holoi»
+&«Laina»
+&«Hoʻokomo ikona»
+&«Waihoʻoluʻu hana»
+&«Hoʻonohonoho ka laina mua i ka ʻōlelo. Hoʻoponopono i ka kikokikona ma waena o « » me ka hoʻololi ʻole i ke kaʻina laina. E hoʻokomo i nā ikona SVG a i ʻole nā loulou ma ka ʻaoʻao o ke kikokikona a i ʻole ma kona wahi. Hiki iā ʻoe ke hoʻokomo i kekahi mau ikona i ka lālani. Ma ka unahi 100%, ua like ke kiʻekiʻe o ka ikona me ka nui o ka font. E kaomi i kahi laʻana e kope iā ia.»
+&«ʻAʻole hiki ke mālama. E hōʻemi i ka nui o ka ʻikepili.»
+&«Koho i ka ʻōlelo»
+&«Nā Waihoʻoluʻu»
+&«Kumu Hoʻohālike»
+&«ʻĀpana kea»
+&«Nā Waihoʻoluʻu mai ka faila»
+&«Aka»
+&«Anti-aliasing»
+&«Nui o ka faila»
+&«ʻAno Hoʻohālikelike»
+&«Nā Meshes»
+&«Nā Lihi»
+&«Laulā · X»
+&«Lōʻihi · Y»
+&«Kiʻekiʻe · Z»
+&«Diagonal pahu palena»
+&«Geometry»
+&«Helu ʻia nā kiko me nā hoʻonohonoho like i hoʻokahi manawa no kēlā me kēia mesh. Hoʻokomo pū ka helu lihi i nā diagonals triangle.»
+&«ʻAʻole kuhikuhi ʻo STL i nā ʻāpana. Manaʻo ʻia hoʻokahi ʻāpana e like me 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«E pili ana i ka mea nānā»
+&«Ke helu nei…»
+&«ʻAʻole hiki ke kiʻi i ka faila. Hoʻoiho iā ia i kāu hāmeʻa a wehe iā ia me ka hoʻohana ʻana i ke pihi waihona.»
+&«ʻAʻole i ʻae ka polokalamu i ke komo ʻana i ka faila. E mālama iā ia i kāu hāmeʻa a wehe iā ia mai ka waihona.»
+&«ʻAʻohe mea i loko o ka faila. Hoʻoiho hou iā ia.»
+&«ʻAʻole hiki ke ʻike i ke ʻano. E nānā i ka hoʻonui faila.»
+&«ʻAno hoʻohālike»
+&«Hiʻohiʻona»
+&«Kūlana a me ka hana»
+&«Interface»
+&«Grid»
+&«Nānā pono»
+&«Nā ʻāpana i hoʻopili ʻia»
+&«E koho i nā ʻāpana pākahi ma muli o nā pilina ma waena o nā vertices.»
+&«Holoi»
+&«Wehe i ka mea mai ke kahua?»
+&«E noho mau ka faila kumu.»
+&«ʻAe»
+&«ʻAʻole»
+&«Hoʻohuli i ka mea»
+&«Mamao»
+&«Kihi»
+&«Polyline»
+&«Anawaena»
+&«Vertex»
+&«Lihi»
+&«ʻIli»
+&«Wehe i ke kiko»
+&«ʻIli pālahalaha»
+&«E kaomi i nā axes e hoʻohālikelike i ke axis kokoke loa ma ke ʻano pālahalaha. E kaomi hou e kaʻapuni i nā hiʻohiʻona. E kaomi a paʻa i nā axes e koho i kekahi o nā kuhikuhi ʻeono. Noho mau ka mamao o ka grid ma ka pale. Mai hoʻohana i ka grid no nā ana.»
+&«E kaomi i kahi ʻāpana ʻekolu manawa e koho ai. E kaomi hoʻokahi e wehe iā ia. Hoʻokaʻawale ka nānā pono i nā ʻāpana i hoʻokaʻawale ʻia o ka mesh. ʻO ka holoi ʻana i kahi ʻāpana e pili wale i ke kiʻi.»
+&«Hiki iā ʻoe ke hoʻohui i nā ʻāpana kea. E kaomi hou i ka mea hana e hūnā iā lākou a koho paha iā "E hoʻopau" e hoʻonohonoho hou iā lākou. No ke ana ʻana i kahi kihi, koho i ke kiʻekiʻe kekona. No ke ana ʻana i kahi anawaena, koho i ʻekolu mau kiko ma ka pōʻai. Hōʻike ʻo ΔXYZ i nā ʻokoʻa ma kēlā me kēia axis.»

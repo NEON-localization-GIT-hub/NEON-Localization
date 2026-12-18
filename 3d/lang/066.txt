@@ -1,0 +1,132 @@
+🌐«HMN»
+&«Qhib cov ntaub ntawv»
+&«Chaw teeb tsa»
+&«Haum tus qauv hauv qhov pom»
+&«Lub koob yees duab»
+&«Tig tus qauv los ntawm 90°»
+&«Ntu hla»
+&«Wireframe»
+&«Tus pas ntsuas»
+&«Cov ntaub ntawv khoom»
+&«Tus kho icon»
+&«Kev txhais lus tshwj xeeb»
+&«Rov qab»
+&«Txuag»
+&«Lub neej ntawd»
+&«Luam cov ntaub ntawv database»
+&«Qhov loj ntawm lub cim»
+&«Hom lus»
+&«Tus qauv qhia»
+&«Kev pom»
+&«Kev kwv yees Orthographic»
+&«Kev pom isometric»
+&«Tig rov qab»
+&«Tua»
+&«CAD mesh zoo rau cov ntaub ntawv tshiab»
+&«Kev daws teeb meem saib ua ntej»
+&«Ceev»
+&«Sib npaug»
+&«Paub meej»
+&«Lub keeb kwm yav dhau kaj»
+&«Lub koob yees duab axes»
+&«Tsis tuaj yeem qhib cov ntaub ntawv. Xyuas nws hom ntawv thiab cov ntsiab lus.»
+&«Qhib…»
+&«Coj mus rhaub ob lub ntsiab lus ntawm qhov chaw»
+&«Coj mus rhaub lub ntsiab lus thib ob»
+&«Cov chav qauv»
+&«mm»
+&«Cov ntsiab lus»
+&«Cov duab peb ceg (peb ceg)»
+&«Qhov ntev XYZ qub»
+&«Luag nrog ib tug ntiv tes kom tig lub koob yees duab tau yooj yim. Siv ob tug ntiv tes los zoom thiab pan. Coj ob zaug rau ib feem kom tsom mus rau nws. Txhawm rau zoom rau hauv, coj mus rhaub ib zaug, tom qab ntawd kov dua thiab rub mus rau hauv qab. Coj mus rhaub rau saum toj kom zoom tawm. Coj mus rhaub lub pob thav duab kom haum rau tag nrho cov qauv hauv qhov pom.»
+&«Luam Lawm»
+&«Hom Ntawv»
+&«Xyuas koj cov ntaub ntawv»
+&«Keeb Kwm»
+&«Tshem Tawm Kev Ntshuam»
+&«Saib Ua Ntej»
+&«Daim Ntawv Tso Cai»
+&«Ib tug ntiv tes los tig · Ob tug ntiv tes los zoom thiab pan»
+&«Dav Dav»
+&«100% yog qhov loj thawj. Cov ntsuas ntsuas raug sib npaug ua ke.»
+&«Luam cov ntaub ntawv cim»
+&«Daim ntawv theej suav nrog qhov loj me, xim thiab SVG los ntawm daim ntawv qauv tam sim no.»
+&«Kev Taw Qhia thiab cov cuab yeej»
+&«Chaw thiab kev tswj»
+&«Xim»
+&«Xim nquag»
+&«Cov cim kev cai»
+&«Tsim cov cim SVG»
+&«Lub npe cim»
+&«Siv lub npe tshwj xeeb yam tsis muaj qhov chaw. Cov ntawv, cov lej, cov cim hauv qab (_) thiab cov cim hyphen (-) raug tso cai.»
+&«Rho tawm lub cim»
+&«Paub meej tias rho tawm»
+&«Luam qhov txuas»
+&«Lub cim no siv rau hauv kev txhais lus. Tshem qhov txuas mus rau nws ua ntej.»
+&«Cov cim hauv cov ntawv nyeem»
+&«Rov ua dua»
+&«Rov ua dua»
+&«Cov lej kab»
+&«Qhwv cov kab»
+&«Xaiv»
+&«Luam»
+&«Tshem tawm»
+&«Kab»
+&«Ntxig lub cim»
+&«Xim nquag»
+&«Kab thawj zaug teeb tsa hom lus. Kho cov ntawv nyeem ntawm « » yam tsis hloov qhov kev txiav txim ntawm kab. Ntxig SVG cov cim lossis cov txuas ntawm ib sab ntawm cov ntawv nyeem lossis hauv nws qhov chaw. Koj tuaj yeem ntxig ntau lub cim ua kab. Ntawm qhov ntsuas 100%, qhov siab ntawm lub cim sib npaug rau qhov loj ntawm cov ntawv. Coj mus rhaub ib qho piv txwv kom theej nws.»
+&«Tsis tuaj yeem txuag tau. Txo qhov ntau ntawm cov ntaub ntawv.»
+&«Xaiv hom lus»
+&«Xim»
+&«Qauv»
+&«Ntu hla»
+&«Xim los ntawm cov ntaub ntawv»
+&«Duab ntxoov ntxoo»
+&«Anti-aliasing»
+&«Loj ntawm cov ntaub ntawv»
+&«Hom ntawv»
+&«Meshes»
+&«Ntug»
+&«Dav · X»
+&«Ntev · Y»
+&«Qhov siab · Z»
+&«Kab pheeb ces kaum ntawm lub thawv»
+&«Geometry»
+&«Cov ntsiab lus uas muaj cov kev sib koom ua ke zoo sib xws raug suav ib zaug rau ib lub mesh. Cov ntug suav nrog cov kab pheeb ces kaum ntawm daim duab peb ceg.»
+&«STL tsis qhia meej cov chav. Ib chav xav tias sib npaug 1 hli.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Hais txog tus saib»
+&«Xam…»
+&«Tsis tuaj yeem rov qab tau cov ntaub ntawv. Rub tawm rau hauv koj lub cuab yeej thiab qhib nws siv lub pob ntawv tais ceev tseg.»
+&«Lub app tsis tau tso cai nkag mus rau cov ntaub ntawv. Khaws nws rau hauv koj lub cuab yeej thiab qhib nws los ntawm daim ntawv tais ceev tseg.»
+&«Cov ntaub ntawv khoob. Rub tawm dua.»
+&«Tsis tuaj yeem nrhiav tau hom ntawv. Tshawb xyuas qhov txuas ntxiv ntawm cov ntaub ntawv.»
+&«Qhov tsos ntawm tus qauv»
+&«Qhov xwm txheej»
+&«Qhov zoo thiab kev ua tau zoo»
+&«Kev sib txuas»
+&«Daim phiaj»
+&«Kev kuaj xyuas kev ncaj ncees»
+&«Cov khoom sib txuas»
+&«Xaiv cov khoom sib cais raws li kev sib txuas ntawm cov vertices.»
+&«Rho tawm»
+&«Tshem tawm cov khoom ntawm qhov xwm txheej?»
+&«Cov ntaub ntawv qub yuav tseem tsis hloov pauv.»
+&«Yog»
+&«Tsis yog»
+&«Tig khoom»
+&«Qhov deb»
+&«Lub kaum sab xis»
+&«Polyline»
+&«Txoj kab uas hla»
+&«Vertex»
+&«Ntug»
+&«Nto»
+&«Tshem tawm qhov taw tes»
+&«Npoo tiaj»
+&«Coj mus rhaub cov axes kom phim qhov axis ze tshaj plaws kab rov tav. Coj mus rhaub dua kom tig rov qab los ntawm cov kev pom. Nias thiab tuav cov axes kom xaiv ib qho ntawm rau qhov kev taw qhia. Qhov sib nrug ntawm daim phiaj xwm nyob ruaj khov ntawm qhov screen. Tsis txhob siv daim phiaj xwm rau kev ntsuas.»
+&«Coj mus rhaub ib feem peb zaug kom xaiv nws. Coj mus rhaub ib zaug kom tsis txhob xaiv nws. Kev kuaj xyuas kev ncaj ncees cais cov khoom tsis sib txuas ntawm lub mesh. Kev rho tawm ib feem tsuas yog cuam tshuam rau qhov xwm txheej xwb.»
+&«Koj tuaj yeem sib xyaw ua ke cov ntu hla. Coj mus rhaub lub cuab yeej dua kom zais lawv lossis xaiv "Tua" kom rov pib dua lawv. Txhawm rau ntsuas lub kaum sab xis, xaiv qhov thib ob ntawm vertex. Txhawm rau ntsuas txoj kab uas hla, xaiv peb lub ntsiab lus ntawm lub voj voog. ΔXYZ qhia qhov sib txawv ntawm txhua txoj kab.»

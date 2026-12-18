@@ -1,0 +1,132 @@
+🌐«CEB»
+&«Ablihi ang file»
+&«Mga Setting»
+&«Ihaom ang modelo sa view»
+&«Kamera»
+&«I-rotate ang modelo og 90°»
+&«Cross section»
+&«Wireframe»
+&«Ruler»
+&«Impormasyon sa butang»
+&«Editor sa icon»
+&«Custom translation»
+&«Balik»
+&«I-save»
+&«Default»
+&«Kopyaha ang database»
+&«Gidak-on sa icon»
+&«Pinulongan»
+&«Demo model»
+&«Perspektibo»
+&«Orthographic projection»
+&«Isometric view»
+&«Baliha»
+&«Palonga»
+&«Kalidad sa CAD mesh para sa bag-ong mga file»
+&«Resolusyon sa preview»
+&«Paspas»
+&«Balanse»
+&«Detalyado»
+&«Kahayag sa background»
+&«Kamera mga axes»
+&«Dili maablihan ang file. Susiha ang pormat ug mga sulod niini.»
+&«Pag-abli…»
+&«I-tap ang duha ka punto sa ibabaw»
+&«I-tap ang ikaduhang punto»
+&«Mga yunit sa modelo»
+&«mm»
+&«Mga Punto»
+&«Mga Polygon (mga trianggulo)»
+&«Orihinal nga mga dimensyon sa XYZ»
+&«I-drag gamit ang usa ka tudlo aron gawasnon nga i-rotate ang camera. Gamita ang duha ka tudlo aron mag-zoom ug mag-pan. Doble-tap ang usa ka bahin aron mag-focus niini. Aron mag-zoom in, i-tap kausa, dayon hikapa pag-usab ug i-drag paubos. I-drag pataas aron mag-zoom out. I-tap ang buton sa frame aron mohaom ang tibuok modelo sa panan-aw.»
+&«Gikopya»
+&«Mga Format»
+&«Susiha ang imong input»
+&«Background»
+&«Kanselahon ang import»
+&«Preview»
+&«Mga Lisensya»
+&«Usa ka tudlo aron i-rotate · Duha ka tudlo aron i-zoom ug i-pan»
+&«Kinatibuk-an»
+&«100% ang orihinal nga gidak-on. Ang mga scale factor gipadaghan.»
+&«Kopyaha ang database sa icon»
+&«Ang kopya naglakip sa gidak-on, mga kolor ug SVG gikan sa kasamtangang draft.»
+&«Nabigasyon ug mga himan»
+&«Mga setting ug kontrol»
+&«Kolor»
+&«Aktibo nga kolor»
+&«Mga custom nga icon»
+&«Paghimo og SVG icon»
+&«Ngalan sa icon»
+&«Gamita ang talagsaon nga ngalan nga walay mga espasyo. Gitugotan ang mga letra, numero, underscore (_) ug hyphen (-).»
+&«I-delete ang icon»
+&«Kumpirmahi ang pagtangtang»
+&«Kopyaha ang link»
+&«Kini nga icon gigamit sa usa ka hubad. Kuhaa una ang link niini.»
+&«Mga icon sa teksto»
+&«I-undo»
+&«I-redo»
+&«Mga numero sa linya»
+&«I-wrap ang mga linya»
+&«Pilia»
+&«Kopyaha»
+&«Tangtanga»
+&«Linya»
+&«Isulod ang icon»
+&«Aktibo nga kolor»
+&«Ang unang linya nagtakda sa pinulongan. I-edit ang teksto tali sa « » nga dili usbon ang han-ay sa linya. Isulod ang mga icon sa SVG o mga link tupad sa teksto o sa lugar niini. Mahimo kang magsulod og daghang mga icon sa usa ka laray. Sa 100% nga sukod, ang gitas-on sa icon katumbas sa gidak-on sa font. I-tap ang usa ka ehemplo aron kopyahon kini.»
+&«Dili ma-save. Bawasan ang gidaghanon sa datos.»
+&«Pilia ang pinulongan»
+&«Mga Kolor»
+&«Modelo»
+&«Cross section»
+&«Mga Kolor gikan sa file»
+&«Shadow»
+&«Anti-aliasing»
+&«Gidak-on sa file»
+&«Pormat»
+&«Mga Mesh»
+&«Mga Ngilit»
+&«Lapad · X»
+&«Gitas-on · Y»
+&«Gitas-on · Z»
+&«Bounding box diagonal»
+&«Geometry»
+&«Ang mga punto nga adunay parehas nga mga coordinate giihap kausa matag mesh. Ang ihap sa ngilit naglakip sa mga diagonal sa triangle.»
+&«Ang STL wala magtino sa mga yunit. Ang usa ka yunit giisip nga katumbas sa 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Mahitungod sa viewer»
+&«Nagkalkulo…»
+&«Dili makuha ang file. I-download kini sa imong device ug ablihi kini gamit ang buton sa folder.»
+&«Wala gihatagan og access sa app ang file. I-save kini sa imong device ug ablihi kini gikan sa folder.»
+&«Walay sulod ang file. I-download kini pag-usab.»
+&«Dili makita ang format. Susiha ang extension sa file.»
+&«Hitsura sa modelo»
+&«Eksena»
+&«Kalidad ug performance»
+&«Interface»
+&«Grid»
+&«Pagsusi sa integridad»
+&«Mga konektadong bahin»
+&«Pilia ang indibidwal nga mga bahin base sa mga koneksyon tali sa mga vertex.»
+&«Pagtangtang»
+&«Kuhaa ang butang gikan sa eksena?»
+&«Ang orihinal nga file magpabilin nga dili mausab.»
+&«Oo»
+&«Dili»
+&«I-rotate ang butang»
+&«Distansya»
+&«Anggulo»
+&«Polyline»
+&«Diametro»
+&«Vertex»
+&«Ngilit»
+&«Ibabaw»
+&«Kuhaa ang punto»
+&«Plano»
+&«I-tap ang mga axes aron i-align ang pinakaduol nga axis nga pinahigda. I-tap pag-usab aron magbalik-balik sa mga view. Pindota ug kupti ang mga axes aron makapili og usa sa unom ka direksyon. Ang grid spacing magpabilin nga parehas sa screen. Ayaw gamita ang grid para sa mga pagsukod.»
+&«I-tap ang usa ka bahin sa tulo ka beses aron mapili kini. I-tap kausa aron dili kini mapili. Ang integridad check nagbulag sa mga wala nay koneksyon nga mga bahin sa mesh. Ang pagtangtang sa usa ka bahin makaapekto lamang sa talan-awon.»
+&«Mahimo nimong i-combine ang mga cross section. I-tap pag-usab ang tool aron itago kini o pilia ang "I-off" aron i-reset kini. Aron masukod ang usa ka anggulo, pilia ang vertex sa ikaduha. Aron masukod ang usa ka diametro, pilia ang tulo ka punto sa lingin. Ang ΔXYZ nagpakita sa mga kalainan sa matag ehe.»

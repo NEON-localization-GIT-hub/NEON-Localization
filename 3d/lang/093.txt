@@ -1,0 +1,132 @@
+🌐«SM»
+&«Tatala le faila»
+&«Fa'atulagaga»
+&«Fa'afetaui le fa'ata'ita'iga i le va'aiga»
+&«Meapueata»
+&«Fa'ata'amilo le fa'ata'ita'iga i le 90°»
+&«Va'aiga fa'alava»
+&«Fa'avaa uaea»
+&«Mea fua»
+&«Fa'amatalaga o mea faitino»
+&«Fa'atonu o ata»
+&«Fa'aliliuga fa'apitoa»
+&«Toe fo'i»
+&«Sefe»
+&«Fa'aletonu»
+&«Kopi le fa'amaumauga»
+&«Tele o le ata»
+&«Gagana»
+&«Fa'ata'ita'iga fa'ata'ita'i»
+&«Va'aiga»
+&«Fa'aaliga fa'asolo»
+&«Va'aiga isometric»
+&«Fa'aliliu»
+&«Tape»
+&«Tulaga lelei o le CAD mesh mo faila fou»
+&«I'uga muamua»
+&«Vave»
+&«Paleni»
+&«Auiliili»
+&«Tala'aga malamalama»
+&«Meapueata axes»
+&«E le mafai ona tatala le faila. Siaki lona faatulagaga ma mea o loʻo i totonu.»
+&«Tatala…»
+&«Tap i ni vaega se lua i luga o le fogāeleele»
+&«Tap i le vaega lona lua»
+&«Iunite faʻataʻitaʻiga»
+&«mm»
+&«Points»
+&«Polygons (tafatolu)»
+&«Fua muamua o le XYZ»
+&«Toso i le tamatamailima e tasi e faʻataʻamilo ai le meapueata ma le saoloto. Faaaoga tamatamailima e lua e faʻalautele ma faʻaseʻe. Tap faalua se vaega e taulaʻi i ai. Ina ia faʻalautele, tap tasi, ona toe paʻi lea ma toso i lalo. Toso i luga e faʻalautele ai. Tap le faamau o le faʻavaa e fetaui ma le faʻataʻitaʻiga atoa o loʻo vaʻaia.»
+&«Kopiina»
+&«Faatulagaga»
+&«Siaki lau fa'aofi»
+&«Tala'aga»
+&«Fa'aleaogaina le fa'aulufaleina mai»
+&«Va'aiga Muamua»
+&«Laisene»
+&«Tasi le tamatamailima e fa'ata'amilo · Tamailima e lua e fa'alautele ma fa'ase'e»
+&«Lautele»
+&«100% o le tele muamua. O vaega o le fua e fa'ateleina fa'atasi.»
+&«Kopi le fa'amaumauga o ata»
+&«O le kopi e aofia ai le tele, lanu ma le SVG mai le ata o lo'o iai nei.»
+&«Fa'atautaia ma meafaigaluega»
+&«Fa'atulagaga ma pulega»
+&«Lanu»
+&«Lanu galue»
+&«Ata fa'apitoa»
+&«Fausia le ata SVG»
+&«Igoa o le ata»
+&«Faaaoga se igoa tulaga ese e aunoa ma ni avanoa. E fa'atagaina mata'itusi, numera, fa'ailoga fa'alalo (_) ma fa'ailoga (-).»
+&«Tape le ata»
+&«Fa'amaonia le tapeina»
+&«Kopi le so'otaga»
+&«O lenei ata e fa'aaogaina i se fa'aliliuga. Ave'ese muamua le so'otaga i ai.»
+&«Ata i tusitusiga»
+&«Fa'aleaogaina»
+&«Toe fai»
+&«Numera o laina»
+&«Afifi laina»
+&«Filifili»
+&«Kopi»
+&«Fa'amama»
+&«Laina»
+&«Fa'aofi le ata»
+&«Lanu galue»
+&«O le laina muamua e fa'atulaga ai le gagana. Fa'asa'o le tusitusiga i le va o le « » e aunoa ma le suia o le fa'asologa o laina. Fa'aofi ata SVG po'o so'otaga i tafatafa o le tusitusiga po'o lona nofoaga. E mafai ona e fa'aofi ni ata se tele i se laina. I le fua fa'atatau 100%, e tutusa le maualuga o le ata ma le tele o le mata'itusi. Tap se fa'ata'ita'iga e kopi ai.»
+&«E le mafai ona sefe. Fa'aitiitia le aofa'i o fa'amatalaga.»
+&«Filifili le gagana»
+&«Lanu»
+&«Fa'ata'ita'iga»
+&«Va'aiga fa'alava»
+&«Lanu mai le faila»
+&«Ata»
+&«Anti-aliasing»
+&«Tele o le faila»
+&«Fa'atulagaga»
+&«Meshes»
+&«Pito»
+&«Laulau · X»
+&«Umi · Y»
+&«Maualuga · Z»
+&«Fa'asologa o le pusa tuaoi»
+&«Fa'ata'atiaga»
+&«O togi e tutusa lelei fa'amaopoopoga e faitauina fa'atasi i le mesh. O le faitauga o pito e aofia ai fa'asologa o tafatolu.»
+&«E le fa'amaoti mai e le STL ni iunite. E manatu e tutusa le tasi le iunite ma le 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«E uiga i le tagata matamata»
+&«Fuafuaina…»
+&«E le mafai ona toe maua le faila. La'uina mai i lau masini ma tatala i le fa'aaogaina o le fa'amau o le faila.»
+&«E le'i fa'atagaina e le polokalama le avanoa i le faila. Seivia i lau masini ma tatala mai le faila.»
+&«Ua gaogao le faila. Toe la'uina mai.»
+&«E le'i mafai ona iloa le faatulagaga. Siaki le fa'aopoopoga o le faila.»
+&«Foliga o le fa'ata'ita'iga»
+&«Va'aiga»
+&«Tulaga lelei ma le fa'atinoga»
+&«Fa'aoga»
+&«Grid»
+&«Siaki le sa'o»
+&«Vaega ua feso'ota'i»
+&«Filifili vaega ta'itasi e fa'atatau i feso'ota'iga i le va o pito.»
+&«Tape»
+&«Ave'ese le mea mai le vaaiga?»
+&«O le a tumau pea le faila muamua e le suia.»
+&«Ioe»
+&«Leai»
+&«Fa'ata'amilomilo le mea»
+&«Mamao»
+&«Tulimanu»
+&«Polyline»
+&«Lapo'a»
+&«Vertex»
+&«Pito»
+&«Luga»
+&«Ave'ese le tulaga»
+&«Lau laugatasi»
+&«Tatau ia 'au e fa'atulaga ai le 'au e lata ane i le fa'alava. Tatau toe tatau e fa'ata'amilo i va'aiga. Oomi ma uu 'au e filifili ai se tasi o itu e ono. E tumau pea le va o le grid i luga o le lau. Aua le fa'aaogaina le grid mo fua.»
+&«Tatau se vaega fa'atolu e filifili ai. Tatau fa'atasi e aveese ai le filifiliga. O le siakiina o le fa'amaoni e vavae'ese ai vaega ua motusia o le upega. O le tapeina o se vaega e na'o le a'afia ai o le vaaiga.»
+&«E mafai ona e tu'ufa'atasia vaega fa'alava. Tatau toe tatau le meafaigaluega e nana ai pe filifili le "Tape" e toe setiina ai. Mo le fuaina o se tulimanu, filifili le tulaga lona lua o le vertex. Mo le fuaina o se lautele, filifili ni tulaga se tolu i luga o le li'o. O loʻo faʻaalia e le ΔXYZ eseesega i itu taʻitasi.»

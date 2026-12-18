@@ -1,0 +1,132 @@
+🌐«RO»
+&«Deschide fișier»
+&«Setări»
+&«Potrivire model în vizualizare»
+&«Cameră»
+&«Rotire model cu 90°»
+&«Secțiune transversală»
+&«Cadru de sârmă»
+&«Riglă»
+&«Informații despre obiect»
+&«Editor de pictograme»
+&«Traducere personalizată»
+&«Înapoi»
+&«Salvare»
+&«Implicit»
+&«Copiere bază de date»
+&«Dimensiune pictogramă»
+&«Limbă»
+&«Model demonstrativ»
+&«Perspectivă»
+&«Proiecție ortografică»
+&«Vizualizare izometrică»
+&«Inversare»
+&«Dezactivare»
+&«Calitatea plasei CAD pentru fișierele noi»
+&«Rezoluție previzualizare»
+&«Rapid»
+&«Echilibrat»
+&«Detaliat»
+&«Fundal deschis»
+&«Cameră axe»
+&«Nu s-a putut deschide fișierul. Verificați formatul și conținutul acestuia.»
+&«Se deschide…»
+&«Atingeți două puncte pe suprafață»
+&«Atingeți al doilea punct»
+&«Unități model»
+&«mm»
+&«Puncte»
+&«Poligoane (triunghiuri)»
+&«Dimensiuni XYZ originale»
+&«Trageți cu un deget pentru a roti liber camera. Folosiți două degete pentru a mări și a panorama. Atingeți de două ori o parte pentru a focaliza pe ea. Pentru a mări, atingeți o dată, apoi atingeți din nou și trageți în jos. Trageți în sus pentru a micșora. Atingeți butonul cadru pentru a încadra întregul model în vizualizare.»
+&«Copiat»
+&«Formate»
+&«Verificați datele introduse»
+&«Fundal»
+&«Anulați importul»
+&«Previzualizare»
+&«Licențe»
+&«Un deget pentru rotire · Două degete pentru zoom și panoramare»
+&«General»
+&«100% este dimensiunea originală. Factorii de scalare sunt înmulțiți.»
+&«Copiați baza de date cu pictograme»
+&«Copia include dimensiunea, culorile și SVG-ul din schița curentă.»
+&«Navigare și instrumente»
+&«Setări și controale»
+&«Culoare»
+&«Culoare activă»
+&«Pictograme personalizate»
+&«Creați pictogramă SVG»
+&«Nume pictogramă»
+&«Folosiți un nume unic fără spații. Sunt permise literele, numerele, sublinierile (_) și cratimele (-).»
+&«Pictogramă Ștergere»
+&«Confirmare ștergere»
+&«Copiere link»
+&«Această pictogramă este utilizată într-o traducere. Eliminați mai întâi linkul către ea.»
+&«Pictograme în text»
+&«Anulare»
+&«Refacere»
+&«Numere de linie»
+&«Încadrare linii»
+&«Selectare»
+&«Copiere»
+&«Ștergere»
+&«Linie»
+&«Pictogramă Inserare»
+&«Culoare activă»
+&«Prima linie setează limba. Editați textul dintre « » fără a modifica ordinea liniilor. Inserați pictograme sau linkuri SVG lângă text sau în locul acestuia. Puteți insera mai multe pictograme la rând. La o scară de 100%, înălțimea pictogramei este egală cu dimensiunea fontului. Atingeți un exemplu pentru a-l copia.»
+&«Nu s-a putut salva. Reduceți cantitatea de date.»
+&«Alegeți limba»
+&«Culori»
+&«Model»
+&«Secțiune transversală»
+&«Culori din fișier»
+&«Umbră»
+&«Anti-aliasing»
+&«Dimensiune fișier»
+&«Format»
+&«Plase»
+&«Muchii»
+&«Lățime · X»
+&«Lungime · Y»
+&«Înălțime · Z»
+&«Diagonală casetă de delimitare»
+&«Geometrie»
+&«Punctele cu coordonate identice sunt numărate o dată per plasă. Numărul de muchii include diagonalele triunghiurilor.»
+&«STL nu specifică unități. Se presupune că o unitate este egală cu 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Despre vizualizator»
+&«Se calculează…»
+&«Nu s-a putut recupera fișierul. Descărcați-l pe dispozitiv și deschideți-l folosind butonul folder.»
+&«Aplicația nu a acordat acces la fișier. Salvați-l pe dispozitiv și deschideți-l din folder.»
+&«Fișierul este gol. Descărcați-l din nou.»
+&«Nu s-a putut detecta formatul. Verificați extensia fișierului.»
+&«Aspectul modelului»
+&«Scenă»
+&«Calitate și performanță»
+&«Interfață»
+&«Grilă»
+&«Verificare integritate»
+&«Părți conectate»
+&«Selectați părți individuale pe baza conexiunilor dintre vârfuri.»
+&«Ștergere»
+&«Eliminați obiectul din scenă?»
+&«Fișierul original va rămâne neschimbat.»
+&«Da»
+&«Nu»
+&«Rotește obiectul»
+&«Distanță»
+&«Unghi»
+&«Polilinie»
+&«Diametru»
+&«Vârf»
+&«Margine»
+&«Suprafață»
+&«Elimină punct»
+&«Plan»
+&«Atingeți axele pentru a alinia cea mai apropiată axă pe orizontală. Atingeți din nou pentru a parcurge vizualizările. Apăsați și mențineți apăsat pe axe pentru a alege una dintre cele șase direcții. Spațierea grilei rămâne constantă pe ecran. Nu utilizați grila pentru măsurători.»
+&«Atingeți o parte de trei ori pentru a o selecta. Atingeți o dată pentru a o deselecta. Verificarea integrității separă părțile deconectate ale plasei. Ștergerea unei părți afectează doar scena.»
+&«Puteți combina secțiuni transversale. Atingeți din nou instrumentul pentru a le ascunde sau alegeți „Dezactivare” pentru a le reseta. Pentru a măsura un unghi, selectați vârful în al doilea rând. Pentru a măsura un diametru, selectați trei puncte pe cerc. ΔXYZ arată diferențele de-a lungul fiecărei axe.»

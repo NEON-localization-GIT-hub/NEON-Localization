@@ -1,0 +1,132 @@
+🌐«SW»
+&«Fungua faili»
+&«Mipangilio»
+&«Toa modeli inayoonekana»
+&«Kamera»
+&«Zungusha modeli kwa 90°»
+&«Sehemu mtambuka»
+&«Fremu ya Waya»
+&«Rula»
+&«Taarifa ya kitu»
+&«Kihariri cha aikoni»
+&«Tafsiri maalum»
+&«Nyuma»
+&«Hifadhi»
+&«Chaguo-msingi»
+&«Nakili hifadhidata»
+&«Ukubwa wa aikoni»
+&«Lugha»
+&«Mfano wa onyesho»
+&«Mtazamo»
+&«Onyesho la Orthografia»
+&«Mwonekano wa kiisometriki»
+&«Geuza»
+&«Zima»
+&«Ubora wa matundu ya CAD kwa faili mpya»
+&«Ubora wa hakikisho»
+&«Haraka»
+&«Sawa»
+&«Kina»
+&«Mandharinyuma nyepesi»
+&«Kamera shoka»
+&«Haikuweza kufungua faili. Angalia umbizo na yaliyomo.»
+&«Inafungua…»
+&«Gusa sehemu mbili kwenye uso»
+&«Gusa sehemu ya pili»
+&«Vitengo vya modeli»
+&«mm»
+&«Pointi»
+&«Poligoni (pembetatu)»
+&«Vipimo vya XYZ Asili»
+&«Buruta kwa kidole kimoja ili kuzungusha kamera kwa uhuru. Tumia vidole viwili kukuza na kugeuza. Gusa mara mbili sehemu ili kuilenga. Ili kukuza, gusa mara moja, kisha gusa tena na buruta chini. Buruta juu ili kukuza nje. Gusa kitufe cha fremu ili kutoshea modeli nzima inayoonekana.»
+&«Imenakiliwa»
+&«Miundo»
+&«Angalia ingizo lako»
+&«Usuli»
+&«Ghairi uingizaji»
+&«Hakikisho»
+&«Leseni»
+&«Kidole kimoja cha kuzungusha · Vidole viwili vya kukuza na kugeuza»
+&«Jumla»
+&«100% ni ukubwa wa asili. Vigezo vya kipimo huzidishwa pamoja.»
+&«Hifadhidata ya aikoni ya kunakili»
+&«Nakala inajumuisha ukubwa, rangi na SVG kutoka kwa rasimu ya sasa.»
+&«Usogezaji na zana»
+&«Mipangilio na vidhibiti»
+&«Rangi»
+&«Rangi inayotumika»
+&«Aikoni maalum»
+&«Unda aikoni ya SVG»
+&«Jina la aikoni»
+&«Tumia jina la kipekee bila nafasi. Herufi, nambari, mistari chini (_) na vistari (-) vinaruhusiwa.»
+&«Futa aikoni»
+&«Thibitisha kufutwa»
+&«Nakili kiungo»
+&«Aikoni hii inatumika katika tafsiri. Ondoa kiungo chake kwanza.»
+&«Aikoni katika maandishi»
+&«Tendua»
+&«Rudia»
+&«Nambari za mistari»
+&«Funga mistari»
+&«Chagua»
+&«Nakili»
+&«Futa»
+&«Mstari»
+&«Ingiza aikoni»
+&«Rangi inayotumika»
+&«Mstari wa kwanza unaweka lugha. Hariri maandishi kati ya « » bila kubadilisha mpangilio wa mstari. Ingiza aikoni za SVG au viungo kando ya maandishi au mahali pake. Unaweza kuingiza aikoni kadhaa mfululizo. Kwa kipimo cha 100%, urefu wa aikoni ni sawa na ukubwa wa fonti. Gusa mfano ili kuinakili.»
+&«Haikuweza kuhifadhi. Punguza kiasi cha data.»
+&«Chagua lugha»
+&«Rangi»
+&«Mfano»
+&«Sehemu mtambuka»
+&«Rangi kutoka kwa faili»
+&«Kivuli»
+&«Kinga ya kutenganisha»
+&«Ukubwa wa faili»
+&«Umbizo»
+&«Meshes»
+&«Kingo»
+&«Upana · X»
+&«Urefu · Y»
+&«Urefu · Z»
+&«Kisanduku cha mlalo kinachozunguka»
+&«Jiometri»
+&«Pointi zenye viwianishi sawa huhesabiwa mara moja kwa kila mesh. Idadi ya kingo inajumuisha mlalo wa pembetatu.»
+&«STL haibainishi vitengo. Kitengo kimoja kinadhaniwa kuwa sawa na 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Kuhusu mtazamaji»
+&«Kuhesabu…»
+&«Haikuweza kupata faili. Ipakue kwenye kifaa chako na uifungue kwa kutumia kitufe cha folda.»
+&«Programu haikutoa idhini ya kufikia faili. Ihifadhi kwenye kifaa chako na uifungue kutoka kwenye folda.»
+&«Faili ni tupu. Ipakue tena.»
+&«Haikuweza kugundua umbizo. Angalia kiendelezi cha faili.»
+&«Muonekano wa modeli»
+&«Mandhari»
+&«Ubora na utendaji»
+&«Kiolesura»
+&«Gridi»
+&«Ukaguzi wa uadilifu»
+&«Sehemu zilizounganishwa»
+&«Chagua sehemu za kibinafsi kulingana na miunganisho kati ya vipeo.»
+&«Futa»
+&«Ondoa kitu kutoka kwenye eneo la tukio?»
+&«Faili ya asili haitabadilika.»
+&«Ndiyo»
+&«Hapana»
+&«Zungusha kitu»
+&«Umbali»
+&«Pembe»
+&«Poliline»
+&«Kipenyo»
+&«Kipeo»
+&«Ukingo»
+&«Uso»
+&«Ondoa nukta»
+&«Bapa»
+&«Gusa shoka ili kupanga mhimili ulio karibu zaidi kwa usawa. Gusa tena ili kuzunguka mitazamo. Bonyeza na ushikilie shoka ili kuchagua moja kati ya pande sita. Nafasi ya gridi inabaki sawa kwenye skrini. Usitumie gridi kwa vipimo.»
+&«Gusa sehemu mara tatu ili kuichagua. Gusa mara moja ili kuiondoa kwenye uteuzi. Ukaguzi wa uadilifu hutenganisha sehemu zilizounganishwa za wavu. Kufuta sehemu huathiri tu eneo.»
+&«Unaweza kuchanganya sehemu mtambuka. Gusa kifaa tena ili kuzificha au chagua "Zima" ili kuziweka upya. Ili kupima pembe, chagua pili ya kipeo. Ili kupima kipenyo, chagua nukta tatu kwenye duara. ΔXYZ inaonyesha tofauti katika kila mhimili.»

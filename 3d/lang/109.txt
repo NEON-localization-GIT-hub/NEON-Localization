@@ -1,0 +1,132 @@
+🌐«AST»
+&«Abrir ficheru»
+&«Axustes»
+&«Encadrar el modelu»
+&«Cámara»
+&«Xirar el modelu 90°»
+&«Seición»
+&«Filame»
+&«Regla»
+&«Información del oxetu»
+&«Editor d’iconos»
+&«Traducción personalizada»
+&«Atrás»
+&«Guardar»
+&«Predetermináu»
+&«Copiar la base de datos»
+&«Tamañu de los iconos»
+&«Llingua»
+&«Modelu de prueba»
+&«Perspeutiva»
+&«Proyeición ortográfica»
+&«Vista isométrica»
+&«Invertir»
+&«Desactivar»
+&«Calidá de la malla CAD pa los ficheros siguientes»
+&«Resolución de la vista previa»
+&«Rápidu»
+&«Equilibráu»
+&«Detalláu»
+&«Fondu claru»
+&«Exes de la cámara»
+&«Nun se pudo abrir el ficheru. Revisa’l formatu y el conteníu.»
+&«Abriendo…»
+&«Toca dos puntos de la superficie»
+&«Toca’l segundu puntu»
+&«Unidaes del modelu»
+&«mm»
+&«Puntos»
+&«Polígonos (triángulos)»
+&«Dimensiones orixinales XYZ»
+&«Mueve un deu pa xirar la cámara llibremente. Usa dos pa facer zoom y desplazar. Toca dos veces una pieza pa enfocala. Pa averar, toca una vez, torna a tocar y arrastra p’abaxo. Arrastra p’arriba p’alloñar. El botón del marcu amuesa’l modelu enteru.»
+&«Copiáu»
+&«Formatos»
+&«Revisa los datos introducíos»
+&«Fondu»
+&«Encaboxar la importación»
+&«Vista previa»
+&«Llicencies»
+&«Un deu pa xirar · Dos pa facer zoom y desplazar»
+&«Xeneral»
+&«100 % ye’l tamañu orixinal. Los factores d’escala multiplíquense.»
+&«Copiar la base d’iconos»
+&«La copia inclúi’l tamañu, los colores y el SVG del borrador actual.»
+&«Navegación y ferramientes»
+&«Axustes y controles»
+&«Color»
+&«Color activu»
+&«Iconos personalizaos»
+&«Crear un iconu SVG»
+&«Nome del iconu»
+&«Usa un nome únicu ensin espacios. Almiten lletres, númberos, _ y -.»
+&«Desaniciar l’iconu»
+&«Confirmar la eliminación»
+&«Copiar l’enllaz»
+&«Esti iconu úsase nuna traducción. Quita primero l’enllaz a él.»
+&«Iconos nel testu»
+&«Desfacer»
+&«Refacer»
+&«Númberos de llinia»
+&«Axustar llinies»
+&«Escoyer»
+&«Copiar»
+&«Llimpiar»
+&«Llinia»
+&«Inxertar un iconu»
+&«Color activu»
+&«La primer llinia indica la llingua. Edita’l testu ente « » ensin camudar l’orde de les llinies. Inxerta iconos SVG o enllaces a la vera del testu o nel so llugar. Pues poner varios iconos siguíos. Al 100 % l’altor del iconu ye igual al tamañu de la lletra. Toca un exemplu pa copialu.»
+&«Nun se pudo guardar. Amenorga la cantidá de datos.»
+&«Escoyer llingua»
+&«Colores»
+&«Modelu»
+&«Seición»
+&«Colores del ficheru»
+&«Solombra»
+&«Suavizáu de berbesos»
+&«Tamañu del ficheru»
+&«Formatu»
+&«Malles»
+&«Aristes»
+&«Anchor · X»
+&«Llargor · Y»
+&«Altor · Z»
+&«Diagonal de la caxa envolvente»
+&«Xeometría»
+&«Los puntos con iguales coordenaes cuéntense una vez per malla. Les aristes inclúin les diagonales de los triángulos.»
+&«STL nun indica unidaes. Tómase 1 unidá por 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Tocante al visor»
+&«Calculando…»
+&«Nun se pudo obtener el ficheru. Bájalu al preséu y ábrelu col botón de carpeta.»
+&«L’aplicación nun dio accesu al ficheru. Guárdalu nel preséu y ábrelu dende la carpeta.»
+&«El ficheru ta baleru. Torna a baxalu.»
+&«Formatu desconocíu. Revisa la estensión del ficheru.»
+&«Aspeutu del modelu»
+&«Escena»
+&«Calidá y rendimientu»
+&«Interfaz»
+&«Cuadrícula»
+&«Comprobar la integridá»
+&«Partes coneutaes»
+&«Escoyer partes según les conexones ente vértices.»
+&«Desaniciar»
+&«¿Quitar l’oxetu de la escena?»
+&«El ficheru orixinal nun va camudar.»
+&«Sí»
+&«Non»
+&«Xirar l’oxetu»
+&«Distancia»
+&«Ángulu»
+&«Polillinia»
+&«Diámetru»
+&«Vértiz»
+&«Arista»
+&«Superficie»
+&«Quitar el puntu»
+&«Planu»
+&«Toca los exes p’aliñar l’exe más cercanu cola horizontal. Torna a tocar pa cambiar de vista. Caltién primío pa escoyer una de seis direiciones. La cuadrícula tien un pasu fixu na pantalla y nun sirve pa midir.»
+&«Toca una pieza tres veces pa escoyela y una pa desmarcala. La comprobación d’integridá separa les partes desconeutaes de la malla. Desaniciar namái camuda la escena.»
+&«Pues combinar seiciones. Toca otra vez la ferramienta p’anubriles o «Desactivar» pa reaniciales. Pal ángulu, marca’l vértiz en segundu llugar. Pal diámetru, marca tres puntos de la circunferencia. ΔXYZ amuesa la diferencia en cada exe.»

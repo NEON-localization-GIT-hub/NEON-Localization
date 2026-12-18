@@ -1,0 +1,132 @@
+🌐«HA»
+&«Buɗe fayil»
+&«Saituna»
+&«Daidaita samfurin a gani»
+&«Kyamara»
+&«Juya samfurin da 90°»
+&«Sashe na giciye»
+&«Wayaframe»
+&«Ma’aunin tsawo»
+&«Bayanin abu»
+&«Editan gunki»
+&«Fassara ta musamman»
+&«Baya»
+&«Ajiye»
+&«Tsoho»
+&«Kwafi bayanai»
+&«Girman gunki»
+&«Harshe»
+&«Samfurin demo»
+&«Ra'ayi»
+&«Hasashen siffar jiki»
+&«Duban isometric»
+&«Juyawa»
+&«Kashe»
+&«Ingancin raga na CAD don sabbin fayiloli»
+&«ƙudurin samfoti»
+&«Sauri»
+&«Daidaitacce»
+&«Cikakkun bayanai»
+&«Bayan haske»
+&«Kyamara gatari»
+&«Ba a iya buɗe fayil ɗin ba. Duba tsarinsa da abubuwan da ke ciki.»
+&«Buɗewa…»
+&«Matsa maki biyu a saman»
+&«Matsa maki na biyu»
+&«Nau'ikan samfuri»
+&«mm»
+&«Maki»
+&«Polygons (uku-uku)»
+&«Girman XYZ na asali»
+&«Ja da yatsa ɗaya don juya kyamarar kyauta. Yi amfani da yatsu biyu don zuƙowa da motsawa. Danna wani ɓangare sau biyu don mayar da hankali a kansa. Don zuƙowa, taɓa sau ɗaya, sannan sake taɓawa kuma ja ƙasa. Ja sama don zuƙowa. Danna maɓallin firam don dacewa da duk samfurin da ke cikin gani.»
+&«An kwafi»
+&«Tsarin Sauye-sauye»
+&«Duba shigarwar ku»
+&«Bayan Fage»
+&«Soke shigo da kaya»
+&«Gabatarwa»
+&«Lasisi»
+&«Yatsa ɗaya don juyawa · Yatsu biyu don zuƙowa da juyawa»
+&«Gabaɗaya»
+&«100% shine girman asali. Ana ninka abubuwan sikelin tare.»
+&«Kwafi bayanan gunki»
+&«Kwafi ya haɗa da girma, launuka da SVG daga daftarin yanzu.»
+&«Kewaya da kayan aiki»
+&«Saituna da sarrafawa»
+&«Launi»
+&«Launi mai aiki»
+&«Alamun Musamman»
+&«Ƙirƙiri gunkin SVG»
+&«Sunan gunki»
+&«Yi amfani da suna na musamman ba tare da sarari ba. An yarda da haruffa, lambobi, ja layi (_) da jan layi (-).»
+&«Share gunki»
+&«Tabbatar da gogewa»
+&«Kwafi hanyar haɗi»
+&«Ana amfani da wannan gunki a cikin fassara. Cire hanyar haɗin zuwa gare shi da farko.»
+&«Alamomi a cikin rubutu»
+&«Gyara»
+&«Sake yi»
+&«Lambobin layi»
+&«Layukan naɗewa»
+&«Zaɓi»
+&«Kwafi»
+&«Share»
+&«Layi»
+&«Saka gunki»
+&«Launi mai aiki»
+&«Layin farko yana saita yaren. Shirya rubutun tsakanin « » ba tare da canza tsarin layi ba. Saka gumakan SVG ko hanyoyin haɗi kusa da rubutun ko a wurinsa. Kuna iya saka gumaka da yawa a jere. A sikelin 100%, tsayin gunkin yana daidai da girman rubutu. Danna misali don kwafi shi.»
+&«Ba za a iya adanawa ba. Rage adadin bayanai.»
+&«Zaɓi harshe»
+&«Launuka»
+&«Samfura»
+&«Sashe na giciye»
+&«Launuka daga fayil»
+&«Inuwa»
+&«Hana cirewa»
+&«Girman fayil»
+&«Tsarin»
+&«Rataye»
+&«Gefuna»
+&«Faɗi · X»
+&«Tsawon · Y»
+&«Tsawo · Z»
+&«Diagonal na akwatin iyaka»
+&«Geometry»
+&«Ana ƙirga maki masu daidaitawa iri ɗaya sau ɗaya a kowace raga. Adadin gefen ya haɗa da diagonal na alwatika.»
+&«STL bai ƙayyade raka'a ba. Ana ɗauka cewa raka'a ɗaya daidai yake da 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Game da mai kallo»
+&«Lissafi…»
+&«Ba za a iya dawo da fayil ɗin ba. Sauke shi zuwa na'urarka ka buɗe ta amfani da maɓallin babban fayil.»
+&«Manhajar ba ta ba da damar shiga fayil ɗin ba. Ajiye shi zuwa na'urarka ka buɗe shi daga babban fayil ɗin.»
+&«Fayil ɗin babu komai a ciki. Sauke shi kuma.»
+&«Ba a iya gano tsarin ba. Duba tsawaita fayil ɗin.»
+&«Bayyanar Samfura»
+&«Yanayi»
+&«Inganci da aiki»
+&«Haɗin kai»
+&«Grid»
+&«Duba Inganci»
+&«Sassan da aka haɗa»
+&«Zaɓi sassa daban-daban dangane da haɗin kai tsakanin madaidaitan wurare.»
+&«Share»
+&«Cire abin daga wurin?»
+&«Fayil ɗin asali zai kasance ba a canza shi ba.»
+&«Ee»
+&«A'a»
+&«Juya abu»
+&«Nisa»
+&«Kusurwa»
+&«Polyline»
+&«Diamita»
+&«Vertex»
+&«Gefen»
+&«Sama»
+&«Cire wurin»
+&«Shimfiɗa madaidaiciya»
+&«Matsa gatari don daidaita ma'aunin mafi kusa a kwance. Matsa sake don zagayawa ta cikin ra'ayoyi. Danna ka riƙe gatari don zaɓar ɗaya daga cikin kwatance shida. Tazarar grid yana kasancewa daidai akan allo. Kada a yi amfani da grid don aunawa.»
+&«Matsa wani ɓangare sau uku don zaɓar shi. Matsa sau ɗaya don cire shi. Duba daidaito yana raba sassan da aka cire na raga. Share wani ɓangare yana shafar wurin kawai.»
+&«Kuna iya haɗa sassan giciye. Matsa kayan aiki sake don ɓoye su ko zaɓi "Kashe" don sake saita su. Don auna kusurwa, zaɓi na biyu na gefen. Don auna diamita, zaɓi maki uku akan da'irar. ΔXYZ yana nuna bambance-bambancen da ke kan kowane axis.»

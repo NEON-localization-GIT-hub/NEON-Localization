@@ -1,0 +1,132 @@
+🌐«CY»
+&«Agor ffeil»
+&«Gosodiadau»
+&«Ffitio model yn y golwg»
+&«Camera»
+&«Cylchdroi model 90°»
+&«Trawstoriad»
+&«Ffrâm wifren»
+&«Pren mesur»
+&«Gwybodaeth am wrthrychau»
+&«Golygydd eiconau»
+&«Cyfieithiad personol»
+&«Yn ôl»
+&«Cadw»
+&«Diofyn»
+&«Copïo cronfa ddata»
+&«Maint eicon»
+&«Iaith»
+&«Model demo»
+&«Persbectif»
+&«Tafluniad orthograffig»
+&«Golwg isometrig»
+&«Gwrthdroi»
+&«Diffodd»
+&«Ansawdd rhwyll CAD ar gyfer ffeiliau newydd»
+&«Datrysiad rhagolwg»
+&«Cyflym»
+&«Cytbwys»
+&«Manwl»
+&«Cefndir golau»
+&«Camera echelinau»
+&«Methwyd agor y ffeil. Gwiriwch ei fformat a'i chynnwys.»
+&«Yn agor…»
+&«Tapiwch ddau bwynt ar yr wyneb»
+&«Tapiwch yr ail bwynt»
+&«Unedau model»
+&«mm»
+&«Pwyntiau»
+&«Polygonau (trionglau)»
+&«Dimensiynau XYZ gwreiddiol»
+&«Llusgwch gydag un bys i gylchdroi'r camera'n rhydd. Defnyddiwch ddau fys i chwyddo a symud. Tapiwch ran ddwywaith i ganolbwyntio arni. I chwyddo i mewn, tapiwch unwaith, yna cyffyrddwch eto a llusgwch i lawr. Llusgwch i fyny i chwyddo allan. Tapiwch y botwm ffrâm i ffitio'r model cyfan i'w weld.»
+&«Wedi'i gopïo»
+&«Fformatau»
+&«Gwiriwch eich mewnbwn»
+&«Cefndir»
+&«Canslo mewnforio»
+&«Rhagolwg»
+&«Trwyddedau»
+&«Un bys i gylchdroi · Dau fys i chwyddo a threfnu»
+&«Cyffredinol»
+&«100% yw'r maint gwreiddiol. Mae'r ffactorau graddfa wedi'u lluosi gyda'i gilydd.»
+&«Copïo cronfa ddata eiconau»
+&«Mae'r copi yn cynnwys y maint, y lliwiau a'r SVG o'r drafft cyfredol.»
+&«Llywio ac offer»
+&«Gosodiadau a rheolyddion»
+&«Lliw»
+&«Lliw gweithredol»
+&«Eiconau personol»
+&«Creu eicon SVG»
+&«Enw eicon»
+&«Defnyddiwch enw unigryw heb fylchau. Caniateir llythrennau, rhifau, tanlinellau (_) a chysylltnodau (-).»
+&«Eicon dileu»
+&«Cadarnhau dileu»
+&«Copïo dolen»
+&«Defnyddir yr eicon hwn mewn cyfieithiad. Tynnwch y ddolen iddo yn gyntaf.»
+&«Eiconau yn y testun»
+&«Dadwneud»
+&«Ailwneud»
+&«Rhifau llinell»
+&«Lapio llinellau»
+&«Dewis»
+&«Copïo»
+&«Clirio»
+&«Llinell»
+&«Mewnosod eicon»
+&«Lliw gweithredol»
+&«Mae'r llinell gyntaf yn gosod yr iaith. Golygwch y testun rhwng « » heb newid trefn y llinell. Mewnosodwch eiconau neu ddolenni SVG wrth ymyl y testun neu yn ei le. Gallwch fewnosod sawl eicon yn olynol. Ar raddfa o 100%, mae uchder yr eicon yn hafal i faint y ffont. Tapiwch enghraifft i'w gopïo.»
+&«Ni ellid cadw. Lleihau faint o ddata.»
+&«Dewis iaith»
+&«Lliwiau»
+&«Model»
+&«Trawstoriad»
+&«Lliwiau o'r ffeil»
+&«Cysgod»
+&«Gwrth-aliasio»
+&«Maint ffeil»
+&«Fformat»
+&«Rhwyllau»
+&«Ymylon»
+&«Lled · X»
+&«Hyd · Y»
+&«Uchder · Z»
+&«Croeslin blwch ffiniol»
+&«Geometreg»
+&«Cyfrifir pwyntiau â chyfesurynnau union yr un fath unwaith fesul rhwyll. Mae cyfrif yr ymylon yn cynnwys croesliniau triongl.»
+&«Nid yw STL yn nodi unedau. Tybir bod un uned yn hafal i 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Ynglŷn â'r gwyliwr»
+&«Yn cyfrifo…»
+&«Ni ellid adfer y ffeil. Lawrlwythwch ef i'ch dyfais a'i agor gan ddefnyddio'r botwm ffolder.»
+&«Ni roddodd yr ap fynediad i'r ffeil. Arbedwch ef i'ch dyfais a'i agor o'r ffolder.»
+&«Mae'r ffeil yn wag. Lawrlwythwch ef eto.»
+&«Ni ellid canfod y fformat. Gwiriwch estyniad y ffeil.»
+&«Ymddangosiad y model»
+&«Golygfa»
+&«Ansawdd a pherfformiad»
+&«Rhyngwyneb»
+&«Grid»
+&«Gwiriad uniondeb»
+&«Rhannau cysylltiedig»
+&«Dewis rhannau unigol yn seiliedig ar gysylltiadau rhwng fertigau.»
+&«Dileu»
+&«Tynnu'r gwrthrych o'r olygfa?»
+&«Bydd y ffeil wreiddiol yn aros yr un fath.»
+&«Ie»
+&«Na»
+&«Cylchdroi gwrthrych»
+&«Pellter»
+&«Ongl»
+&«Polylinell»
+&«Diamedr»
+&«Fertig»
+&«Ymyl»
+&«Arwyneb»
+&«Dileu pwynt»
+&«Plân»
+&«Tapiwch yr echelinau i alinio'r echelin agosaf yn llorweddol. Tapiwch eto i gylchu trwy olygfeydd. Pwyswch a daliwch yr echelinau i ddewis un o chwe chyfeiriad. Mae bylchau grid yn aros yn gyson ar y sgrin. Peidiwch â defnyddio'r grid ar gyfer mesuriadau.»
+&«Tapiwch ran dair gwaith i'w dewis. Tapiwch unwaith i'w dad-ddewis. Mae'r gwiriad cyfanrwydd yn gwahanu rhannau datgysylltiedig o'r rhwyll. Dim ond yr olygfa y mae dileu rhan yn effeithio arni.»
+&«Gallwch gyfuno trawsdoriadau. Tapiwch yr offeryn eto i'w cuddio neu dewiswch "Diffodd" i'w hailosod. I fesur ongl, dewiswch yr ail fertig. I fesur diamedr, dewiswch dri phwynt ar y cylch. Mae ΔXYZ yn dangos y gwahaniaethau ar hyd pob echelin.»

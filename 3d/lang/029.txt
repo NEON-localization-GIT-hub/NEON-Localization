@@ -1,0 +1,132 @@
+🌐«SL»
+&«Odpri datoteko»
+&«Nastavitve»
+&«Prilagodi model pogledu»
+&«Kamera»
+&«Zavrtite model za 90°»
+&«Prečni prerez»
+&«Žični model»
+&«Ravnilo»
+&«Informacije o objektu»
+&«Urejevalnik ikon»
+&«Prevod po meri»
+&«Nazaj»
+&«Shrani»
+&«Privzeto»
+&«Kopiraj podatkovno bazo»
+&«Velikost ikone»
+&«Jezik»
+&«Demo model»
+&«Perspektiva»
+&«Ortografska projekcija»
+&«Izometrični pogled»
+&«Obrni»
+&«Izklopi»
+&«Kakovost mreže CAD za nove datoteke»
+&«Ločljivost predogleda»
+&«Hitro»
+&«Uravnoteženo»
+&«Podrobno»
+&«Svetlo ozadje»
+&«Kamera osi»
+&«Datoteke ni bilo mogoče odpreti. Preverite njeno obliko in vsebino.»
+&«Odpiranje…»
+&«Dotaknite se dveh točk na površini»
+&«Dotaknite se druge točke»
+&«Modelne enote»
+&«mm»
+&«Točke»
+&«Poligoni (trikotniki)»
+&«Prvotne dimenzije XYZ»
+&«Povlecite z enim prstom, da prosto zavrtite kamero. Z dvema prstoma povečajte in pomaknite sliko. Dvakrat se dotaknite dela, da ga izostrite. Za povečavo se enkrat dotaknite, nato se znova dotaknite in povlecite navzdol. Povlecite navzgor, da pomanjšate sliko. Dotaknite se gumba za okvir, da se celoten model prilagodi pogledu.»
+&«Kopirano»
+&«Oblike»
+&«Preverite vnos»
+&«Ozadje»
+&«Prekliči uvoz»
+&«Predogled»
+&«Licence»
+&«En prst za vrtenje · Dva prsta za povečavo in premikanje»
+&«Splošno»
+&«100 % je prvotna velikost. Faktorji merila se pomnožijo.»
+&«Kopiraj zbirko podatkov ikon»
+&«Kopija vključuje velikost, barve in SVG iz trenutnega osnutka.»
+&«Navigacija in orodja»
+&«Nastavitve in kontrolniki»
+&«Barva»
+&«Aktivna barva»
+&«Ikone po meri»
+&«Ustvari ikono SVG»
+&«Ime ikone»
+&«Uporabite enolično ime brez presledkov. Dovoljene so črke, številke, podčrti (_) in vezaji (-).»
+&«Ikona za brisanje»
+&«Potrdi brisanje»
+&«Kopiraj povezavo»
+&«Ta ikona se uporablja v prevodu. Najprej odstranite povezavo do nje.»
+&«Ikone v besedilu»
+&«Razveljavi»
+&«Uveljavi»
+&«Številke vrstic»
+&«Prelomi vrstice»
+&«Izberi»
+&«Kopiraj»
+&«Počisti»
+&«Črta»
+&«Ikona za vstavljanje»
+&«Aktivna barva»
+&«Prva vrstica nastavi jezik. Uredite besedilo med « », ne da bi spremenili vrstni red vrstic. Vstavite ikone ali povezave SVG poleg besedila ali na njegovo mesto. Vstavite lahko več ikon zapored. Pri 100-odstotnem merilu je višina ikone enaka velikosti pisave. Dotaknite se primera, da ga kopirate.»
+&«Shranjevanje ni bilo mogoče. Zmanjšajte količino podatkov.»
+&«Izberite jezik»
+&«Barve»
+&«Model»
+&«Prečni prerez»
+&«Barve iz datoteke»
+&«Senca»
+&«Glajenje robov»
+&«Velikost datoteke»
+&«Oblika»
+&«Mreže»
+&«Robovi»
+&«Širina · X»
+&«Dolžina · Y»
+&«Višina · Z»
+&«Diagonala omejevalnega okvirja»
+&«Geometrija»
+&«Točke z enakimi koordinatami se štejejo enkrat na mrežo. Število robov vključuje diagonale trikotnikov.»
+&«STL ne določa enot. Predpostavlja se, da je ena enota enaka 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«O pregledovalniku»
+&«Izračun…»
+&«Datoteke ni bilo mogoče pridobiti. Prenesite ga v svojo napravo in ga odprite z gumbom mape.»
+&«Aplikacija ni odobrila dostopa do datoteke. Shranite ga v svojo napravo in ga odprite iz mape.»
+&«Datoteka je prazna. Prenesite jo znova.»
+&«Oblike ni bilo mogoče zaznati. Preverite končnico datoteke.»
+&«Videz modela»
+&«Prizor»
+&«Kakovost in zmogljivost»
+&«Vmesnik»
+&«Mreža»
+&«Preverjanje integritete»
+&«Povezani deli»
+&«Izberite posamezne dele na podlagi povezav med vozlišči.»
+&«Izbriši»
+&«Odstraniti objekt iz prizora?»
+&«Izvirna datoteka bo ostala nespremenjena.»
+&«Da»
+&«Ne»
+&«Vrtenje predmeta»
+&«Razdalja»
+&«Kot»
+&«Polilinija»
+&«Premer»
+&«Oglišče»
+&«Rob»
+&«Površina»
+&«Odstranitev točke»
+&«Ravnina»
+&«Dotaknite se osi, da najbližjo os poravnate vodoravno. Ponovno se dotaknite, da se pomikate med pogledi. Pritisnite in držite osi, da izberete eno od šestih smeri. Razmik mreže ostane na zaslonu nespremenjen. Mreže ne uporabljajte za meritve.»
+&«Trikrat se dotaknite dela, da ga izberete. Enkrat se dotaknite, da prekličete izbiro. Preverjanje integritete loči nepovezane dele mreže. Brisanje dela vpliva samo na prizor.»
+&«Prereze lahko združite. Ponovno se dotaknite orodja, da jih skrijete, ali izberite »Izklopi«, da jih ponastavite. Za merjenje kota nato izberite oglišče. Za merjenje premera izberite tri točke na krogu. ΔXYZ prikazuje razlike vzdolž vsake osi.»

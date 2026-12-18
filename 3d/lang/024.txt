@@ -1,0 +1,132 @@
+🌐«IS»
+&«Opna skrá»
+&«Stillingar»
+&«Aðlaga líkan að sjónarhorni»
+&«Myndavél»
+&«Snúa líkani um 90°»
+&«Þversnið»
+&«Vírgrind»
+&«Reglustika»
+&«Upplýsingar um hlut»
+&«Táknmyndaritill»
+&«Sérsniðin þýðing»
+&«Til baka»
+&«Vista»
+&«Sjálfgefið»
+&«Afrita gagnagrunn»
+&«Táknstærð»
+&«Tungumál»
+&«Sýningarlíkan»
+&«Sjónarhorn»
+&«Réttritun»
+&«Ísómetrísk sýn»
+&«Snúa við»
+&«Slökkva»
+&«CAD möskvagæði fyrir nýjar skrár»
+&«Forskoðunarupplausn»
+&«Hratt»
+&«Jafnvægi»
+&«Ítarlegt»
+&«Ljós bakgrunnur»
+&«Myndavél ásar»
+&«Gat ekki opnað skrána. Athugaðu snið hennar og innihald.»
+&«Opna…»
+&«Ýttu á tvo punkta á yfirborðinu»
+&«Ýttu á annan punktinn»
+&«Líkanseiningar»
+&«mm»
+&«Punktar»
+&«Marghyrningar (þríhyrningar)»
+&«Upprunalegar XYZ víddir»
+&«Dragðu með einum fingri til að snúa myndavélinni frjálslega. Notaðu tvo fingur til að stækka og færa. Tvísmelltu á hluta til að einbeita sér að honum. Til að stækka, pikkaðu einu sinni, pikkaðu síðan aftur og dragðu niður. Dragðu upp til að stækka út. Pikkaðu á rammahnappinn til að passa við allt líkanið.»
+&«Afritað»
+&«Snið»
+&«Athugaðu innsláttinn»
+&«Bakgrunnur»
+&«Hætta við innflutning»
+&«Forskoðun»
+&«Leyfi»
+&«Einn fingur til að snúa · Tveir fingur til aðdráttar og færan»
+&«Almennt»
+&«100% er upprunalega stærðin. Kvarðastuðlarnir eru margfaldaðir saman.»
+&«Afrita tákngagnagrunn»
+&«Afritið inniheldur stærð, liti og SVG úr núverandi drögum.»
+&«Leiðsögn og verkfæri»
+&«Stillingar og stýringar»
+&«Litur»
+&«Virkur litur»
+&«Sérsniðnar táknmyndir»
+&«Búa til SVG táknmynd»
+&«Táknheiti»
+&«Notaðu einstakt nafn án bila. Stafir, tölur, undirstrikanir (_) og bandstrik (-) eru leyfð.»
+&«Eyðingartákn»
+&«Staðfesta eyðingu»
+&«Afrita tengil»
+&«Þetta tákn er notað í þýðingu. Fjarlægðu tengilinn á það fyrst.»
+&«Tákn í texta»
+&«Afturkalla»
+&«Endurgera»
+&«Línunúmer»
+&«Línuskiptingar»
+&«Velja»
+&«Afrita»
+&«Hreinsa»
+&«Lína»
+&«Setja inn tákn»
+&«Virkur litur»
+&«Fyrsta línan stillir tungumálið. Breyttu textanum á milli « » án þess að breyta línuröðinni. Settu inn SVG tákn eða tengla við hliðina á textanum eða í hans stað. Þú getur sett inn nokkur tákn í röð. Við 100% kvarða er hæð táknsins jöfn leturstærðinni. Ýttu á dæmi til að afrita það.»
+&«Gat ekki vistað. Minnkaðu gagnamagni.»
+&«Veldu tungumál»
+&«Litir»
+&«Líkan»
+&«Þversnið»
+&«Litir úr skrá»
+&«Skuggi»
+&«Andlitsmunur»
+&«Skráarstærð»
+&«Snið»
+&«Möskva»
+&«Brúnir»
+&«Breidd · X»
+&«Lengd · Y»
+&«Hæð · Z»
+&«Hornlína afmörkunarkassa»
+&«Rúmfræði»
+&«Punktar með eins hnit eru taldir einu sinni á möskva. Fjöldi brúna inniheldur þríhyrningshornlínur.»
+&«STL tilgreinir ekki einingar. Ein eining er talin jafngild 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Um skoðarann»
+&«Reiknar út…»
+&«Gat ekki sótt skrána. Sæktu það niður í tækið þitt og opnaðu það með möppuhnappinum.»
+&«Forritið veitti ekki aðgang að skránni. Vistaðu hana í tækið þitt og opnaðu hana úr möppunni.»
+&«Skráin er tóm. Sæktu hana aftur.»
+&«Gat ekki greint sniðið. Athugaðu skráarendinguna.»
+&«Útlit líkansins»
+&«Svið»
+&«Gæði og afköst»
+&«Viðmót»
+&«Rist»
+&«Heilleikaprófun»
+&«Tengdir hlutar»
+&«Veldu einstaka hluta út frá tengingum milli hnútpunkta.»
+&«Eyða»
+&«Fjarlægja hlutinn úr vettvanginum?»
+&«Upprunalega skráin verður óbreytt.»
+&«Já»
+&«Nei»
+&«Snúa hlut»
+&«Fjarlægð»
+&«Horn»
+&«Fjöllína»
+&«Þvermál»
+&«Hnútpunktur»
+&«Brún»
+&«Yfirborð»
+&«Fjarlægja punkt»
+&«Plan»
+&«Ýttu á ásana til að stilla næsta ás lárétt. Ýttu aftur til að fletta á milli sýna. Ýttu og haltu ásunum inni til að velja eina af sex áttum. Bil milli hnitakerfisins helst stöðugt á skjánum. Ekki nota hnitakerfið fyrir mælingar.»
+&«Ýttu þrisvar sinnum á hluta til að velja hann. Ýttu einu sinni til að afvelja hann. Heilleikaprófunin aðskilur ótengda hluta möskvans. Að eyða hluta hefur aðeins áhrif á senuna.»
+&«Þú getur sameinað þversnið. Ýttu aftur á tólið til að fela þau eða veldu „Slökkva“ til að endurstilla þau. Til að mæla horn skaltu velja hnútpunktinn í öðru lagi. Til að mæla þvermál skaltu velja þrjá punkta á hringnum. ΔXYZ sýnir mismuninn meðfram hverjum ás.»

@@ -1,0 +1,132 @@
+🌐«NY»
+&«Tsegulani fayilo»
+&«Zokonda»
+&«Kuyenerera kwa chitsanzo powonekera»
+&«Kamera»
+&«Kuzungulira chitsanzo ndi 90°»
+&«Gawo lopingasa»
+&«Chingwe cha waya»
+&«Choyezera»
+&«Chidziwitso cha chinthu»
+&«Chosintha chizindikiro»
+&«Kumasulira kwapadera»
+&«Kubwerera»
+&«Sungani»
+&«Chokhazikika»
+&«Koperani database»
+&«Kukula kwa chizindikiro»
+&«Chilankhulo»
+&«Chitsanzo cha chiwonetsero»
+&«Mawonekedwe»
+&«Kuwonetsera kwa zilembo»
+&«Mawonekedwe a isometric»
+&«Invert»
+&«Zimitsani»
+&«Ubwino wa CAD mesh pamafayilo atsopano»
+&«Kuwona koyambirira»
+&«Mwachangu»
+&«Yolinganizidwa»
+&«Zatsatanetsatane»
+&«Kumbuyo kowala»
+&«Kamera ma axes»
+&«Sindinathe kutsegula fayiloyi. Yang'anani mawonekedwe ake ndi zomwe zili mkati mwake.»
+&«Kutsegula…»
+&«Dinani mfundo ziwiri pamwamba»
+&«Dinani mfundo yachiwiri»
+&«Mayunitsi a chitsanzo»
+&«mm»
+&«Mfundo»
+&«Ma polygon (ma triangles)»
+&«Miyeso yoyambirira ya XYZ»
+&«Kokani ndi chala chimodzi kuti muzungulire kamera momasuka. Gwiritsani ntchito zala ziwiri kuti muwongolere ndikuyika pakona. Dinani kawiri gawo kuti muyang'ane pa iyo. Kuti muwongolere, dinani kamodzi, kenako gwirani kachiwiri ndikukokera pansi. Kokani mmwamba kuti muwongolere. Dinani batani la chimango kuti ligwirizane ndi chitsanzo chonse chomwe chikuwoneka.»
+&«Yakopedwa»
+&«Mafomu»
+&«Yang'anani zomwe mwalemba»
+&«Chiyambi»
+&«Letsani kulowetsa»
+&«Chiwonetsero»
+&«Malayisensi»
+&«Chala chimodzi chozungulira · Zala ziwiri zokokera ndikuyika pani»
+&«Zonse»
+&«100% ndiye kukula koyambirira. Zinthu zoyezera zimachulukitsidwa pamodzi.»
+&«Koperani chizindikiro cha database»
+&«Koperaniyo ikuphatikiza kukula, mitundu ndi SVG kuchokera pa draft yomwe ilipo.»
+&«Kuyenda ndi zida»
+&«Zokonda ndi zowongolera»
+&«Mtundu»
+&«Mtundu wogwira ntchito»
+&«Zizindikiro zapadera»
+&«Pangani chizindikiro cha SVG»
+&«Dzina la chizindikiro»
+&«Gwiritsani ntchito dzina lapadera lopanda mipata. Zilembo, manambala, ma underscore (_) ndi ma hyphens (-) ndizololedwa.»
+&«Chotsani chizindikiro»
+&«Tsimikizirani kuchotsedwa»
+&«Koperani ulalo»
+&«Chizindikiro ichi chikugwiritsidwa ntchito pomasulira. Chotsani kaye ulalo wake.»
+&«Zizindikiro mulemba»
+&«Sinthani»
+&«Bwezerani»
+&«Manambala a mizere»
+&«Mangani mizere»
+&«Sankhani»
+&«Koperani»
+&«Chotsani»
+&«Mzere»
+&«Ikani chizindikiro»
+&«Mtundu wogwira ntchito»
+&«Mzere woyamba umakhazikitsa chilankhulo. Sinthani mawu pakati pa « » popanda kusintha dongosolo la mzere. Ikani zizindikiro za SVG kapena maulalo pambali pa mawuwo kapena pamalo pake. Mutha kuyika zizindikiro zingapo motsatizana. Pa sikelo ya 100%, kutalika kwa chizindikirocho kuli kofanana ndi kukula kwa zilembo. Dinani chitsanzo kuti mukope.»
+&«Sindinathe kusunga. Chepetsani kuchuluka kwa deta.»
+&«Sankhani chilankhulo»
+&«Mitundu»
+&«Chitsanzo»
+&«Gawo lopingasa»
+&«Mitundu kuchokera pafayilo»
+&«Mthunzi»
+&«Wotsutsa kugawa kwa malo»
+&«Kukula kwa fayilo»
+&«Mtundu»
+&«Ma Meshes»
+&«M'mphepete»
+&«M'lifupi · X»
+&«Kutalika · Y»
+&«Kutalika · Z»
+&«Bokosi lozungulira diagonal»
+&«Geometry»
+&«Mfundo zokhala ndi ma coordinates ofanana zimawerengedwa kamodzi pa mesh iliyonse. Kuwerengera kwa m'mphepete kumaphatikizapo ma diagonal a makona atatu.»
+&«STL sitchula mayunitsi. Yuniti imodzi imaganiziridwa kuti ndi 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Zokhudza wowonera»
+&«Kuwerengera…»
+&«Sindingathe kupeza fayiloyo. Tsitsani ku chipangizo chanu ndikutsegula pogwiritsa ntchito batani la foda.»
+&«Pulogalamuyi sinalole kuti fayiloyo ilowe. Sungani ku chipangizo chanu ndikutsegula kuchokera ku foda.»
+&«Fayiloyo ilibe kanthu. Tsitsaninso.»
+&«Sindingathe kuzindikira mawonekedwe ake. Yang'anani kukula kwa fayilo.»
+&«Mawonekedwe a chitsanzo»
+&«Chithunzi»
+&«Ubwino ndi magwiridwe antchito»
+&«Chiyankhulo»
+&«Gridi»
+&«Kuwunika kukhulupirika»
+&«Zigawo zolumikizidwa»
+&«Sankhani zigawo payokha kutengera kulumikizana pakati pa ma vertice.»
+&«Chotsani»
+&«Chotsani chinthucho pamalopo?»
+&«Fayilo yoyambirira sidzasinthidwa.»
+&«Inde»
+&«Ayi»
+&«Zungulirani chinthu»
+&«Mtunda»
+&«Ngodya»
+&«Mzere wa Polyline»
+&«M'mimba mwake»
+&«Vertex»
+&«M'mphepete»
+&«Pamwamba»
+&«Chotsani mfundo»
+&«Malo athyathyathya»
+&«Dinani ma axes kuti mugwirizanitse mzere wapafupi molunjika. Dinani kachiwiri kuti muzungulire mawonekedwe. Dinani ndikugwira ma axes kuti musankhe njira imodzi mwa zisanu ndi chimodzi. Malo olumikizirana a grid amakhalabe osasinthasintha pazenera. Musagwiritse ntchito grid poyesa.»
+&«Dinani gawo katatu kuti musankhe. Dinani kamodzi kuti musiye kusankha. Kuwunika kwa umphumphu kumalekanitsa magawo osagwirizana a mesh. Kuchotsa gawo kumakhudza malo okha.»
+&«Mutha kuphatikiza magawo opingasa. Dinani chida kachiwiri kuti muwabise kapena sankhani "Zimitsani" kuti muwabwezeretse. Kuti muyese ngodya, sankhani vertex yachiwiri. Kuti muyese m'mimba mwake, sankhani mfundo zitatu pabwalo. ΔXYZ imasonyeza kusiyana kwa mzere uliwonse.»

@@ -1,0 +1,132 @@
+🌐«EN»
+&«Open file»
+&«Settings»
+&«Fit model in view»
+&«Camera»
+&«Rotate model by 90°»
+&«Cross section»
+&«Wireframe»
+&«Ruler»
+&«Object information»
+&«Icon editor»
+&«Custom translation»
+&«Back»
+&«Save»
+&«Default»
+&«Copy database»
+&«Icon size»
+&«Language»
+&«Demo model»
+&«Perspective»
+&«Orthographic projection»
+&«Isometric view»
+&«Invert»
+&«Turn off»
+&«CAD mesh quality for new files»
+&«Preview resolution»
+&«Fast»
+&«Balanced»
+&«Detailed»
+&«Light background»
+&«Camera axes»
+&«Could not open the file. Check its format and contents.»
+&«Opening…»
+&«Tap two points on the surface»
+&«Tap the second point»
+&«Model units»
+&«mm»
+&«Points»
+&«Polygons (triangles)»
+&«Original XYZ dimensions»
+&«Drag with one finger to rotate the camera freely. Use two fingers to zoom and pan. Double-tap a part to focus on it. To zoom in, tap once, then touch again and drag down. Drag up to zoom out. Tap the frame button to fit the entire model in view.»
+&«Copied»
+&«Formats»
+&«Check your input»
+&«Background»
+&«Cancel import»
+&«Preview»
+&«Licenses»
+&«One finger to rotate · Two fingers to zoom and pan»
+&«General»
+&«100% is the original size. The scale factors are multiplied together.»
+&«Copy icon database»
+&«The copy includes the size, colors and SVG from the current draft.»
+&«Navigation and tools»
+&«Settings and controls»
+&«Color»
+&«Active color»
+&«Custom icons»
+&«Create SVG icon»
+&«Icon name»
+&«Use a unique name without spaces. Letters, numbers, underscores (_) and hyphens (-) are allowed.»
+&«Delete icon»
+&«Confirm deletion»
+&«Copy link»
+&«This icon is used in a translation. Remove the link to it first.»
+&«Icons in text»
+&«Undo»
+&«Redo»
+&«Line numbers»
+&«Wrap lines»
+&«Select»
+&«Copy»
+&«Clear»
+&«Line»
+&«Insert icon»
+&«Active color»
+&«The first line sets the language. Edit the text between « » without changing the line order. Insert SVG icons or links beside the text or in its place. You can insert several icons in a row. At 100% scale, the icon height equals the font size. Tap an example to copy it.»
+&«Could not save. Reduce the amount of data.»
+&«Choose language»
+&«Colors»
+&«Model»
+&«Cross section»
+&«Colors from file»
+&«Shadow»
+&«Anti-aliasing»
+&«File size»
+&«Format»
+&«Meshes»
+&«Edges»
+&«Width · X»
+&«Length · Y»
+&«Height · Z»
+&«Bounding box diagonal»
+&«Geometry»
+&«Points with identical coordinates are counted once per mesh. The edge count includes triangle diagonals.»
+&«STL does not specify units. One unit is assumed to equal 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«About the viewer»
+&«Calculating…»
+&«Could not retrieve the file. Download it to your device and open it using the folder button.»
+&«The app did not grant access to the file. Save it to your device and open it from the folder.»
+&«The file is empty. Download it again.»
+&«Could not detect the format. Check the file extension.»
+&«Model appearance»
+&«Scene»
+&«Quality and performance»
+&«Interface»
+&«Grid»
+&«Integrity check»
+&«Connected parts»
+&«Select individual parts based on connections between vertices.»
+&«Delete»
+&«Remove the object from the scene?»
+&«The original file will remain unchanged.»
+&«Yes»
+&«No»
+&«Rotate object»
+&«Distance»
+&«Angle»
+&«Polyline»
+&«Diameter»
+&«Vertex»
+&«Edge»
+&«Surface»
+&«Remove point»
+&«Plane»
+&«Tap the axes to align the nearest axis horizontally. Tap again to cycle through views. Press and hold the axes to choose one of six directions. Grid spacing stays constant on screen. Do not use the grid for measurements.»
+&«Tap a part three times to select it. Tap once to deselect it. The integrity check separates disconnected parts of the mesh. Deleting a part only affects the scene.»
+&«You can combine cross sections. Tap the tool again to hide them or choose “Turn off” to reset them. To measure an angle, select the vertex second. To measure a diameter, select three points on the circle. ΔXYZ shows the differences along each axis.»

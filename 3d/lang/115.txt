@@ -1,0 +1,132 @@
+🌐«NAP»
+&«Arapre file»
+&«Mpustaziune»
+&«Nquadra ’o mudello»
+&«Telecàmmera»
+&«Fà girà ’o mudello ’e 90°»
+&«Sezzione»
+&«Mudello a file»
+&«Riga»
+&«Nfurmaziune ncopp’a ll’oggetto»
+&«Editore d’icone»
+&«Traduzzione personalizzata»
+&«Areto»
+&«Salva»
+&«Predefinito»
+&«Copia ’a base ’e date»
+&«Grannezza ’e ll’icone»
+&«Lengua»
+&«Mudello ’e prova»
+&«Pruspettiva»
+&«Pruggezzione ortografeca»
+&«Vista isommetreca»
+&«Nverti»
+&«Stuta»
+&«Qualità d’ ’a rezza CAD p’ ’e prossime file»
+&«Risoluzzione ’e ll’anteprimma»
+&«Lesto»
+&«Equilibrato»
+&«Dettagliato»
+&«Sfondo chiaro»
+&«Asse d’ ’a telecàmmera»
+&«Nun se pò arapì ’o file. Cuntrolla ’o formato e chello ca nce sta dinto.»
+&«Sto arapenno…»
+&«Tocca duje punte d’ ’a superfice»
+&«Tocca ’o sicondo punto»
+&«Unità d’ ’o mudello»
+&«mm»
+&«Punte»
+&«Puligone (triangule)»
+&«Mmesure originale XYZ»
+&«Strascina cu nu dito pe fà girà ’a telecàmmera comme vuò. Cu duje ddete puoje allargà e spustà. Tocca doje vote nu piezzo pe ’o mettere a fuoco. Pe allargà, tocca na vota, tocca n’ata vota e strascina abbascio. Strascina ncoppa pe fà ’a vista cchiù piccerella. ’O buttone d’ ’a curnice fa vedé tutto ’o mudello.»
+&«Cupiato»
+&«Formate»
+&«Cuntrolla ’e date ca hê miso»
+&«Sfondo»
+&«Annulla ll’impurtazzione»
+&«Anteprimma»
+&«Licenze»
+&«Nu dito pe girà · Duje pe allargà e spustà»
+&«Generale»
+&«100% è ’a grannezza originale. ’E fatture ’e scala se multeplicano.»
+&«Copia ’a base ’e ll’icone»
+&«’A copia tene ’a grannezza, ’e culure e ll’SVG d’ ’a bozza attuale.»
+&«Navigazzione e strumiente»
+&«Mpustaziune e cumanne»
+&«Culore»
+&«Culore attivo»
+&«Icone personalizzate»
+&«Crea n’icona SVG»
+&«Nomma ’e ll’icona»
+&«Ausa nu nomma unico senza spazie. Puoje ausà lettere, nummere, _ e -.»
+&«Scancella ll’icona»
+&«Cunferma ca vuò scancellà»
+&«Copia ’o cullegamento»
+&«St’icona se trova dint’a na traduzzione. Lieve primma ’o cullegamento.»
+&«Icone dint’ ’o testo»
+&«Annulla»
+&«Rifà»
+&«Nummere ’e riga»
+&«Va a capo»
+&«Sciglie»
+&«Copia»
+&«Svacanta»
+&«Riga»
+&«Miette n’icona»
+&«Culore attivo»
+&«’A primma riga dice ’a lengua. Cagna ’o testo tra « » senza cagnà ll’ordine d’ ’e righe. Miette icone SVG o cullegamente vicino ô testo o ô posto sujo. Puoje mettere cchiù icone una appriesso a ll’ata. Ô 100% ll’altezza ’e ll’icona è comm’ ’a grannezza d’ ’a lettera. Tocca n’esempio pe ’o cupià.»
+&«Nun se pò salvà. Miette meno date.»
+&«Sciglie ’a lengua»
+&«Culure»
+&«Mudello»
+&«Sezzione»
+&«Culure d’ ’o file»
+&«Ombra»
+&«Allisciatura d’ ’e borde»
+&«Grannezza d’ ’o file»
+&«Formato»
+&«Rezze»
+&«Spigule»
+&«Larghezza · X»
+&«Lunghezza · Y»
+&«Altezza · Z»
+&«Diagonale d’ ’a scatula ca cuntene ’o mudello»
+&«Geometria»
+&«’E punte cu ’e stesse cuurdinate se contano na vota pe ogne rezza. ’E spigule pigliano pure ’e diagonale d’ ’e triangule.»
+&«STL nun dice ll’unità. Se piglia n’unità pe 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Nfurmaziune ncopp’ô visualizzatore»
+&«Sto carculanno…»
+&«Nun se pò piglià ’o file. Scaricalo ncopp’ô dispositivo e arapelo cu ’o buttone d’ ’a cartella.»
+&«Ll’app nun ha dato accesso ô file. Salvalo ncopp’ô dispositivo e arapelo d’ ’a cartella.»
+&«’O file è vacante. Scaricalo n’ata vota.»
+&«Nun se capisce ’o formato. Cuntrolla ll’estensione d’ ’o file.»
+&«Aspietto d’ ’o mudello»
+&«Scena»
+&«Qualità e prestaziune»
+&«Interfaccia»
+&«Griglia»
+&«Cuntrollo d’integrità»
+&«Piezze cullegate»
+&«Sciglie ’e piezze seconno ’e cullegamente tra ’e vertice.»
+&«Scancella»
+&«Vuò luvà ll’oggetto d’ ’a scena?»
+&«’O file originale resta tale e quale.»
+&«Sì»
+&«No»
+&«Fà girà ll’oggetto»
+&«Distanza»
+&«Angulo»
+&«Linea spezzata»
+&«Diametro»
+&«Vertice»
+&«Spigulo»
+&«Superfice»
+&«Lieve ’o punto»
+&«Piano»
+&«Tocca ll’asse pe mettere urizzuntale chillo cchiù vicino. Tocca n’ata vota pe cagnà vista. Tiene appremmuto pe scigliere una ’e sei direzziune. ’O passo d’ ’a griglia resta fisso ncopp’ô schermo e nun serve pe mmisurà.»
+&«Tocca nu piezzo tre vote pe ’o scigliere e na vota pe ’o deselezziunà. ’O cuntrollo d’integrità sparte ’e piezze nun cullegate d’ ’a rezza. Quanno scancielle cagne sulo ’a scena.»
+&«Puoje cumbinà ’e sezziune. Tocca n’ata vota ’o strumento pe ll’annasconnere o sciglie «Stuta» pe ll’azzerà. Pe ll’angulo, sciglie ’o vertice pe sicondo. P’ ’o diametro, sciglie tre punte d’ ’o chirchio. ΔXYZ fa vedé ’a differenza pe ogne asse.»

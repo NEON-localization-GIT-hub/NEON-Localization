@@ -1,0 +1,132 @@
+🌐«CS»
+&«Otevřít soubor»
+&«Nastavení»
+&«Přizpůsobit model pohledu»
+&«Kamera»
+&«Otočit model o 90°»
+&«Průřez»
+&«Drátěný model»
+&«Pravítko»
+&«Informace o objektu»
+&«Editor ikon»
+&«Vlastní překlad»
+&«Zpět»
+&«Uložit»
+&«Výchozí»
+&«Kopírovat databázi»
+&«Velikost ikony»
+&«Jazyk»
+&«Demo model»
+&«Perspektiva»
+&«Ortografická projekce»
+&«Izometrický pohled»
+&«Invertovat»
+&«Vypnout»
+&«Kvalita sítě CAD pro nové soubory»
+&«Rozlišení náhledu»
+&«Rychlý»
+&«Vyvážený»
+&«Detailní»
+&«Světlé pozadí»
+&«Kamera osy»
+&«Soubor se nepodařilo otevřít. Zkontrolujte jeho formát a obsah.»
+&«Otevírání…»
+&«Klepněte na dva body na povrchu»
+&«Klepněte na druhý bod»
+&«Jednotky modelu»
+&«mm»
+&«Body»
+&«Polygony (trojúhelníky)»
+&«Původní rozměry XYZ»
+&«Tažením jedním prstem volně otáčejte kamerou. Dvěma prsty můžete přiblížit a posouvat. Dvojitým klepnutím na část na ni zaostříte. Pro přiblížení klepněte jednou, poté se dotkněte znovu a táhněte dolů. Tažením nahoru oddálíte. Klepnutím na tlačítko rámečku zobrazíte celý model v pohledu.»
+&«Zkopírováno»
+&«Formáty»
+&«Zkontrolujte zadaný text»
+&«Pozadí»
+&«Zrušit import»
+&«Náhled»
+&«Licence»
+&«Jeden prst pro otáčení · Dva prsty pro přiblížení a posunutí»
+&«Obecné»
+&«100 % je původní velikost. Faktory měřítka se vynásobí.»
+&«Kopírovat databázi ikon»
+&«Kopie obsahuje velikost, barvy a SVG z aktuálního návrhu.»
+&«Navigace a nástroje»
+&«Nastavení a ovládací prvky»
+&«Barva»
+&«Aktivní barva»
+&«Vlastní ikony»
+&«Vytvořit ikonu SVG»
+&«Název ikony»
+&«Použijte jedinečný název bez mezer. Povolena jsou písmena, číslice, podtržítka (_) a pomlčky (-).»
+&«Ikona smazání»
+&«Potvrdit smazání»
+&«Kopírovat odkaz»
+&«Tato ikona se používá v překladu. Nejprve odstraňte odkaz na ni.»
+&«Ikony v textu»
+&«Zpět»
+&«Znovu»
+&«Čísla řádků»
+&«Zalamování řádků»
+&«Vybrat»
+&«Kopírovat»
+&«Vymazat»
+&«Řádek»
+&«Ikona vložení»
+&«Aktivní barva»
+&«První řádek nastavuje jazyk. Upravte text mezi « » beze změny pořadí řádků. Vložte ikony SVG nebo odkazy vedle textu nebo na jeho místo. Můžete vložit několik ikon za sebou. Při 100% měřítku se výška ikony rovná velikosti písma. Klepnutím na příklad jej zkopírujete.»
+&«Nelze uložit. Snižte množství dat.»
+&«Vyberte jazyk»
+&«Barvy»
+&«Model»
+&«Průřez»
+&«Barvy ze souboru»
+&«Stín»
+&«Vyhlazování»
+&«Velikost souboru»
+&«Formát»
+&«Sítě»
+&«Hrany»
+&«Šířka · X»
+&«Délka · Y»
+&«Výška · Z»
+&«Úhlopříčka ohraničovacího rámečku»
+&«Geometrie»
+&«Body se shodnými souřadnicemi se počítají jednou na síť. Počet hran zahrnuje úhlopříčky trojúhelníku.»
+&«STL neurčuje jednotky. Jedna jednotka se předpokládá jako 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«O prohlížeči»
+&«Výpočet…»
+&«Soubor se nepodařilo načíst. Stáhněte si jej do svého zařízení a otevřete jej pomocí tlačítka složky.»
+&«Aplikace neudělila přístup k souboru. Uložte jej do svého zařízení a otevřete jej ze složky.»
+&«Soubor je prázdný. Stáhněte si jej znovu.»
+&«Nelze rozpoznat formát. Zkontrolujte příponu souboru.»
+&«Vzhled modelu»
+&«Scéna»
+&«Kvalita a výkon»
+&«Rozhraní»
+&«Mřížka»
+&«Kontrola integrity»
+&«Propojené části»
+&«Vyberte jednotlivé části na základě spojení mezi vrcholy.»
+&«Smazat»
+&«Odebrat objekt ze scény?»
+&«Původní soubor zůstane nezměněn.»
+&«Ano»
+&«Ne»
+&«Otočit objekt»
+&«Vzdálenost»
+&«Úhel»
+&«Křivka»
+&«Průměr»
+&«Vrchol»
+&«Hrana»
+&«Plocha»
+&«Odebrat bod»
+&«Rovina»
+&«Klepnutím na osy zarovnáte nejbližší osu vodorovně. Dalším klepnutím procházíte mezi pohledy. Stisknutím a podržením os vyberte jeden ze šesti směrů. Rozteč mřížky zůstává na obrazovce konstantní. Nepoužívejte mřížku pro měření.»
+&«Třikrát klepněte na součást, abyste ji vybrali. Jedním klepnutím zrušíte výběr. Kontrola integrity odděluje oddělené části sítě. Smazání součásti ovlivní pouze scénu.»
+&«Můžete kombinovat průřezy. Dalším klepnutím na nástroj je skryjete, nebo výběrem možnosti „Vypnout“ je resetujete. Chcete-li změřit úhel, vyberte vrchol. Chcete-li změřit průměr, vyberte tři body na kružnici. ΔXYZ zobrazuje rozdíly podél každé osy.»

@@ -1,0 +1,132 @@
+🌐«FY»
+&«Triem iepenje»
+&«Ynstellings»
+&«Model yn sicht passe»
+&«Kamera»
+&«Model 90° draaie»
+&«Dwarsdoorsnede»
+&«Triedframe»
+&«Liniaal»
+&«Objektynformaasje»
+&«Ikoanbewurker»
+&«Oanpaste oersetting»
+&«Werom»
+&«Bewarje»
+&«Standert»
+&«Database kopiearje»
+&«Ikoangrutte»
+&«Taal»
+&«Demomodel»
+&«Perspektyf»
+&«Ortografyske projeksje»
+&«Isometryske werjefte»
+&«Omkeare»
+&«Útskeakelje»
+&«CAD-meshkwaliteit foar nije bestannen»
+&«Foarbyldresolúsje»
+&«Fluch»
+&«Balansearre»
+&«Detaillearre»
+&«Ljochte eftergrûn»
+&«Kamera assen»
+&«Koe it bestân net iepenje. Kontrolearje it formaat en de ynhâld.»
+&«Iepenje…»
+&«Tik op twa punten op it oerflak»
+&«Tik op it twadde punt»
+&«Modelienheden»
+&«mm»
+&«Punten»
+&«Polygonen (trijehoeken)»
+&«Oarspronklike XYZ-ôfmjittings»
+&«Sleep mei ien finger om de kamera frij te draaien. Brûk twa fingers om yn te zoomen en te pannen. Dûbeltik op in ûnderdiel om derop te fokusjen. Om yn te zoomen, tik ien kear, tikje dan nochris oan en sleep nei ûnderen. Sleep omheech om út te zoomen. Tik op de frameknop om it heule model yn sicht te krijen.»
+&«Kopiearre»
+&«Formaten»
+&«Kontrolearje jo ynfier»
+&«Eftergrûn»
+&«Ymport annulearje»
+&«Foarbyld»
+&«Lisinsjes»
+&«Ien finger om te draaien · Twa fingers om te zoomen en te pannen»
+&«Algemien»
+&«100% is de orizjinele grutte. De skaalfaktoaren wurde mei-inoar fermannichfâldige.»
+&«Ikoandatabase kopiearje»
+&«De kopy befettet de grutte, kleuren en SVG fan 'e hjoeddeiske konsept.»
+&«Navigaasje en ark»
+&«Ynstellings en kontrôles»
+&«Kleur»
+&«Aktive kleur»
+&«Oanpaste ikoanen»
+&«SVG-ikoan oanmeitsje»
+&«Ikoannamme»
+&«Brûk in unike namme sûnder spaasjes. Letters, sifers, ûnderstrekings (_) en keppeltekens (-) binne tastien.»
+&«Wiskje ikoan»
+&«Wiskjen befêstigje»
+&«Keppeling kopiearje»
+&«Dit ikoan wurdt brûkt yn in oersetting. Ferwiderje earst de keppeling dernei.»
+&«Ikoanen yn tekst»
+&«Weromsette»
+&«Opnij dwaan»
+&«Rigelnûmers»
+&«Rigels omslaan»
+&«Selektearje»
+&«Kopiearje»
+&«Wiskje»
+&«Rigel»
+&«Ikoan ynfoegje»
+&«Aktive kleur»
+&«De earste rigel stelt de taal yn. Bewurkje de tekst tusken « » sûnder de rigelfolchoarder te feroarjen. Foegje SVG-ikoanen of keppelings neist de tekst of op syn plak yn. Jo kinne ferskate ikoanen efterinoar ynfoegje. By 100% skaal is de hichte fan it ikoan gelyk oan de lettergrutte. Tik op in foarbyld om it te kopiearjen.»
+&«Koe net bewarje. Ferminderje de hoemannichte gegevens.»
+&«Kies taal»
+&«Kleuren»
+&«Model»
+&«Dwarsdoorsnede»
+&«Kleuren út bestân»
+&«Skaad»
+&«Anti-aliasing»
+&«Bestânsgrutte»
+&«Formaat»
+&«Meshes»
+&«Rânen»
+&«Breedte · X»
+&«Lingte · Y»
+&«Hichte · Z»
+&«Diagonaal fan grinsfak»
+&«Geometry»
+&«Punten mei identike koördinaten wurde ien kear per mesh teld. De rânetelling omfettet trijehoekdiagonalen.»
+&«STL spesifisearret gjin ienheden. Ien ienheid wurdt oannommen as gelyk oan 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Oer de werjouwer»
+&«Berekkene…»
+&«Koe it bestân net ophelje. Download it nei jo apparaat en iepenje it mei de mapknop.»
+&«De app hat gjin tagong ta it bestân jûn. Bewarje it op jo apparaat en iepenje it fanút de map.»
+&«It bestân is leech. Download it opnij.»
+&«Koe it formaat net detektearje. Kontrolearje de bestânsútwreiding.»
+&«Modelúterlik»
+&«Sêne»
+&«Kwaliteit en prestaasjes»
+&«Ynterface»
+&«Raster»
+&«Yntegriteitskontrôle»
+&«Ferbûne dielen»
+&«Selektearje yndividuele dielen op basis fan ferbiningen tusken hoekpunten.»
+&«Wiskje»
+&«It objekt út 'e sêne fuortsmite?»
+&«It orizjinele bestân sil net feroare wurde.»
+&«Ja»
+&«Nee»
+&«Objekt rotearje»
+&«Ofstân»
+&«Hoeke»
+&«Polyline»
+&«Diameter»
+&«Hooppunt»
+&«Râne»
+&«Oerflak»
+&«Punt fuortsmite»
+&«Flach»
+&«Tik op de assen om de tichtste as horizontaal út te rjochtsjen. Tik nochris om troch de werjeften te blêdzjen. Druk en hâld de assen yn om ien fan seis rjochtingen te kiezen. Rasterôfstân bliuwt konstant op it skerm. Brûk it raster net foar mjittingen.»
+&«Tik trije kear op in ûnderdiel om it te selektearjen. Tik ien kear om it te ûntselektearjen. De yntegriteitskontrôle skiedt loskeppele dielen fan it mesh. It wiskjen fan in ûnderdiel hat allinich ynfloed op de sêne.»
+&«Jo kinne dwerssnitten kombinearje. Tik nochris op it ark om se te ferbergjen of kies "Útskeakelje" om se werom te setten. Om in hoeke te mjitten, selektearje it hoekpunt twadde. Om in diameter te mjitten, selektearje trije punten op 'e sirkel. ΔXYZ lit de ferskillen lâns elke as sjen.»

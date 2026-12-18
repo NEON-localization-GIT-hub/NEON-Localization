@@ -1,0 +1,132 @@
+🌐«PT-BR»
+&«Abrir arquivo»
+&«Configurações»
+&«Ajustar modelo à vista»
+&«Câmera»
+&«Girar modelo em 90°»
+&«Seção transversal»
+&«Modelo em arame»
+&«Régua»
+&«Informações do objeto»
+&«Editor de ícones»
+&«Tradução personalizada»
+&«Voltar»
+&«Salvar»
+&«Padrão»
+&«Copiar banco de dados»
+&«Tamanho do ícone»
+&«Idioma»
+&«Modelo de demonstração»
+&«Perspectiva»
+&«Projeção ortográfica»
+&«Vista isométrica»
+&«Inverter»
+&«Desativar»
+&«Qualidade da malha CAD para novos arquivos»
+&«Resolução de visualização»
+&«Rápido»
+&«Equilibrado»
+&«Detalhado»
+&«Fundo claro»
+&«Eixos da câmera»
+&«Não foi possível abrir o arquivo. Verifique o formato e o conteúdo.»
+&«Abrindo…»
+&«Toque em dois pontos na superfície»
+&«Toque no segundo ponto»
+&«Unidades do modelo»
+&«mm»
+&«Pontos»
+&«Polígonos (triângulos)»
+&«Dimensões XYZ originais»
+&«Arraste com um dedo para girar a câmera livremente. Use dois dedos para ampliar e deslocar a câmera. Toque duas vezes em uma parte para focar nela. Para ampliar, toque uma vez, toque novamente e arraste para baixo. Arraste para cima para reduzir o zoom. Toque no botão de enquadramento para ajustar todo o modelo à visualização.»
+&«Copiado»
+&«Formatos»
+&«Verificar entrada»
+&«Plano de fundo»
+&«Cancelar importação»
+&«Visualizar»
+&«Licenças»
+&«Um dedo para girar · Dois dedos para ampliar e deslocar»
+&«Geral»
+&«100% é o tamanho original. Os fatores de escala são multiplicados entre si.»
+&«Copiar banco de dados de ícones»
+&«A cópia inclui o tamanho, as cores e o SVG do rascunho atual.»
+&«Navegação e ferramentas»
+&«Configurações e controles»
+&«Cor»
+&«Cor ativa»
+&«Ícones personalizados»
+&«Criar ícone SVG»
+&«Nome do ícone»
+&«Use um nome exclusivo sem espaços. Letras, números, sublinhados (_) e hífens (-) são permitidos.»
+&«Excluir ícone»
+&«Confirmar exclusão»
+&«Copiar link»
+&«Este ícone é usado em uma tradução. Remova o link para ele primeiro.»
+&«Ícones no texto»
+&«Desfazer»
+&«Refazer»
+&«Números de linha»
+&«Quebrar linhas»
+&«Selecionar»
+&«Copiar»
+&«Limpar»
+&«Linha»
+&«Inserir ícone»
+&«Cor ativa»
+&«A primeira linha define o idioma. Edite o texto entre « » sem alterar a ordem das linhas. Insira ícones ou links SVG ao lado do texto ou em seu lugar. Você pode inserir vários ícones em uma linha. Em escala de 100%, a altura do ícone é igual ao tamanho da fonte. Toque em um exemplo para copiá-lo.»
+&«Não foi possível salvar. Reduza a quantidade de dados.»
+&«Selecionar idioma»
+&«Cores»
+&«Modelo»
+&«Seção transversal»
+&«Cores do arquivo»
+&«Sombra»
+&«Antisserrilhamento»
+&«Tamanho do arquivo»
+&«Formato»
+&«Malhas»
+&«Arestas»
+&«Largura · X»
+&«Comprimento · Y»
+&«Altura · Z»
+&«Diagonal da caixa delimitadora»
+&«Geometria»
+&«Pontos com coordenadas idênticas são contados uma vez por malha. A contagem de arestas inclui as diagonais dos triângulos.»
+&«O STL não especifica unidades. Assume-se que uma unidade seja igual a 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Sobre o visualizador»
+&«Calculando…»
+&«Não foi possível recuperar o arquivo. Baixe-o para o seu dispositivo e abra-o usando o botão da pasta.»
+&«O aplicativo não concedeu acesso ao arquivo. Salve-o no seu dispositivo e abra-o a partir da pasta.»
+&«O arquivo está vazio. Baixe-o novamente.»
+&«Não foi possível detectar o formato. Verifique a extensão do arquivo.»
+&«Aparência do modelo»
+&«Cena»
+&«Qualidade e desempenho»
+&«Interface»
+&«Grade»
+&«Verificação de integridade»
+&«Partes conectadas»
+&«Selecione partes individuais com base nas conexões entre os vértices.»
+&«Excluir»
+&«Remover o objeto da cena?»
+&«O arquivo original permanecerá inalterado.»
+&«Sim»
+&«Não»
+&«Girar objeto»
+&«Distância»
+&«Ângulo»
+&«Polilinha»
+&«Diâmetro»
+&«Vértice»
+&«Aresta»
+&«Superfície»
+&«Remover ponto»
+&«Plano»
+&«Toque nos eixos para alinhar o eixo mais próximo horizontalmente. Toque novamente para alternar entre as visualizações. Pressione e segure os eixos para escolher uma das seis direções. O espaçamento da grade permanece constante na tela. Não use a grade para medições.»
+&«Toque em uma parte três vezes para selecioná-la. Toque uma vez para desmarcá-la. A verificação de integridade separa as partes desconectadas da malha. Excluir uma parte afeta apenas a cena.»
+&«Você pode combinar seções transversais. Toque na ferramenta novamente para ocultá-las ou escolha “Desativar” para redefini-las. Para medir um ângulo, selecione o vértice em segundo lugar. Para medir um diâmetro, selecione três pontos na circunferência. ΔXYZ mostra as diferenças ao longo de cada eixo.»

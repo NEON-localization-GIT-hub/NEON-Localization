@@ -1,0 +1,132 @@
+🌐«YO»
+&«Ṣí fáìlì»
+&«Àwọn Ètò»
+&«Fi àwòṣe tó wà ní ojú ìwòye»
+&«Kámẹ́rà»
+&«Yí àwòṣe náà padà nípasẹ̀ 90°»
+&«Apá àgbélébùú»
+&«Wáyàférémù»
+&«Ọ̀pá ìwọ̀n»
+&«Àlàyé ohun»
+&«Olóòtú àmì»
+&«Ìtumọ̀ àdáni»
+&«Padà»
+&«Fipamọ́»
+&«Àìyípadà»
+&«Da ibi ìpamọ́ dátà»
+&«Ìwọ̀n àmì»
+&«Èdè»
+&«Àwòṣe àfihàn»
+&«Ìwòye»
+&«Ìṣàfihàn ìrísí»
+&«Ìwòye Isometric»
+&«Yípadà»
+&«Pa»
+&«Dídára CAD mesh fún àwọn fáìlì tuntun»
+&«Ìpinnu àtẹ̀lé»
+&«Yára»
+&«Dídára»
+&«Àlàyé»
+&«Ìpìlẹ̀ ìmọ́lẹ̀»
+&«Kámẹ́rà Àwọn àáké»
+&«Kò le ṣí fáìlì náà. Ṣàyẹ̀wò ìrísí rẹ̀ àti àkóónú rẹ̀.»
+&«Ṣíṣí…»
+&«Fọwọ́ tẹ ojú méjì lórí ojú»
+&«Fọwọ́ tẹ ojú kejì»
+&«Àwọn ẹ̀yà àwòṣe»
+&«mm»
+&«Àwọn ojú àmì»
+&«Àwọn Pọ́lọ́gọ̀nù (àwọn onígun mẹ́ta)»
+&«Àwọn ìwọ̀n XYZ àtilẹ̀bá»
+&«Fọ pẹ̀lú ìka kan láti yí kámẹ́rà náà padà láìsí ìṣòro. Lo ìka méjì láti sun àti láti fi pan. Fọwọ́ tẹ apá kan lẹ́ẹ̀mejì láti dojúkọ rẹ̀. Láti sun-ún, tẹ lẹ́ẹ̀kan, lẹ́yìn náà fọwọ́ kan lẹ́ẹ̀kan kí o sì fà á sí ìsàlẹ̀. Fa sókè láti sun-ún jáde. Fọwọ́ tẹ bọ́tìnnì férémù láti bá gbogbo àwòṣe náà mu ní ojú ìwòye.»
+&«Ti daakọ»
+&«Awọn ọna kika»
+&«Ṣayẹwo titẹ sii rẹ»
+&«Abẹle»
+&«Fagilee gbigbe wọle»
+&«Awotẹlẹ»
+&«Awọn iwe-aṣẹ»
+&«Ika kan lati yi · Ika meji lati sun ati pan»
+&«Gbogbogbo»
+&«100% ni iwọn atilẹba. Awọn ifosiwewe iwọn ni a ṣe isodipupo papọ.»
+&«Daakọ ibi ipamọ data aami»
+&«Daakọ naa pẹlu iwọn, awọn awọ ati SVG lati inu kikọ lọwọlọwọ.»
+&«Lilọ kiri ati awọn irinṣẹ»
+&«Awọn eto ati awọn iṣakoso»
+&«Awọ»
+&«Awọ ti n ṣiṣẹ»
+&«Awọn aami aṣa»
+&«Ṣẹda aami SVG»
+&«Orukọ aami»
+&«Lo orukọ alailẹgbẹ laisi awọn aaye. Awọn lẹta, awọn nọmba, awọn isalẹ (_) ati awọn hyphens (-) ni a gba laaye.»
+&«Pa àmì náà rẹ́»
+&«Jẹ́rìí ìparẹ́»
+&«Da ìjápọ̀ náà rẹ́»
+&«A lo àmì yìí nínú ìtumọ̀ kan. Yọ ìjápọ̀ náà kúrò ní àkọ́kọ́.»
+&«Àwọn àmì nínú ọ̀rọ̀ náà»
+&«Yípadà»
+&«Túnṣe»
+&«Àwọn nọ́mbà ìlà»
+&«Àwọn ìlà ìdìpọ̀»
+&«Yan»
+&«Daakọ»
+&«Parẹ́»
+&«Ìlà»
+&«Fi àmì sí»
+&«Awọ ti n ṣiṣẹ»
+&«Ìlà àkọ́kọ́ ṣètò èdè náà. Ṣàtúnṣe ọ̀rọ̀ náà láàárín « » láìyí ìtòlẹ́sẹẹsẹ ìlà náà padà. Fi àwọn àmì SVG tàbí ìjápọ̀ sí ẹ̀gbẹ́ ọ̀rọ̀ náà tàbí sí ipò rẹ̀. O lè fi àwọn àmì púpọ̀ sí ẹ̀gbẹ́ kan. Ní ìwọ̀n 100%, gíga àmì náà dọ́gba pẹ̀lú ìwọ̀n fọ́ọ̀ǹtì. Tẹ̀ àpẹẹrẹ kan láti daakọ rẹ̀.»
+&«Kò le fipamọ́. Dín iye dátà náà kù.»
+&«Yan èdè»
+&«Àwọn Àwọ̀»
+&«Àwòṣe»
+&«Apá àgbélébùú»
+&«Àwọn Àwọ̀ láti inú fáìlì»
+&«Ojìji»
+&«Àìlóye-ìyàsọtọ̀»
+&«Ìwọ̀n fáìlì»
+&«Ìrísí»
+&«Àwọn Méésì»
+&«Àwọn Etí»
+&«Fífẹ̀ · X»
+&«Gígùn · Y»
+&«Gíga · Z»
+&«Àpótí ìdènà onígun mẹ́ta»
+&«Oníwọ̀n Onígun mẹ́ta»
+&«Àwọn àmì tí ó ní ìṣọ̀kan kan náà ni a kà lẹ́ẹ̀kan fún gbogbo àwọ̀n. Iye etí ní àwọn onígun mẹ́ta.»
+&«STL kò sọ àwọn ìwọ̀n pàtó. A gbà pé ẹyọ kan dọ́gba pẹ̀lú 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Nípa olùwòran»
+&«Ṣíṣírò…»
+&«Kò le gba fáìlì náà padà. Ṣe igbasilẹ rẹ si ẹrọ rẹ ki o si ṣii nipa lilo bọtini folda naa.»
+&«Ohun elo naa ko fun ni iwọle si faili naa. Fi pamọ si ẹrọ rẹ ki o si ṣii lati folda naa.»
+&«Faili naa ṣofo. Ṣe igbasilẹ rẹ lẹẹkansi.»
+&«Ko le rii ọna kika naa. Ṣayẹwo itẹsiwaju faili naa.»
+&«Irisi awoṣe»
+&«Ibi-iṣẹlẹ»
+&«Didara ati iṣẹ ṣiṣe»
+&«Ibaraẹnisọrọ»
+&«Grid»
+&«Ṣayẹwo Iwatitọ»
+&«Awọn ẹya ti a so pọ»
+&«Yan awọn ẹya kọọkan da lori awọn asopọ laarin awọn oke.»
+&«Paarẹ»
+&«Yọ nkan naa kuro ni ibi-iṣẹlẹ naa?»
+&«Faili atilẹba yoo wa ni iyipada.»
+&«Bẹ́ẹ̀ni»
+&«Bẹ́ẹ̀kọ́»
+&«Yí ohun kan po»
+&«Ijinna»
+&«Igun»
+&«Polyline»
+&«Iwọn opin»
+&«Vertex»
+&«Etí»
+&«Ojú ilẹ̀»
+&«Yọ aaye kuro»
+&«Pẹ̀tẹ́lẹ̀»
+&«Tẹ awọn aake lati ṣe deedee ipo ti o sunmọ julọ ni igun. Tẹ lẹẹkansii lati yi awọn iwo kọja. Tẹ awọn aake ki o di mu lati yan ọkan ninu awọn itọsọna mẹfa. Aye grid duro ni iduroṣinṣin lori iboju. Maṣe lo grid fun awọn wiwọn.»
+&«Tẹ apakan kan ni igba mẹta lati yan. Tẹ lẹẹkan lati yọ kuro ninu yiyan rẹ. Ṣiṣayẹwo iduroṣinṣin ya awọn apakan ti a ti ge asopọ kuro ninu apapo naa. Piparẹ apakan kan nikan ni ipa lori iṣẹlẹ naa.»
+&«O le darapọ awọn apakan agbelebu. Tẹ irinṣẹ lẹẹkansii lati fi wọn pamọ tabi yan “Paa” lati tun wọn ṣe. Lati wọn igun kan, yan vertex keji. Lati wọn iwọn ila opin kan, yan awọn aaye mẹta lori iyika naa. ΔXYZ fi awọn iyatọ han ni gbogbo ipo.»

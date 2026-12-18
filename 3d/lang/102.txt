@@ -1,0 +1,132 @@
+🌐«IG»
+&«Mepee faịlụ»
+&«Ntọala»
+&«Dabara ụdị ahụ n'ọhụhụ»
+&«Igwefoto»
+&«Gbanwee ụdị ahụ site na 90°»
+&«Nkebi obe»
+&«Wireframe»
+&«Ngwa ntụ ogologo»
+&«Ozi ihe»
+&«Onye nchịkọta akara ngosi»
+&«Nsụgharị ahaziri ahazi»
+&«Azụ»
+&«Chekwa»
+&«Ndabara ndabara»
+&«Detuo nchekwa data»
+&«Nha akara ngosi»
+&«Asụsụ»
+&«Ụdị ngosi»
+&«Echiche»
+&«Ntụle orthographic»
+&«Echiche isometric»
+&«Gbanwee»
+&«Gbanyụọ»
+&«Ogo mesh CAD maka faịlụ ọhụrụ»
+&«Mkpebi nlele»
+&«Ngwa ngwa»
+&«Nhazi»
+&«Nkọwa zuru ezu»
+&«Agba dị ọkụ»
+&«Igwefoto axes»
+&«Enweghị ike imepe faịlụ ahụ. Lelee usoro ya na ihe dị n'ime ya.»
+&«Mmepe…»
+&«Pịa isi ihe abụọ n'elu»
+&«Pịa isi ihe nke abụọ»
+&«Ngwugwu ihe nlereanya»
+&«mm»
+&«Isi ihe»
+&«Polygons (triangles)»
+&«Akụkụ XYZ mbụ»
+&«Dọrọ otu mkpịsị aka iji tụgharịa igwefoto ahụ n'efu. Jiri mkpịsị aka abụọ mee ka ọ dịtụ ma tinye ya. Pịa otu akụkụ ugboro abụọ iji lekwasị anya na ya. Iji mee ka ọ dịtụ, pịa otu ugboro, wee metụ aka ọzọ ma dọkpụrụ ala. Dọrọ elu iji mee ka ọ dịtụ. Pịa bọtịnụ etiti iji dabara na ụdị ahụ dum dị na nlele.»
+&«Edepụtaghachiri»
+&«Usoro»
+&«Lelee ntinye gị»
+&«Ndabere»
+&«Kagbuo mbubata»
+&«Nlele»
+&«Ikike»
+&«Otu mkpịsị aka iji tụgharịa · Mkpịsị aka abụọ iji zoom na pan»
+&«Izugbe»
+&«100% bụ nha mbụ. A na-amụba ihe nha nha ọnụ.»
+&«Detuo nchekwa data akara ngosi»
+&«Ndekọ ahụ gụnyere nha, agba na SVG site na draịvụ dị ugbu a.»
+&«Njem na ngwaọrụ»
+&«Ntọala na njikwa»
+&«Agba»
+&«Agba na-arụ ọrụ»
+&«Akara ngosi omenala»
+&«Mepụta akara ngosi SVG»
+&«Aha akara ngosi»
+&«Jiri aha pụrụ iche na-enweghị oghere. A na-ekwe ka mkpụrụedemede, ọnụọgụgụ, ihe ndị na-egosi ihe (_) na ihe nrịbama (-) dị.»
+&«Hichapụ akara ngosi»
+&«Kwenye nhichapụ»
+&«Detuo njikọ»
+&«A na-eji akara ngosi a eme ihe na ntụgharị asụsụ. Wepụ njikọ ahụ na ya mbụ.»
+&«Akara ngosi dị na ederede»
+&«Megharịa»
+&«Megharịa»
+&«Nọmba ahịrị»
+&«Ahịrị mkpuchi»
+&«Họrọ»
+&«Detuo»
+&«Hichapụ»
+&«Ahịrị»
+&«Tinye akara ngosi»
+&«Agba na-arụ ọrụ»
+&«Ahịrị mbụ na-edobe asụsụ ahụ. Dezie ederede dị n'etiti « » na-agbanweghị usoro ahịrị. Tinye akara ngosi SVG ma ọ bụ njikọ dị n'akụkụ ederede ma ọ bụ n'ọnọdụ ya. Ị nwere ike itinye ọtụtụ akara ngosi n'usoro. Na nha 100%, ogologo akara ngosi ahụ hà nhata nha mkpụrụedemede. Pịa ihe atụ iji detuo ya.»
+&«Enweghị ike ịchekwa. Belata ọnụọgụ data.»
+&«Họrọ asụsụ»
+&«Agba»
+&«Ụdị»
+&«Nkebi obe»
+&«Agba sitere na faịlụ»
+&«Onyinyo»
+&«Mgbochi-ahaziri»
+&«Nha faịlụ»
+&«Usoro»
+&«Meshes»
+&«N'akụkụ»
+&«Obosara · X»
+&«Ogologo · Y»
+&«Elu · Z»
+&«Diagonal igbe ókè»
+&«Geometry»
+&«A na-agụta isi ihe nwere nhazi otu otu otu otu. Ọnụọgụ nsọtụ gụnyere diagonal triangle.»
+&«STL anaghị akọwapụta nkeji. A na-eche na otu nkeji hà nhata 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Gbasara onye na-ekiri ya»
+&«Ịgbakọ…»
+&«Enweghị ike iweghachite faịlụ ahụ. Budata ya na ngwaọrụ gị wee mepee ya site na iji bọtịnụ folda.»
+&«Ngwa ahụ enyeghị ohere ịnweta faịlụ ahụ. Chekwaa ya na ngwaọrụ gị wee mepee ya na folda ahụ.»
+&«Faịlụ ahụ tọgbọ chakoo. Budata ya ọzọ.»
+&«Enweghị ike ịchọpụta usoro ahụ. Lelee ndọtị faịlụ ahụ.»
+&«Ọdịdị ụdị»
+&«Ebe»
+&«Ogo na arụmọrụ»
+&«Njikọta»
+&«Grid»
+&«Lelee iguzosi ike n'ezi ihe»
+&«Akụkụ ejikọrọ»
+&«Họrọ akụkụ nke ọ bụla dabere na njikọ dị n'etiti oghere.»
+&«Hichapụ»
+&«Wepụ ihe ahụ na ebe ahụ?»
+&«Faịlụ mbụ ahụ agaghị agbanwe agbanwe.»
+&«Ee»
+&«Mba»
+&«Tụgharịa ihe»
+&«Anya»
+&«Akuku»
+&«Polyline»
+&«Dayameta»
+&«Vertex»
+&«N'akụkụ»
+&«Elu»
+&«Wepụ isi»
+&«Ebe dị larịị»
+&«Pịa axes iji hazie axes kacha nso n'usoro. Pịa ọzọ iji gbaa gburugburu na echiche. Pịa ma jide axes iji họrọ otu n'ime ntụziaka isii. Oghere grid na-anọgide na-agbanwe agbanwe na ihuenyo. Ejila grid maka nha.»
+&«Pịa akụkụ ugboro atọ iji họrọ ya. Pịa otu ugboro iji wepụ ya. Nlele iguzosi ike n'ezi ihe na-ekewa akụkụ ndị a na-anaghị ejikọta na mesh. Ihichapụ akụkụ na-emetụta naanị ebe ahụ.»
+&«Ị nwere ike ijikọta ngalaba obe. Pịa ngwaọrụ ahụ ọzọ iji zoo ha ma ọ bụ họrọ "Gbanyụọ" iji tọgharịa ha. Iji tụọ akụkụ, họrọ nke abụọ vertex. Iji tụọ dayameta, họrọ isi ihe atọ na okirikiri ahụ. ΔXYZ na-egosi ọdịiche dị n'akụkụ axis ọ bụla.»

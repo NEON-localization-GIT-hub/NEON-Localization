@@ -1,0 +1,132 @@
+🌐«HT»
+&«Louvri fichye»
+&«Anviwònman»
+&«Adapte modèl la nan vi»
+&«Kamera»
+&«Thorne modèl la pa 90°»
+&«Seksyon kwa»
+&«Fil elektrik»
+&«Règ»
+&«Enfòmasyon sou objè»
+&«Editè ikòn»
+&«Tradiksyon pèsonalize»
+&«Retounen»
+&«Sove»
+&«Defo»
+&«Kopye baz done»
+&«Gwosè ikòn»
+&«Lang»
+&«Modèl demonstrasyon»
+&«Pèspektiv»
+&«Pwojeksyon ortografik»
+&«Vi izometrik»
+&«Envèse»
+&«Dezaktive»
+&«Kalite may CAD pou nouvo fichye yo»
+&«Rezolisyon aperçu»
+&«Rapid»
+&«Balanse»
+&«Detaye»
+&«Fon klè»
+&«Kamera aks yo»
+&«Pa t kapab louvri fichye a. Tcheke fòma ak sa ki ladan l.»
+&«Ouvèti…»
+&«Tape de pwen sou sifas la»
+&«Tape dezyèm pwen an»
+&«Inite modèl la»
+&«mm»
+&«Pwen yo»
+&«Poligòn (triyang)»
+&«Dimansyon orijinal XYZ yo»
+&«Trennen ak yon dwèt pou vire kamera a libman. Sèvi ak de dwèt pou agrandi ak deplasman. Tape de fwa yon pati pou konsantre sou li. Pou agrandi, tape yon fwa, answit touche ankò epi trennen anba. Trennen anlè pou agrandi. Tape bouton ankadreman an pou anfòm tout modèl la nan vi.»
+&«Kopye»
+&«Fòma»
+&«Tcheke antre ou yo»
+&«Imaj»
+&«Anile enpòtasyon»
+&«Aperçu»
+&«Lisans»
+&«Yon dwèt pou Thorne · De dwèt pou agrandi ak deplasman»
+&«Jeneral»
+&«100% se gwosè orijinal la. Faktè echèl yo miltipliye ansanm.»
+&«Kopye baz done ikon»
+&«Kopi a gen ladan gwosè, koulè ak SVG ki soti nan bouyon aktyèl la.»
+&«Navigasyon ak zouti»
+&«Anviwònman ak kontwòl»
+&«Koulè»
+&«Koulè aktif»
+&«Ikon pèsonalize»
+&«Kreye ikon SVG»
+&«Non ikon»
+&«Sèvi ak yon non inik san espas. Lèt, chif, souliyman (_) ak tire (-) yo otorize.»
+&«Ikòn efase»
+&«Konfime sipresyon»
+&«Kopye lyen»
+&«Ikòn sa a itilize nan yon tradiksyon. Retire lyen ki mennen nan li an premye.»
+&«Ikòn nan tèks»
+&«Anile»
+&«Refè»
+&«Nimewo liy»
+&«Vlope liy»
+&«Chwazi»
+&«Kopye»
+&«Efase»
+&«Liy»
+&«Ikòn Mete»
+&«Koulè aktif»
+&«Premye liy lan defini lang lan. Modifye tèks ki ant « » san chanje lòd liy yo. Mete ikòn SVG oswa lyen akote tèks la oswa nan plas li. Ou ka mete plizyè ikòn nan yon ranje. Nan yon echèl 100%, wotè ikòn nan egal a gwosè karaktè a. Tape yon egzanp pou kopye li.»
+&«Pa t kapab sove. Diminye kantite done yo.»
+&«Chwazi lang»
+&«Koulè»
+&«Modèl»
+&«Seksyon kwa»
+&«Koulè ki soti nan fichye a»
+&«Lonbray»
+&«Anti-aliasing»
+&«Gwosè fichye a»
+&«Fòma»
+&«May»
+&«Kwen»
+&«Lajè · X»
+&«Longè · Y»
+&«Wotè · Z»
+&«Dyagonal bwat limit»
+&«Jewometri»
+&«Pwen ki gen kowòdone idantik yo konte yon fwa pa may. Konte kwen an gen ladan dyagonal triyang yo.»
+&«STL pa presize inite yo. Yo sipoze yon inite egal a 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Konsènan visualiseur a»
+&«Kalkile…»
+&«Pa t kapab rekipere fichye a. Telechaje li sou aparèy ou an epi ouvri li avèk bouton dosye a.»
+&«Aplikasyon an pa t ba ou aksè nan dosye a. Sove li sou aparèy ou an epi ouvri li nan dosye a.»
+&«Dosye a vid. Telechaje li ankò.»
+&«Pa t kapab detekte fòma a. Tcheke ekstansyon dosye a.»
+&«Aparans modèl»
+&«Sèn»
+&«Kalite ak pèfòmans»
+&«Entèfas»
+&«Griy»
+&«Verifikasyon entegrite»
+&«Pati konekte»
+&«Chwazi pati endividyèl yo ki baze sou koneksyon ant somè yo.»
+&«Efase»
+&«Retire objè a nan sèn nan?»
+&«Dosye orijinal la ap rete san chanjman.»
+&«Wi»
+&«Non»
+&«Thorne objè a»
+&«Distans»
+&«Ang»
+&«Poliliy»
+&«Dyamèt»
+&«Somè»
+&«Kwen»
+&«Sifas»
+&«Retire pwen»
+&«Plan»
+&«Tape aks yo pou aliyen aks ki pi pre a orizontalman. Tape ankò pou chanje nan vi yo. Peze epi kenbe aks yo pou chwazi youn nan sis direksyon yo. Espasman griy la rete konstan sou ekran an. Pa sèvi ak griy la pou mezire.»
+&«Tape yon pati twa fwa pou chwazi li. Tape yon fwa pou dezaktive li. Verifikasyon entegrite a separe pati ki pa konekte nan may la. Efase yon pati sèlman afekte sèn nan.»
+&«Ou ka konbine seksyon kwa yo. Tape zouti a ankò pou kache yo oswa chwazi "Etenn" pou retabli yo. Pou mezire yon ang, chwazi somè a an dezyèm. Pou mezire yon dyamèt, chwazi twa pwen sou sèk la. ΔXYZ montre diferans ki genyen sou chak aks.»

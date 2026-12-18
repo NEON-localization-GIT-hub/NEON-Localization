@@ -1,0 +1,132 @@
+🌐«NDS»
+&«Datei opmaken»
+&«Instellen»
+&«Modell in’t Bild passen»
+&«Kamera»
+&«Modell üm 90° dreihen»
+&«Dörsnitt»
+&«Drahtmodell»
+&«Lineaal»
+&«Objektinformatschoon»
+&«Symboolediter»
+&«Egen Översetten»
+&«Torüch»
+&«Sekern»
+&«Standard»
+&«Datenbank koperen»
+&«Symboolgrött»
+&«Spraak»
+&«Bispillmodell»
+&«Perspektiev»
+&«Orthograafsch Projektschoon»
+&«Isomeetrisch Ansicht»
+&«Ümdreihen»
+&«Utmaken»
+&«CAD-Nettqualiteet för niege Dateien»
+&«Oplösen vun de Vöransicht»
+&«Gau»
+&«Utgleken»
+&«Mit Enkelheiten»
+&«Helle Achtergrund»
+&«Kameraassen»
+&«De Datei lett sik nich opmaken. Prööv Formaat un Inholt.»
+&«Opmaken…»
+&«Tipp op twee Pünkt op de Böverflach»
+&«Tipp op den tweeten Punkt»
+&«Modelleenheiten»
+&«mm»
+&«Pünkt»
+&«Veelhöken (Dreehöken)»
+&«Oorsprünkliche XYZ-Maten»
+&«Trekk mit een Finger, üm de Kamera free to dreihen. Mit twee Fingers kannst du zoomen un verschuven. Tipp twee Maal op en Deel, üm dat scharp to stellen. Tipp eenmaal, raak nochmaal an un trekk na nerrn, üm dat Bild grötter to maken. Trekk na baven för en lütter Bild. De Rahmentast wiest dat hele Modell.»
+&«Kopeert»
+&«Formaten»
+&«Prööv dien Ingaven»
+&«Achtergrund»
+&«Import afbreken»
+&«Vöransicht»
+&«Lizenzen»
+&«Een Finger dreiht · Twee zoomt un verschuuvt»
+&«Allgemeen»
+&«100 % is de Oorsprungsgrött. De Schaalfaktoren warrt miteenanner multiplizeert.»
+&«Symbooldatenbank koperen»
+&«De Kopie bargt Grött, Klören un SVG ut den aktuellen Entworp.»
+&«Navigatschoon un Warktüüch»
+&«Instellen un Bedenelementen»
+&«Klöör»
+&«Aktive Klöör»
+&«Egen Symbolen»
+&«SVG-Symbool opstellen»
+&«Symboolnaam»
+&«Bruuk en eenmaligen Naam ahn Leertekens. Bookstaven, Tallen, _ un - sünd tolaten.»
+&«Symbool wegdoon»
+&«Wegdoon beglöven»
+&«Link koperen»
+&«Dit Symbool warrt in en Översetten bruukt. Do toeerst den Link dorhen weg.»
+&«Symbolen in’n Text»
+&«Torüchnehmen»
+&«Wedderhalen»
+&«Regelnummers»
+&«Regeln umbreken»
+&«Utsöken»
+&«Koperen»
+&«Leddig maken»
+&«Reeg»
+&«Symbool infögen»
+&«Aktive Klöör»
+&«De eerste Reeg gifft de Spraak an. Änner den Text twischen « » un laat de Regen in ehr Reegfolg. Föög SVG-Symbolen oder Links blangen den Text oder an sien Steed in. Du kannst mehr Symbolen achtereen infögen. Bi 100 % is de Symboolhööchde liek de Schriftgrött. Tipp op en Bispill, üm dat to koperen.»
+&«Sekern nich mööglich. Maak de Datenmeng lütter.»
+&«Spraak utsöken»
+&«Klören»
+&«Modell»
+&«Dörsnitt»
+&«Klören ut Datei»
+&«Schadden»
+&«Kanten glätten»
+&«Dateigrött»
+&«Formaat»
+&«Netten»
+&«Kanten»
+&«Breed · X»
+&«Längde · Y»
+&«Hööchde · Z»
+&«Diagonaal vun den ümgeven Kasten»
+&«Geometrie»
+&«Pünkt mit glieke Koordinaten warrt eenmaal för elk Nett tellt. Bi de Kanten tellt de Diagonalen vun de Dreehöken mit.»
+&«STL gifft keen Eenheiten an. Een Eenheit gellt as 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Över den Kieker»
+&«An’t Reken…»
+&«De Datei lett sik nich halen. Laad ehr op dien Reedschap daal un maak ehr mit de Ornnertast op.»
+&«De App hett keen Togriep op de Datei geven. Seker ehr op dien Reedschap un maak ehr ut den Ornner op.»
+&«De Datei is leddig. Laad ehr nochmaal daal.»
+&«Formaat nich kennt. Prööv de Dateienne.»
+&«Utsehn vun’t Modell»
+&«Szeen»
+&«Qualiteet un Leistung»
+&«Böversiet»
+&«Gadder»
+&«Integriteet pröven»
+&«Verbunnen Delen»
+&«Delen na de Verbinnen twischen de Eckpünkt utsöken.»
+&«Wegdoon»
+&«Dat Objekt ut de Szeen rutnehmen?»
+&«De Oorsprungsdatei blifft as se is.»
+&«Ja»
+&«Nee»
+&«Objekt dreihen»
+&«Afstand»
+&«Winkel»
+&«Strekentog»
+&«Dörmaat»
+&«Eckpunkt»
+&«Kant»
+&«Böverflach»
+&«Punkt wegdoon»
+&«Evene»
+&«Tipp op de Assen, üm de neegste Ass waagrecht uttorichten. Tipp nochmaal för de nächste Ansicht. Hool de Assen drückt, üm een vun söss Richten uttosöken. De Gadderafstand blifft op’n Schirm fast. Bruuk dat Gadder nich to’n Meten.»
+&«Tipp dreemaal op en Deel, üm dat uttosöken, un eenmaal för’t Afwählen. De Integriteetsprööv trennt nich verbunnen Delen vun’t Nett. Wegdoon ännert bloots de Szeen.»
+&«Du kannst Dörsnitten tosamen bruken. Tipp nochmaal op dat Warktüüch, üm se to versteken, oder söök «Utmaken» för’t Torüchsetten ut. För den Winkel kummt de Eckpunkt an tweete Steed. För’t Dörmaat nimm dree Pünkt op den Krink. ΔXYZ wiest den Verscheel langs elk Ass.»

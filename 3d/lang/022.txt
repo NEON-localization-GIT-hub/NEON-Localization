@@ -1,0 +1,132 @@
+🌐«FI»
+&«Avaa tiedosto»
+&«Asetukset»
+&«Sovita malli näkymään»
+&«Kamera»
+&«Kierrä mallia 90°»
+&«Poikkileikkaus»
+&«Rautalankamalli»
+&«Viivain»
+&«Kohdetiedot»
+&«Kuvakeeditori»
+&«Mukautettu käännös»
+&«Takaisin»
+&«Tallenna»
+&«Oletus»
+&«Kopioi tietokanta»
+&«Kuvakkeen koko»
+&«Kieli»
+&«Demomalli»
+&«Perspektiivi»
+&«Ortografinen projektio»
+&«Isometrinen näkymä»
+&«Käänteinen»
+&«Poista käytöstä»
+&«CAD-verkon laatu uusille tiedostoille»
+&«Esikatselun resoluutio»
+&«Nopea»
+&«Tasapainotettu»
+&«Yksityiskohtainen»
+&«Vaalea tausta»
+&«Kameran akselit»
+&«Tiedostoa ei voitu avata. Tarkista sen muoto ja sisältö.»
+&«Avataan…»
+&«Napauta kahta pistettä pinnalla»
+&«Napauta toista pistettä»
+&«Malliyksiköt»
+&«mm»
+&«Pisteet»
+&«Monikulmiot (kolmiot)»
+&«Alkuperäiset XYZ-mitat»
+&«Vedä yhdellä sormella kiertääksesi kameraa vapaasti. Käytä kahta sormea zoomaukseen ja panorointiin. Kaksoisnapauta osaa tarkentaaksesi siihen. Zoomaa sisään napauttamalla kerran, koskettamalla sitten uudelleen ja vetämällä alas. Vedä ylös zoomataksesi ulos. Napauta kehyspainiketta sovittaaksesi koko mallin näkyviin.»
+&«Kopioitu»
+&«Muodot»
+&«Tarkista syöte»
+&«Tausta»
+&«Peruuta tuonti»
+&«Esikatselu»
+&«Lisenssit»
+&«Yksi sormi kiertämiseen · Kaksi sormea zoomaukseen ja panorointiin»
+&«Yleistä»
+&«100 % on alkuperäinen koko. Skaalauskertoimet kerrotaan keskenään.»
+&«Kopioi kuvaketietokanta»
+&«Kopio sisältää koon, värit ja SVG:n nykyisestä luonnoksesta.»
+&«Navigointi ja työkalut»
+&«Asetukset ja säätimet»
+&«Väri»
+&«Aktiivinen väri»
+&«Mukautetut kuvakkeet»
+&«Luo SVG-kuvake»
+&«Kuvakkeen nimi»
+&«Käytä yksilöllistä nimeä ilman välilyöntejä. Kirjaimet, numerot, alaviivat (_) ja yhdysviivat (-) ovat sallittuja.»
+&«Poista-kuvake»
+&«Vahvista poisto»
+&«Kopioi linkki»
+&«Tätä kuvaketta käytetään käännöksessä. Poista ensin linkki siihen.»
+&«Tekstin kuvakkeet»
+&«Kumoa»
+&«Tee uudelleen»
+&«Rivinumerot»
+&«Rivitys»
+&«Valitse»
+&«Kopioi»
+&«Tyhjennä»
+&«Rivi»
+&«Lisää-kuvake»
+&«Aktiivinen väri»
+&«Ensimmäinen rivi asettaa kielen. Muokkaa tekstiä « » -merkkien välissä muuttamatta rivijärjestystä. Lisää SVG-kuvakkeita tai linkkejä tekstin viereen tai sen tilalle. Voit lisätä useita kuvakkeita peräkkäin. 100 %:n skaalalla kuvakkeen korkeus on yhtä suuri kuin fonttikoko. Napauta esimerkkiä kopioidaksesi sen.»
+&«Ei voitu tallentaa. Vähennä datan määrää.»
+&«Valitse kieli»
+&«Värit»
+&«Malli»
+&«Poikkileikkaus»
+&«Värit tiedostosta»
+&«Varjostus»
+&«Reunanpehmennys»
+&«Tiedostokoko»
+&«Muoto»
+&«Verkot»
+&«Reunat»
+&«Leveys · X»
+&«Pituus · Y»
+&«Korkeus · Z»
+&«Rajaavan laatikon lävistäjä»
+&«Geometria»
+&«Samanlaiset koordinaatit omaavat pisteet lasketaan kerran verkkoa kohden. Reunojen laskentaan sisältyvät kolmioiden lävistäjät.»
+&«STL ei määritä yksiköitä. Yhden yksikön oletetaan olevan 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Tietoja katseluohjelmasta»
+&«Lasketaan…»
+&«Tiedostoa ei voitu hakea. Lataa se laitteellesi ja avaa se kansiopainikkeella.»
+&«Sovellus ei myöntänyt tiedoston käyttöoikeutta. Tallenna se laitteellesi ja avaa se kansiosta.»
+&«Tiedosto on tyhjä. Lataa se uudelleen.»
+&«Muotoa ei havaittu. Tarkista tiedostopääte.»
+&«Mallin ulkonäkö»
+&«Näkymä»
+&«Laatu ja suorituskyky»
+&«Liitäntä»
+&«Ruudukko»
+&«Eheystarkistus»
+&«Yhdistetyt osat»
+&«Valitse yksittäisiä osia kärkipisteiden välisten yhteyksien perusteella.»
+&«Poista»
+&«Poistetaanko objekti näkymästä?»
+&«Alkuperäinen tiedosto pysyy muuttumattomana.»
+&«Kyllä»
+&«Ei»
+&«Kierrä objektia»
+&«Etäisyys»
+&«Kulma»
+&«Moliviiva»
+&«Halkaisija»
+&«Kärkipiste»
+&«Reuna»
+&«Pinta»
+&«Poista piste»
+&«Taso»
+&«Napauta akseleita kohdistaaksesi lähimmän akselin vaakasuunnassa. Napauta uudelleen selataksesi näkymiä. Pidä akseleita painettuna valitaksesi yhden kuudesta suunnasta. Ruudukon välistys pysyy vakiona näytöllä. Älä käytä ruudukkoa mittauksiin.»
+&«Napauta osaa kolme kertaa valitaksesi sen. Napauta kerran poistaaksesi sen valinnan. Eheystarkistus erottaa verkon irralliset osat. Osan poistaminen vaikuttaa vain näkymään.»
+&«Voit yhdistää poikkileikkauksia. Napauta työkalua uudelleen piilottaaksesi ne tai valitse "Poista käytöstä" nollataksesi ne. Mittaa kulma valitsemalla kärkipiste sekunniksi. Mittaa halkaisija valitsemalla kolme pistettä ympyrältä. ΔXYZ näyttää erot kunkin akselin suuntaisesti.»

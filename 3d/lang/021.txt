@@ -1,0 +1,132 @@
+🌐«DA»
+&«Åbn fil»
+&«Indstillinger»
+&«Tilpas model i visning»
+&«Kamera»
+&«Roter model 90°»
+&«Tværsnit»
+&«Trådramme»
+&«Lineal»
+&«Objektinformation»
+&«Ikoneditor»
+&«Brugerdefineret oversættelse»
+&«Tilbage»
+&«Gem»
+&«Standard»
+&«Kopiér database»
+&«Ikonstørrelse»
+&«Sprog»
+&«Demomodel»
+&«Perspektiv»
+&«Ortografisk projektion»
+&«Isometrisk visning»
+&«Inverter»
+&«Slå fra»
+&«CAD-meshkvalitet for nye filer»
+&«Forhåndsvisningsopløsning»
+&«Hurtig»
+&«Balanceret»
+&«Detaljeret»
+&«Lys baggrund»
+&«Kamera akser»
+&«Filen kunne ikke åbnes. Kontroller dens format og indhold.»
+&«Åbner…»
+&«Tryk på to punkter på overfladen»
+&«Tryk på det andet punkt»
+&«Modelenheder»
+&«mm»
+&«Punkter»
+&«Polygoner (trekanter)»
+&«Originale XYZ-dimensioner»
+&«Træk med én finger for at rotere kameraet frit. Brug to fingre til at zoome og panorere. Dobbelttryk på en del for at fokusere på den. For at zoome ind skal du trykke én gang, derefter trykke igen og trække ned. Træk op for at zoome ud. Tryk på rammeknappen for at få hele modellen til at vises.»
+&«Kopieret»
+&«Formater»
+&«Tjek dit input»
+&«Baggrund»
+&«Annuller import»
+&«Forhåndsvisning»
+&«Licenser»
+&«Én finger til at rotere · To fingre til at zoome og panorere»
+&«Generelt»
+&«100% er den originale størrelse. Skaleringsfaktorerne ganges med hinanden.»
+&«Kopiér ikondatabase»
+&«Kopien inkluderer størrelse, farver og SVG fra det aktuelle udkast.»
+&«Navigation og værktøjer»
+&«Indstillinger og kontroller»
+&«Farve»
+&«Aktiv farve»
+&«Brugerdefinerede ikoner»
+&«Opret SVG-ikon»
+&«Ikonnavn»
+&«Brug et unikt navn uden mellemrum. Bogstaver, tal, understregninger (_) og bindestreger (-) er tilladt.»
+&«Slet ikon»
+&«Bekræft sletning»
+&«Kopiér link»
+&«Dette ikon bruges i en oversættelse. Fjern linket til det først.»
+&«Ikoner i tekst»
+&«Fortryd»
+&«Annuller fortryd»
+&«Linjenumre»
+&«Ombryd linjer»
+&«Vælg»
+&«Kopiér»
+&«Ryd»
+&«Linje»
+&«Indsæt ikon»
+&«Aktiv farve»
+&«Den første linje angiver sproget. Rediger teksten mellem « » uden at ændre linjerækkefølgen. Indsæt SVG-ikoner eller links ved siden af teksten eller på dens plads. Du kan indsætte flere ikoner i rækkefølge. Ved 100% skala er ikonhøjden lig med skriftstørrelsen. Tryk på et eksempel for at kopiere det.»
+&«Kunne ikke gemme. Reducer mængden af data.»
+&«Vælg sprog»
+&«Farver»
+&«Model»
+&«Tværsnit»
+&«Farver fra fil»
+&«Skygge»
+&«Anti-aliasing»
+&«Filstørrelse»
+&«Format»
+&«Masker»
+&«Kanter»
+&«Bredde · X»
+&«Længde · Y»
+&«Højde · Z»
+&«Afgrænsningsboksens diagonal»
+&«Geometri»
+&«Punkter med identiske koordinater tælles én gang pr. maske. Kantantallet inkluderer trekantdiagonaler.»
+&«STL angiver ikke enheder. Én enhed antages at være lig med 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Om fremviseren»
+&«Beregner…»
+&«Filen kunne ikke hentes. Download den til din enhed, og åbn den ved hjælp af mappeknappen.»
+&«Appen gav ikke adgang til filen. Gem den på din enhed, og åbn den fra mappen.»
+&«Filen er tom. Download den igen.»
+&«Formatet kunne ikke registreres. Kontroller filtypenavnet.»
+&«Modellens udseende»
+&«Scene»
+&«Kvalitet og ydeevne»
+&«Grænseflade»
+&«Gitter»
+&«Integritetskontrol»
+&«Forbundne dele»
+&«Vælg individuelle dele baseret på forbindelser mellem hjørner.»
+&«Slet»
+&«Fjern objektet fra scenen?»
+&«Den originale fil forbliver uændret.»
+&«Ja»
+&«Nej»
+&«Roter objekt»
+&«Afstand»
+&«Vinkel»
+&«Polylinje»
+&«Diameter»
+&«Hjørnetpunkt»
+&«Kant»
+&«Overflade»
+&«Fjern punkt»
+&«Plan»
+&«Tryk på akserne for at justere den nærmeste akse vandret. Tryk igen for at bladre gennem visninger. Tryk og hold på akserne for at vælge en af seks retninger. Gitterafstanden forbliver konstant på skærmen. Brug ikke gitteret til målinger.»
+&«Tryk på en del tre gange for at vælge den. Tryk én gang for at fravælge den. Integritetskontrollen adskiller frakoblede dele af nettet. Sletning af en del påvirker kun scenen.»
+&«Du kan kombinere tværsnit. Tryk på værktøjet igen for at skjule dem, eller vælg "Sluk" for at nulstille dem. For at måle en vinkel skal du vælge det sekundære hjørnetpunkt. For at måle en diameter skal du vælge tre punkter på cirklen. ΔXYZ viser forskellene langs hver akse.»

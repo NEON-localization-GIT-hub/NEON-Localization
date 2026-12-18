@@ -1,0 +1,132 @@
+🌐«MI»
+&«Whakatuwheratia te kōnae»
+&«Ngā Tautuhinga»
+&«Whakauruhia te tauira ki te tirohanga»
+&«Kāmera»
+&«Hurihia te tauira mā te 90°»
+&«Wāhanga whakawhiti»
+&«Anga waea»
+&«Ruri»
+&«Mōhiohio ahanoa»
+&«Etita atahanga»
+&«Whakamāoritanga ritenga»
+&«Whakamuri»
+&«Tiaki»
+&«Taunoa»
+&«Tāruatia te pātengi raraunga»
+&«Rahi atahanga»
+&«Reo»
+&«Tauira whakaaturanga»
+&«Tirohanga»
+&«Whakaaturanga tuhi»
+&«Tirohanga inerite»
+&«Hurihia»
+&«Whakaweto»
+&«Kounga mata CAD mō ngā kōnae hou»
+&«Taumira arokite»
+&«Tere»
+&«Taurite»
+&«Taipitopito»
+&«Papamuri mārama»
+&«Kāmera tuaka»
+&«Kāore i taea te whakatuwhera i te kōnae. Tirohia tōna whakatakotoranga me ngā ihirangi.»
+&«Te whakatuwheratanga…»
+&«Patohia kia rua ngā pūwāhi ki te mata»
+&«Patohia te pūwāhi tuarua»
+&«Ngā waeine tauira»
+&«mm»
+&«Ngā Pūwāhi»
+&«Ngā tapatoru (tapatoru)»
+&«Ngā rahinga XYZ taketake»
+&«Tōia ki te maihao kotahi hei huri noa i te kāmera. Whakamahia kia rua ngā maihao hei whakanui me te huri. Patohia rua he wāhanga hei arotahi ki runga. Hei whakanui, patohia kotahi, kātahi ka pa atu anō ka tōia ki raro. Tōia ki runga hei whakanui. Patohia te pātene anga hei uru ki te tauira katoa i roto i te tirohanga.»
+&«Kua Tāruatia»
+&«Ngā Hōputu»
+&«Tirohia tō tāuru»
+&«Papamuri»
+&«Whakakore kawemai»
+&«Arokite»
+&«Raihana»
+&«Kotahi te maihao hei hurihuri · E rua ngā maihao hei whakanui me te huri»
+&«Whānui»
+&«100% te rahi taketake. Ka whakareatia ngā tauine tauine.»
+&«Tāruatia te pātengi raraunga ata»
+&«Kei roto i te tārua te rahi, ngā tae me te SVG mai i te tauira o nāianei.»
+&«Whakatere me ngā taputapu»
+&«Ngā tautuhinga me ngā mana whakahaere»
+&«Tae»
+&«Tae hohe»
+&«Ngā ata ritenga»
+&«Waihangahia te ata SVG»
+&«Ingoa ata»
+&«Whakamahia he ingoa ahurei kāore he mokowā. Ka whakaaetia ngā reta, ngā tau, ngā tohu raro (_) me ngā tohu hono (-).»
+&«Mukua te ata»
+&«Whakaūtia te mukunga»
+&«Tāruatia te hononga»
+&«Kei te whakamahia tēnei ata i roto i tētahi whakamāoritanga. Tangohia te hononga ki reira i te tuatahi.»
+&«Ngā ata i roto i te tuhinga»
+&«Whakakore»
+&«Anō»
+&«Ngā tau rārangi»
+&«Tākai rārangi»
+&«Tīpakohia»
+&«Tāruatia»
+&«Mukua»
+&«Raina»
+&«Tāpirihia te ata»
+&«Tae hohe»
+&«Ka whakatakoto te rārangi tuatahi i te reo. Whakatikahia te tuhinga i waenga i te « » me te kore e whakarerekē i te raupapa rārangi. Tāpirihia ngā ata SVG, ngā hononga rānei i te taha o te tuhinga, i tōna wāhi rānei. Ka taea e koe te whakauru i ētahi ata i roto i te rarangi. I te tauine 100%, he rite te teitei o te ata ki te rahi momotuhi. Patohia he tauira hei tārua.»
+&«Kāore i taea te tiaki. Whakaitihia te nui o ngā raraunga.»
+&«Kōwhiria te reo»
+&«Ngā Tae»
+&«Tauira»
+&«Wāhanga whakawhiti»
+&«Ngā Tae mai i te Kōnae»
+&«Atarangi»
+&«Ārai-aliasing»
+&«Rahi Kōnae»
+&«Hōputu»
+&«Ngā Mata»
+&«Ngā Tapa»
+&«Whānui · X»
+&«Roa · Y»
+&«Teitei · Z»
+&«Te whakarara pouaka rohe»
+&«Āhuahanga»
+&«Ka tatauhia ngā pūwāhi me ngā taunga ōrite kotahi mō ia mata. Kei roto i te tatau tapatoru ngā whakarara tapatoru.»
+&«Kāore a STL e tohu i ngā waeine. E whakaarohia ana he ōrite te waeine kotahi ki te 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Mō te kaimātakitaki»
+&«Te tatau…»
+&«Kāore i taea te tiki i te kōnae. Tikiake ki tō pūrere, ka whakatuwhera mā te whakamahi i te pātene kōpaki.»
+&«Kāore te taupānga i whakaae kia uru atu ki te kōnae. Tiakina ki tō pūrere, ka whakatuwhera mai i te kōpaki.»
+&«Kāore he kōnae. Tikiake anō.»
+&«Kāore i kitea te hōputu. Tirohia te toronga kōnae.»
+&«Āhua o te tauira»
+&«Tirohanga»
+&«Kounga me te mahi»
+&«Atanga»
+&«Mātiti»
+&«Tirohanga pono»
+&«Ngā wāhanga hono»
+&«Tīpakohia ngā wāhanga takitahi i runga i ngā hononga i waenga i ngā tihi.»
+&«Mukua»
+&«Tangohia te mea mai i te tirohanga?»
+&«Kāore te kōnae taketake e rerekē.»
+&«Āe»
+&«Kāo»
+&«Hurihia te mea»
+&«Tawhiti»
+&«Koki»
+&«Porowhita»
+&«Diameter»
+&«Poutū»
+&«Tapa»
+&«Mata»
+&«Tangohia te pūwāhi»
+&«Papa»
+&«Patohia ngā tuaka hei whakarārangi i te tuaka tata ki te whakapae. Patohia anō hei huri i ngā tirohanga. Pēhia, pupurihia hoki ngā tuaka hei whiriwhiri i tētahi o ngā ahunga e ono. Ka noho tonu te mokowā o te mata i runga i te mata. Kaua e whakamahia te mata mō ngā ine.»
+&«Patohia tētahi wāhanga kia toru ngā wā hei tīpako. Patohia kotahi hei whakakore i te tīpakonga. Ka wehea e te tirotiro pono ngā wāhanga kua motumotu o te mata. Ko te muku i tētahi wāhanga ka pā noa ki te tirohanga.»
+&«Ka taea e koe te whakakotahi i ngā wāhanga whakawhiti. Patohia anō te taputapu hei huna i a rātou, whiriwhiria rānei "Whakaweto" hei tautuhi anō i a rātou. Hei ine i tētahi koki, tīpakohia te pito tuarua. Hei ine i tētahi diameter, tīpakohia kia toru ngā pūwāhi i runga i te porowhita. E whakaatu ana a ΔXYZ i ngā rerekētanga i ia tuaka.»

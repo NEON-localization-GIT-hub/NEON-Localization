@@ -1,0 +1,132 @@
+🌐«SK»
+&«Otvoriť súbor»
+&«Nastavenia»
+&«Prispôsobiť model pohľadu»
+&«Kamera»
+&«Otočiť model o 90°»
+&«Prierez»
+&«Drôtený model»
+&«Pravítko»
+&«Informácie o objekte»
+&«Editor ikon»
+&«Vlastný preklad»
+&«Späť»
+&«Uložiť»
+&«Predvolené»
+&«Kopírovať databázu»
+&«Veľkosť ikony»
+&«Jazyk»
+&«Demo model»
+&«Perspektíva»
+&«Ortografická projekcia»
+&«Izometrický pohľad»
+&«Invertovať»
+&«Vypnúť»
+&«Kvalita siete CAD pre nové súbory»
+&«Rozlíšenie náhľadu»
+&«Rýchle»
+&«Vyvážené»
+&«Detailné»
+&«Svetlé pozadie»
+&«Kamera osi»
+&«Súbor sa nepodarilo otvoriť. Skontrolujte jeho formát a obsah.»
+&«Otvára sa…»
+&«Klepnite na dva body na povrchu»
+&«Klepnite na druhý bod»
+&«Jednotky modelu»
+&«mm»
+&«Body»
+&«Polygóny (trojuholníky)»
+&«Pôvodné rozmery XYZ»
+&«Potiahnutím jedným prstom voľne otáčajte kameru. Na priblíženie a posúvanie použite dva prsty. Dvojitým klepnutím na časť na ňu zaostrite. Na priblíženie klepnite raz, potom sa znova dotknite a potiahnite nadol. Potiahnutím nahor oddiaľte. Klepnite na tlačidlo rámčeka, aby sa celý model zmestil do zobrazenia.»
+&«Skopírované»
+&«Formáty»
+&«Skontrolujte vstup»
+&«Pozadie»
+&«Zrušiť import»
+&«Náhľad»
+&«Licencie»
+&«Jeden prst na otáčanie · Dva prsty na priblíženie a posúvanie»
+&«Všeobecné»
+&«100 % je pôvodná veľkosť. Mierky sa vynásobia.»
+&«Kopírovať databázu ikon»
+&«Kópia obsahuje veľkosť, farby a SVG z aktuálneho konceptu.»
+&«Navigácia a nástroje»
+&«Nastavenia a ovládacie prvky»
+&«Farba»
+&«Aktívna farba»
+&«Vlastné ikony»
+&«Vytvoriť ikonu SVG»
+&«Názov ikony»
+&«Použite jedinečný názov bez medzier. Povolené sú písmená, čísla, podčiarkovníky (_) a spojovníky (-).»
+&«Ikona odstránenia»
+&«Potvrdiť odstránenie»
+&«Kopírovať odkaz»
+&«Táto ikona sa používa v preklade. Najprv odstráňte odkaz na ňu.»
+&«Ikony v texte»
+&«Späť»
+&«Znovu»
+&«Čísla riadkov»
+&«Zalomiť riadky»
+&«Vybrať»
+&«Kopírovať»
+&«Vymazať»
+&«Čiarok»
+&«Ikona vloženia»
+&«Aktívna farba»
+&«Prvý riadok nastavuje jazyk. Upravte text medzi « » bez zmeny poradia riadkov. Vložte ikony SVG alebo odkazy vedľa textu alebo na jeho miesto. Môžete vložiť niekoľko ikon za sebou. Pri 100 % mierke sa výška ikony rovná veľkosti písma. Klepnutím na príklad ho skopírujete.»
+&«Nepodarilo sa uložiť. Znížte množstvo údajov.»
+&«Vyberte jazyk»
+&«Farby»
+&«Model»
+&«Prierez»
+&«Farby zo súboru»
+&«Tieň»
+&«Vyhladzovanie»
+&«Veľkosť súboru»
+&«Formát»
+&«Sieť»
+&«Hrany»
+&«Šírka · X»
+&«Dĺžka · Y»
+&«Výška · Z»
+&«Uhlopriečka ohraničujúceho rámčeka»
+&«Geometria»
+&«Body s rovnakými súradnicami sa počítajú raz na sieť. Počet hrán zahŕňa aj uhlopriečky trojuholníka.»
+&«STL nešpecifikuje jednotky. Jedna jednotka sa predpokladá ako 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«O prehliadači»
+&«Výpočet…»
+&«Nepodarilo sa načítať súbor. Stiahnite si ho do svojho zariadenia a otvorte ho pomocou tlačidla priečinka.»
+&«Aplikácia nepovolila prístup k súboru. Uložte ho do svojho zariadenia a otvorte ho z priečinka.»
+&«Súbor je prázdny. Stiahnite si ho znova.»
+&«Nepodarilo sa zistiť formát. Skontrolujte príponu súboru.»
+&«Vzhľad modelu»
+&«Scéna»
+&«Kvalita a výkon»
+&«Rozhranie»
+&«Mriežka»
+&«Kontrola integrity»
+&«Prepojené časti»
+&«Vyberte jednotlivé časti na základe prepojení medzi vrcholmi.»
+&«Odstrániť»
+&«Odstrániť objekt zo scény?»
+&«Pôvodný súbor zostane nezmenený.»
+&«Áno»
+&«Nie»
+&«Otočiť objekt»
+&«Vzdialenosť»
+&«Uhol»
+&«Lomená čiara»
+&«Priemer»
+&«Vrchol»
+&«Hrana»
+&«Plocha»
+&«Odstrániť bod»
+&«Rovina»
+&«Klepnutím na osi zarovnáte najbližšiu os vodorovne. Opätovným klepnutím prepínate medzi zobrazeniami. Stlačením a podržaním osí vyberte jeden zo šiestich smerov. Rozstup mriežky zostáva na obrazovke konštantný. Nepoužívajte mriežku na merania.»
+&«Trikrát klepnite na časť, aby ste ju vybrali. Jedným klepnutím zrušíte jej výber. Kontrola integrity oddeľuje odpojené časti siete. Odstránenie časti ovplyvní iba scénu.»
+&«Prierezy môžete kombinovať. Opätovným klepnutím na nástroj ich skryjete alebo výberom možnosti „Vypnúť“ ich resetujete. Ak chcete zmerať uhol, potom vyberte vrchol. Ak chcete zmerať priemer, vyberte tri body na kružnici. ΔXYZ zobrazuje rozdiely pozdĺž každej osi.»

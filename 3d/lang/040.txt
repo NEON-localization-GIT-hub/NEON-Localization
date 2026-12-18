@@ -1,0 +1,132 @@
+🌐«EU»
+&«Ireki fitxategia»
+&«Ezarpenak»
+&«Egokitu modeloa ikuspegian»
+&«Kamera»
+&«Biratu modeloa 90°»
+&«Zeharkako sekzioa»
+&«Alanbre-egitura»
+&«Erregela»
+&«Objektuaren informazioa»
+&«Ikonoen editorea»
+&«Itzulpen pertsonalizatua»
+&«Atzera»
+&«Gorde»
+&«Lehenetsia»
+&«Kopiatu datu-basea»
+&«Ikonoen tamaina»
+&«Hizkuntza»
+&«Demo modeloa»
+&«Perspektiba»
+&«Proiekzio ortografikoa»
+&«Ikuspegi isometrikoa»
+&«Alderantzikatu»
+&«Itzali»
+&«CAD sarearen kalitatea fitxategi berrietarako»
+&«Aurrebistaren bereizmena»
+&«Azkarra»
+&«Orekatua»
+&«Xehea»
+&«Atzeko plano argia»
+&«Kamera ardatzak»
+&«Ezin izan da fitxategia ireki. Egiaztatu bere formatua eta edukia.»
+&«Irekitzen…»
+&«Sakatu bi puntu gainazalean»
+&«Sakatu bigarren puntua»
+&«Modelo unitateak»
+&«mm»
+&«Puntuak»
+&«Poligonoak (triangeluak)»
+&«Jatorrizko XYZ neurriak»
+&«Arrastatu hatz batekin kamera libreki biratzeko. Erabili bi hatzak zooma egiteko eta panoramika egiteko. Sakatu bi aldiz zati bat bertan fokatzeko. Zooma handitzeko, sakatu behin, gero ukitu berriro eta arrastatu behera. Arrastatu gora urruntzeko. Sakatu markoaren botoia modelo osoa bistara egokitzeko.»
+&«Kopiatu»
+&«Formatuak»
+&«Egiaztatu zure sarrera»
+&«Atzeko planoa»
+&«Inportazioa ezeztatu»
+&«Aurrebista»
+&«Lizentziak»
+&«Hatz bat biratzeko · Bi hatz zooma egiteko eta panoramika egiteko»
+&«Orokorra»
+&«% 100 jatorrizko tamaina da. Eskala faktoreak biderkatu egiten dira.»
+&«Kopiatu ikonoen datu-basea»
+&«Kopiak uneko zirriborroko tamaina, koloreak eta SVG barne hartzen ditu.»
+&«Nabigazioa eta tresnak»
+&«Ezarpenak eta kontrolak»
+&«Kolorea»
+&«Kolore aktiboa»
+&«Ikono pertsonalizatuak»
+&«Sortu SVG ikonoa»
+&«Ikonoaren izena»
+&«Erabili izen bakarra tarterik gabe. Letrak, zenbakiak, azpimarrak (_) eta marratxoak (-) onartzen dira.»
+&«Ezabatu ikonoa»
+&«Ezabatzea berretsi»
+&«Kopiatu esteka»
+&«Ikono hau itzulpen batean erabiltzen da. Lehenik eta behin, kendu esteka.»
+&«Testuko ikonoak»
+&«Desegin»
+&«Berregin»
+&«Lerro zenbakiak»
+&«Lerroak bildu»
+&«Hautatu»
+&«Kopiatu»
+&«Garbitu»
+&«Lerroa»
+&«Txertatu ikonoa»
+&«Kolore aktiboa»
+&«Lehenengo lerroak hizkuntza ezartzen du. Editatu « » arteko testua lerroen ordena aldatu gabe. Txertatu SVG ikonoak edo estekak testuaren ondoan edo haren ordez. Hainbat ikono txerta ditzakezu ilara batean. % 100eko eskalan, ikonoaren altuera letra-tamainaren berdina da. Sakatu adibide bat kopiatzeko.»
+&«Ezin izan da gorde. Murriztu datu kopurua.»
+&«Hizkuntza aukeratu»
+&«Koloreak»
+&«Modeloa»
+&«Zeharkako sekzioa»
+&«Fitxategiko koloreak»
+&«Itzala»
+&«Anti-aliasing-a»
+&«Fitxategiaren tamaina»
+&«Formatua»
+&«Sareak»
+&«Ertzak»
+&«Zabalera · X»
+&«Luzera · Y»
+&«Altuera · Z»
+&«Muga-koadroaren diagonala»
+&«Geometria»
+&«Koordenatu berdinak dituzten puntuak sare bakoitzeko behin zenbatzen dira. Ertzen kontaketak triangeluen diagonalak barne hartzen ditu.»
+&«STL-k ez ditu unitateak zehazten. Unitate bat 1 mm-ren berdina dela suposatzen da.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Ikusleari buruz»
+&«Kalkulatzen…»
+&«Ezin izan da fitxategia berreskuratu. Deskargatu zure gailura eta ireki karpeta botoia erabiliz.»
+&«Aplikazioak ez dizu fitxategirako sarbiderik eman. Gorde zure gailura eta ireki karpetatik.»
+&«Fitxategia hutsik dago. Deskargatu berriro.»
+&«Ezin izan da formatua detektatu. Egiaztatu fitxategiaren luzapena.»
+&«Modeloaren itxura»
+&«Eszena»
+&«Kalitatea eta errendimendua»
+&«Interfazea»
+&«Sareta»
+&«Osotasun egiaztapena»
+&«Konektatutako piezak»
+&«Hautatu banakako piezak erpinen arteko konexioen arabera.»
+&«Ezabatu»
+&«Objektua eszenatik kendu?»
+&«Jatorrizko fitxategia aldatu gabe mantenduko da.»
+&«Bai»
+&«Ez»
+&«Objektua biratu»
+&«Distantzia»
+&«Angelua»
+&«Polilerroa»
+&«Diametroa»
+&«Erpina»
+&«Ertza»
+&«Gainazala»
+&«Puntua kendu»
+&«Planoa»
+&«Sakatu ardatzak hurbilen dagoen ardatza horizontalki lerrokatzeko. Sakatu berriro ikuspegiak aldatzeko. Sakatu eta eutsi ardatzei sei norabideetako bat aukeratzeko. Sareta-tartea konstante mantentzen da pantailan. Ez erabili sareta neurketetarako.»
+&«Sakatu zati bat hiru aldiz hautatzeko. Sakatu behin deshautatu ahal izateko. Osotasun-egiaztapenak sarearen zati deskonektatuak bereizten ditu. Zati bat ezabatzeak eszenari bakarrik eragiten dio.»
+&«Zeharkako sekzioak konbina ditzakezu. Sakatu tresna berriro ezkutatzeko edo aukeratu "Itzali" berrezartzeko. Angelu bat neurtzeko, hautatu erpina bigarren. Diametro bat neurtzeko, hautatu hiru puntu zirkuluan. ΔXYZ-k ardatz bakoitzaren zeharreko desberdintasunak erakusten ditu.»

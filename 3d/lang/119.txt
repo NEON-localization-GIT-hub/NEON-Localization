@@ -1,0 +1,132 @@
+🌐«SCO»
+&«Open file»
+&«Settins»
+&«Fit model in view»
+&«Camera»
+&«Turn model 90°»
+&«Cross section»
+&«Wire frame»
+&«Ruler»
+&«Object information»
+&«Icon editor»
+&«Yer ain owersettin»
+&«Back»
+&«Save»
+&«Staunart»
+&«Copy database»
+&«Icon size»
+&«Leid»
+&«Sample model»
+&«Perspective»
+&«Orthographic projection»
+&«Isometric view»
+&«Reverse»
+&«Switch aff»
+&«CAD mesh quality for new files»
+&«Preview resolution»
+&«Fest»
+&«Balanced»
+&«Detailed»
+&«Licht grund»
+&«Camera axes»
+&«Couldna open the file. Check its format an whit’s in it.»
+&«Openin…»
+&«Tap twa points on the surface»
+&«Tap the seicont point»
+&«Model units»
+&«mm»
+&«Points»
+&«Polygons (triangles)»
+&«Oreeginal XYZ sizes»
+&«Drag wi ae finger tae turn the camera freely. Uise twa fingers tae zoom an shift the view. Tap a pairt twice tae focus on it. Tae zoom in, tap aince, syne touch again an drag doun. Drag up tae zoom oot. Tap the frame button tae see the hale model.»
+&«Copied»
+&«Formats»
+&«Check whit ye pit in»
+&«Backgrund»
+&«Cancel import»
+&«Preview»
+&«Licences»
+&«Ae finger tae turn · Twa tae zoom an shift»
+&«General»
+&«100% is the oreeginal size. The scale factors are multiplied thegither.»
+&«Copy icon database»
+&«The copy hauds the size, colours an SVG fae the current draucht.»
+&«Navigation an tuils»
+&«Settins an controls»
+&«Colour»
+&«Active colour»
+&«Yer ain icons»
+&«Mak an SVG icon»
+&«Icon name»
+&«Gie it a unique name wi nae spaces. Ye can uise letters, nummers, _ an -.»
+&«Dicht icon»
+&«Confirm deletion»
+&«Copy link»
+&«This icon is uised in an owersettin. Tak awa the link tae it first.»
+&«Icons in text»
+&«Undae»
+&«Redae»
+&«Line nummers»
+&«Wrap lines»
+&«Wale»
+&«Copy»
+&«Clear»
+&«Line»
+&«Pit in an icon»
+&«Active colour»
+&«The first line sets the leid. Edit the text atween « » wi’oot chyngin the order o the lines. Pit SVG icons or links aside the text or in its place. Ye can pit in mair nor ae icon in a raw. At 100% the icon is as heich as the type size. Tap an ensaumple tae copy it.»
+&«Couldna save. Cut doun the amoont o data.»
+&«Wale a leid»
+&«Colours»
+&«Model»
+&«Cross section»
+&«Colours fae file»
+&«Shadda»
+&«Edge smoothin»
+&«File size»
+&«Format»
+&«Meshes»
+&«Edges»
+&«Breid · X»
+&«Lenth · Y»
+&«Hicht · Z»
+&«Diagonal o the boondin box»
+&«Geometry»
+&«Points wi the same coordinates are coontit aince per mesh. The edge coont taks in the diagonals o triangles.»
+&«STL disna gie units. Ae unit is taen tae be 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Aboot the viewer»
+&«Reckonin…»
+&«Couldna get the file. Dounload it tae yer device an open it wi the folder button.»
+&«The app didna gie access tae the file. Save it on yer device an open it fae the folder.»
+&«The file is tuim. Dounload it again.»
+&«Couldna tell the format. Check the file endin.»
+&«Model appearance»
+&«Scene»
+&«Quality an performance»
+&«Interface»
+&«Grid»
+&«Integrity check»
+&«Jyned pairts»
+&«Wale separate pairts by the jyns atween vertices.»
+&«Delete»
+&«Tak the object oot o the scene?»
+&«The oreeginal file will bide as it is.»
+&«Aye»
+&«Naw»
+&«Turn object»
+&«Distance»
+&«Angle»
+&«Broken line»
+&«Diameter»
+&«Vertex»
+&«Edge»
+&«Surface»
+&«Tak awa point»
+&«Plane»
+&«Tap the axes tae set the nearest ane level. Tap again tae gang through the views. Haud the axes tae wale ane o sax directions. The grid gaps bide the same on screen. Dinna uise the grid for meisurin.»
+&«Tap a pairt three times tae wale it. Tap aince tae clear the selection. The integrity check sinders the pairts o the mesh that arena jyned. Deletin a pairt chynges the scene alane.»
+&«Ye can combine cross sections. Tap the tuil again tae hide them or wale “Switch aff” tae reset them. For an angle, wale the vertex seicont. For a diameter, wale three points on the circle. ΔXYZ shaws the difference alang ilka axis.»

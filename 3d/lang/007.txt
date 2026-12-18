@@ -1,0 +1,132 @@
+🌐«IT»
+&«Apri file»
+&«Impostazioni»
+&«Adatta il modello alla vista»
+&«Telecamera»
+&«Ruota il modello di 90°»
+&«Sezione trasversale»
+&«Wireframe»
+&«Righello»
+&«Informazioni sull'oggetto»
+&«Editor icone»
+&«Traduzione personalizzata»
+&«Indietro»
+&«Salva»
+&«Predefinito»
+&«Copia database»
+&«Dimensione icona»
+&«Lingua»
+&«Modello demo»
+&«Prospettiva»
+&«Proiezione ortografica»
+&«Vista isometrica»
+&«Inverti»
+&«Disattiva»
+&«Qualità mesh CAD per i nuovi file»
+&«Risoluzione anteprima»
+&«Veloce»
+&«Bilanciato»
+&«Dettagliato»
+&«Sfondo chiaro»
+&«Assi della telecamera»
+&«Impossibile aprire il file. Verificarne il formato e il contenuto.»
+&«Apertura…»
+&«Tocca due punti sulla superficie»
+&«Tocca il secondo punto»
+&«Unità del modello»
+&«mm»
+&«Punti»
+&«Poligoni (triangoli)»
+&«Dimensioni XYZ originali»
+&«Trascina con un dito per ruotare liberamente la telecamera. Usa due dita per zoomare e spostarti. Tocca due volte una parte per metterla a fuoco. Per ingrandire, tocca una volta, poi tocca di nuovo e trascina verso il basso. Trascina verso l'alto per ridurre lo zoom. Tocca il pulsante della cornice per visualizzare l'intero modello.»
+&«Copiato»
+&«Formati»
+&«Verifica il tuo input»
+&«Sfondo»
+&«Annulla importazione»
+&«Anteprima»
+&«Licenze»
+&«Un dito per ruotare · Due dita per zoomare e spostarti»
+&«Generale»
+&«100% corrisponde alle dimensioni originali. I fattori di scala vengono moltiplicati tra loro.»
+&«Copia il database delle icone»
+&«La copia include le dimensioni, i colori e il file SVG della bozza corrente.»
+&«Navigazione e strumenti»
+&«Impostazioni e controlli»
+&«Colore»
+&«Colore attivo»
+&«Icone personalizzate»
+&«Crea icona SVG»
+&«Nome icona»
+&«Usa un nome univoco senza spazi. Sono consentiti lettere, numeri, underscore (_) e trattini (-).»
+&«Elimina icona»
+&«Conferma eliminazione»
+&«Copia collegamento»
+&«Questa icona viene utilizzata in una traduzione. Rimuovi prima il collegamento.»
+&«Icone nel testo»
+&«Annulla»
+&«Ripristina»
+&«Numeri di riga»
+&«A capo automatico»
+&«Seleziona»
+&«Copia»
+&«Cancella»
+&«Riga»
+&«Inserisci icona»
+&«Colore attivo»
+&«La prima riga imposta la lingua. Modifica il testo tra « » senza cambiare l'ordine delle righe. Inserisci icone o link SVG accanto al testo o al suo posto. Puoi inserire più icone in una riga. Con una scala del 100%, l'altezza dell'icona è uguale alla dimensione del carattere. Tocca un esempio per copiarlo.»
+&«Impossibile salvare. Riduci la quantità di dati.»
+&«Scegli la lingua»
+&«Colori»
+&«Modello»
+&«Sezione trasversale»
+&«Colori dal file»
+&«Ombra»
+&«Anti-aliasing»
+&«Dimensioni del file»
+&«Formato»
+&«Mesh»
+&«Bordi»
+&«Larghezza · X»
+&«Lunghezza · Y»
+&«Altezza · Z»
+&«Diagonale del bounding box»
+&«Geometria»
+&«I punti con coordinate identiche vengono contati una volta per mesh. Il conteggio dei bordi include le diagonali dei triangoli.»
+&«Il formato STL non specifica le unità di misura. Si presume che un'unità corrisponda a 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Informazioni sul visualizzatore»
+&«Calcolo in corso…»
+&«Impossibile recuperare il file. Scaricalo sul tuo dispositivo e aprilo utilizzando il pulsante della cartella.»
+&«L'app non ha concesso l'accesso al file. Salvalo sul tuo dispositivo e aprilo dalla cartella.»
+&«Il file è vuoto. Scaricalo di nuovo.»
+&«Impossibile rilevare il formato. Controlla l'estensione del file.»
+&«Aspetto del modello»
+&«Scena»
+&«Qualità e prestazioni»
+&«Interfaccia»
+&«Griglia»
+&«Verifica integrità»
+&«Parti connesse»
+&«Seleziona singole parti in base alle connessioni tra i vertici.»
+&«Elimina»
+&«Rimuovere l'oggetto dalla scena?»
+&«Il file originale rimarrà invariato.»
+&«Sì»
+&«No»
+&«Ruota l'oggetto»
+&«Distanza»
+&«Angolo»
+&«Polilinea»
+&«Diametro»
+&«Vertice»
+&«Bordo»
+&«Superficie»
+&«Rimuovi punto»
+&«Piano»
+&«Tocca gli assi per allineare orizzontalmente l'asse più vicino. Tocca di nuovo per scorrere le viste. Tieni premuti gli assi per scegliere una delle sei direzioni. La spaziatura della griglia rimane costante sullo schermo. Non utilizzare la griglia per le misurazioni.»
+&«Tocca una parte tre volte per selezionarla. Tocca una volta per deselezionarla. La verifica integrità separa le parti disconnesse della mesh. L'eliminazione di una parte influisce solo sulla scena.»
+&«È possibile combinare le sezioni trasversali. Tocca di nuovo lo strumento per nasconderle o scegli "Disattiva" per ripristinarle. Per misurare un angolo, seleziona il secondo vertice. Per misurare un diametro, seleziona tre punti sul cerchio. ΔXYZ mostra le differenze lungo ciascun asse.»

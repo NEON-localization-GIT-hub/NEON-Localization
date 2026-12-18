@@ -1,0 +1,132 @@
+🌐«NL»
+&«Bestand openen»
+&«Instellingen»
+&«Model in beeld passen»
+&«Camera»
+&«Model 90° roteren»
+&«Doorsnede»
+&«Draadmodel»
+&«Liniaal»
+&«Objectinformatie»
+&«Pictogrameditor»
+&«Aangepaste vertaling»
+&«Terug»
+&«Opslaan»
+&«Standaard»
+&«Database kopiëren»
+&«Pictogramgrootte»
+&«Taal»
+&«Demomodel»
+&«Perspectief»
+&«Orthografische projectie»
+&«Isometrische weergave»
+&«Inverteren»
+&«Uitschakelen»
+&«CAD-meshkwaliteit voor nieuwe bestanden»
+&«Voorbeeldresolutie»
+&«Snel»
+&«Gebalanceerd»
+&«Gedetailleerd»
+&«Lichte achtergrond»
+&«Camera-assen»
+&«Het bestand kon niet worden geopend. Controleer de indeling en inhoud.»
+&«Openen…»
+&«Tik op twee punten op het oppervlak»
+&«Tik op het tweede punt»
+&«Modeleenheden»
+&«mm»
+&«Punten»
+&«Polygonen (driehoeken)»
+&«Originele XYZ-afmetingen»
+&«Sleep met één vinger om de camera vrij te draaien. Gebruik twee vingers om in te zoomen en te pannen. Dubbeltik op een onderdeel om erop scherp te stellen. Om in te zoomen, tik één keer, raak dan opnieuw aan en sleep naar beneden. Sleep naar boven om uit te zoomen. Tik op de kaderknop om het hele model in beeld te brengen.»
+&«Gekopieerd»
+&«Formaten»
+&«Controleer uw invoer»
+&«Achtergrond»
+&«Import annuleren»
+&«Voorbeeld»
+&«Licenties»
+&«Draaien met één vinger · Zoomen en pannen met twee vingers»
+&«Algemeen»
+&«100% is de originele grootte. De schaalfactoren worden met elkaar vermenigvuldigd.»
+&«Pictogramdatabase kopiëren»
+&«De kopie omvat de grootte, kleuren en SVG van het huidige ontwerp.»
+&«Navigatie en hulpmiddelen»
+&«Instellingen en bedieningselementen»
+&«Kleur»
+&«Actieve kleur»
+&«Aangepaste pictogrammen»
+&«SVG-pictogram maken»
+&«Pictogramnaam»
+&«Gebruik een unieke naam zonder spaties. Letters, cijfers, underscores (_) en koppeltekens (-) zijn toegestaan.»
+&«Pictogram verwijderen»
+&«Verwijdering bevestigen»
+&«Link kopiëren»
+&«Dit pictogram wordt gebruikt in een vertaling. Verwijder eerst de link ernaar.»
+&«Pictogrammen in tekst»
+&«Ongedaan maken»
+&«Opnieuw uitvoeren»
+&«Regelnummers»
+&«Regels terugzetten»
+&«Selecteren»
+&«Kopiëren»
+&«Wissen»
+&«Regel»
+&«Pictogram invoegen»
+&«Actieve kleur»
+&«De eerste regel bepaalt de taal. Bewerk de tekst tussen « » zonder de regelvolgorde te wijzigen. Voeg SVG-pictogrammen of links in naast de tekst of op de plaats ervan. U kunt meerdere pictogrammen achter elkaar invoegen. Bij een schaal van 100% is de hoogte van het pictogram gelijk aan de lettergrootte. Tik op een voorbeeld om het te kopiëren.»
+&«Opslaan mislukt. Verminder de hoeveelheid gegevens.»
+&«Taal kiezen»
+&«Kleuren»
+&«Model»
+&«Doorsnede»
+&«Kleuren uit bestand»
+&«Schaduw»
+&«Anti-aliasing»
+&«Bestandsgrootte»
+&«Formaat»
+&«Meshes»
+&«Randen»
+&«Breedte · X»
+&«Lengte · Y»
+&«Hoogte · Z»
+&«Diagonaal van de begrenzingsbox»
+&«Geometrie»
+&«Punten met identieke coördinaten worden één keer per mesh geteld. De randtelling omvat driehoekdiagonalen.»
+&«STL specificeert geen eenheden. Er wordt aangenomen dat één eenheid gelijk is aan 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Over de viewer»
+&«Bezig met berekenen…»
+&«Het bestand kon niet worden opgehaald. Download het naar uw apparaat en open het via de mapknop.»
+&«De app heeft geen toegang tot het bestand verleend. Sla het op uw apparaat op en open het vanuit de map.»
+&«Het bestand is leeg. Download het opnieuw.»
+&«Het formaat kon niet worden gedetecteerd. Controleer de bestandsextensie.»
+&«Modelweergave»
+&«Scène»
+&«Kwaliteit en prestaties»
+&«Interface»
+&«Raster»
+&«Integriteitscontrole»
+&«Verbonden onderdelen»
+&«Selecteer afzonderlijke onderdelen op basis van verbindingen tussen hoekpunten.»
+&«Verwijderen»
+&«Het object uit de scène verwijderen?»
+&«Het originele bestand blijft ongewijzigd.»
+&«Ja»
+&«Nee»
+&«Object roteren»
+&«Afstand»
+&«Hoek»
+&«Polylijn»
+&«Diameter»
+&«Hoekpunt»
+&«Rand»
+&«Oppervlak»
+&«Punt verwijderen»
+&«Vlak»
+&«Tik op de assen om de dichtstbijzijnde as horizontaal uit te lijnen. Tik nogmaals om door de weergaven te bladeren. Houd de assen ingedrukt om een van de zes richtingen te kiezen. De rasterafstand blijft constant op het scherm. Gebruik het raster niet voor metingen.»
+&«Tik drie keer op een onderdeel om het te selecteren. Tik één keer om het te deselecteren. De integriteitscontrole scheidt losgekoppelde delen van het mesh. Het verwijderen van een onderdeel heeft alleen invloed op de scène.»
+&«U kunt doorsneden combineren. Tik nogmaals op het gereedschap om ze te verbergen of kies 'Uitschakelen' om ze te resetten. Om een hoek te meten, selecteer je het hoekpunt als tweede. Om een diameter te meten, selecteer je drie punten op de cirkel. ΔXYZ geeft de verschillen langs elke as weer.»

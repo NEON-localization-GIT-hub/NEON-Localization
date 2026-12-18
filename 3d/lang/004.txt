@@ -1,0 +1,132 @@
+🌐«DE»
+&«Datei öffnen»
+&«Einstellungen»
+&«Modell in Ansicht anpassen»
+&«Kamera»
+&«Modell um 90° drehen»
+&«Querschnitt»
+&«Drahtgittermodell»
+&«Lineal»
+&«Objektinformationen»
+&«Symbol-Editor»
+&«Benutzerdefinierte Übersetzung»
+&«Zurück»
+&«Speichern»
+&«Standard»
+&«Datenbank kopieren»
+&«Symbolgröße»
+&«Sprache»
+&«Demomodell»
+&«Perspektive»
+&«Orthografische Projektion»
+&«Isometrische Ansicht»
+&«Invertieren»
+&«Deaktivieren»
+&«CAD-Netzqualität für neue Dateien»
+&«Vorschauauflösung»
+&«Schnell»
+&«Ausgewogen»
+&«Detailliert»
+&«Leicht Hintergrund»
+&«Kameraachsen»
+&«Die Datei konnte nicht geöffnet werden. Überprüfen Sie Format und Inhalt.»
+&«Wird geöffnet…»
+&«Tippen Sie auf zwei Punkte auf der Oberfläche.»
+&«Tippen Sie auf den zweiten Punkt.»
+&«Modelleinheiten»
+&«mm»
+&«Punkte»
+&«Polygone (Dreiecke)»
+&«Ursprüngliche XYZ-Abmessungen»
+&«Drehen Sie die Kamera mit einem Finger. Verwenden Sie zwei Finger zum Zoomen und Schwenken. Tippen Sie zweimal auf einen Bereich, um ihn zu fokussieren. Zum Vergrößern tippen Sie einmal, dann erneut und ziehen Sie nach unten. Ziehen Sie nach oben, um herauszuzoomen. Tippen Sie auf die Schaltfläche „Rahmen“, um das gesamte Modell im Sichtfeld anzuzeigen.»
+&«Kopiert»
+&«Formate»
+&«Eingabe prüfen»
+&«Hintergrund»
+&«Import abbrechen»
+&«Vorschau»
+&«Lizenzen»
+&«Ein Finger zum Drehen · Zwei Finger zum Zoomen und Verschieben»
+&«Allgemein»
+&«100 % entspricht der Originalgröße. Die Skalierungsfaktoren werden miteinander multipliziert.»
+&«Symboldatenbank kopieren»
+&«Die Kopie enthält Größe, Farben und SVG-Datei des aktuellen Entwurfs.»
+&«Navigation und Werkzeuge»
+&«Einstellungen und Steuerelemente»
+&«Farbe»
+&«Aktive Farbe»
+&«Benutzerdefinierte Symbole»
+&«SVG-Symbol erstellen»
+&«Symbolname»
+&«Verwenden Sie einen eindeutigen Namen ohne Leerzeichen. Buchstaben, Zahlen, Unterstriche (_) und Bindestriche (-) sind zulässig.»
+&«Löschsymbol»
+&«Löschen bestätigen»
+&«Link kopieren»
+&«Dieses Symbol wird in einer Übersetzung verwendet. Entfernen Sie zuerst den Link dazu.»
+&«Symbole im Text»
+&«Rückgängig»
+&«Wiederherstellen»
+&«Zeilennummern»
+&«Zeilenumbruch»
+&«Auswählen»
+&«Kopieren»
+&«Löschen»
+&«Zeile»
+&«Einfügen-Symbol»
+&«Aktive Farbe»
+&«Die erste Zeile legt die Sprache fest. Bearbeiten Sie den Text zwischen den Anführungszeichen « », ohne die Zeilenreihenfolge zu ändern. Fügen Sie SVG-Symbole oder Links neben oder an der Stelle des Textes ein. Sie können mehrere Symbole nebeneinander einfügen. Bei 100 % Skalierung entspricht die Symbolhöhe der Schriftgröße. Tippen Sie auf ein Beispiel, um es zu kopieren.»
+&«Speichern fehlgeschlagen. Reduzieren Sie die Datenmenge.»
+&«Sprache auswählen»
+&«Farben»
+&«Modell»
+&«Querschnitt»
+&«Farben aus Datei»
+&«Schatten»
+&«Kantenglättung»
+&«Dateigröße»
+&«Format»
+&«Netze»
+&«Kanten»
+&«Breite (X)»
+&«Länge (Y)»
+&«Höhe (Z)»
+&«Diagonale des Begrenzungsrahmens»
+&«Geometrie»
+&«Punkte mit identischen Koordinaten werden pro Netz einmal gezählt. Die Kantenanzahl schließt Dreiecksdiagonalen mit ein.»
+&«STL gibt keine Einheiten an. Eine Einheit entspricht 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Über den Viewer»
+&«Berechnung läuft…»
+&«Die Datei konnte nicht abgerufen werden. Laden Sie sie auf Ihr Gerät herunter und öffnen Sie sie über die Ordner-Schaltfläche.»
+&«Die App hat keinen Zugriff auf die Datei. Speichern Sie sie auf Ihrem Gerät und öffnen Sie sie aus dem Ordner.»
+&«Die Datei ist leer. Laden Sie sie erneut herunter.»
+&«Das Format konnte nicht erkannt werden. Überprüfen Sie die Dateierweiterung.»
+&«Modelldarstellung»
+&«Szene»
+&«Qualität und Leistung»
+&«Benutzeroberfläche»
+&«Raster»
+&«Integritätsprüfung»
+&«Verbundene Teile»
+&«Einzelne Teile anhand der Verbindungen zwischen den Eckpunkten auswählen.»
+&«Löschen»
+&«Objekt aus der Szene entfernen?»
+&«Die Originaldatei bleibt unverändert.»
+&«Ja»
+&«Nein»
+&«Objekt drehen»
+&«Abstand»
+&«Winkel»
+&«Polylinie»
+&«Durchmesser»
+&«Scheitelpunkt»
+&«Kante»
+&«Oberfläche»
+&«Punkt entfernen»
+&«Ebene»
+&«Tippen Sie auf die Achsen, um die nächstgelegene Achse horizontal auszurichten. Tippen Sie erneut, um zwischen den Ansichten zu wechseln. Halten Sie die Achsen gedrückt, um eine von sechs Richtungen auszuwählen. Der Rasterabstand bleibt auf dem Bildschirm konstant. Verwenden Sie das Raster nicht für Messungen.»
+&«Tippen Sie dreimal auf ein Teil, um es auszuwählen. Tippen Sie einmal, um die Auswahl aufzuheben. Die Integritätsprüfung trennt nicht verbundene Teile des Netzes. Das Löschen eines Teils wirkt sich nur auf die Szene aus.»
+&«Sie können Querschnitte kombinieren. Tippen Sie erneut auf das Werkzeug, um sie auszublenden, oder wählen Sie „Ausschalten“, um sie zurückzusetzen. Um einen Winkel zu messen, wählen Sie als zweites den Scheitelpunkt aus. Um einen Durchmesser zu messen, wählt man drei Punkte auf dem Kreis. ΔXYZ zeigt die Differenzen entlang jeder Achse an.»

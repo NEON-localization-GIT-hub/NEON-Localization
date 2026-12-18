@@ -1,0 +1,132 @@
+🌐«VI»
+&«Mở tệp»
+&«Cài đặt»
+&«Điều chỉnh mô hình trong khung nhìn»
+&«Máy ảnh»
+&«Xoay mô hình 90°»
+&«Mặt cắt ngang»
+&«Khung dây»
+&«Thước kẻ»
+&«Thông tin đối tượng»
+&«Trình chỉnh sửa biểu tượng»
+&«Dịch tùy chỉnh»
+&«Quay lại»
+&«Lưu»
+&«Mặc định»
+&«Sao chép cơ sở dữ liệu»
+&«Kích thước biểu tượng»
+&«Ngôn ngữ»
+&«Mô hình demo»
+&«Phối cảnh»
+&«Phép chiếu trực giao»
+&«Chế độ xem đẳng cự»
+&«Đảo ngược»
+&«Tắt»
+&«Chất lượng lưới CAD cho tệp mới»
+&«Độ phân giải xem trước»
+&«Nhanh»
+&«Cân bằng»
+&«Chi tiết»
+&«Nền sáng»
+&«Máy ảnh trục»
+&«Không thể mở tệp. Kiểm tra định dạng và nội dung của tệp.»
+&«Đang mở…»
+&«Chạm vào hai điểm trên bề mặt»
+&«Chạm vào điểm thứ hai»
+&«Đơn vị mô hình»
+&«mm»
+&«Điểm»
+&«Đa giác (tam giác)»
+&«Kích thước XYZ gốc»
+&«Kéo bằng một ngón tay để xoay camera tự do. Sử dụng hai ngón tay để phóng to và di chuyển. Chạm hai lần vào một phần để lấy nét vào phần đó. Để phóng to, chạm một lần, sau đó chạm lại và kéo xuống. Kéo lên để thu nhỏ. Chạm vào nút khung để toàn bộ mô hình vừa với khung nhìn.»
+&«Đã sao chép»
+&«Định dạng»
+&«Kiểm tra đầu vào của bạn»
+&«Nền»
+&«Hủy nhập khẩu»
+&«Xem trước»
+&«Giấy phép»
+&«Một ngón tay để xoay · Hai ngón tay để phóng to và thu nhỏ»
+&«Chung»
+&«100% là kích thước gốc. Các hệ số tỷ lệ được nhân với nhau.»
+&«Sao chép cơ sở dữ liệu biểu tượng»
+&«Bản sao bao gồm kích thước, màu sắc và SVG từ bản nháp hiện tại.»
+&«Điều hướng và công cụ»
+&«Cài đặt và điều khiển»
+&«Màu sắc»
+&«Màu đang hoạt động»
+&«Biểu tượng tùy chỉnh»
+&«Tạo biểu tượng SVG»
+&«Tên biểu tượng»
+&«Sử dụng tên duy nhất không có khoảng trắng. Cho phép chữ cái, số, dấu gạch dưới (_) và dấu gạch ngang (-).»
+&«Xóa biểu tượng»
+&«Xác nhận xóa»
+&«Sao chép liên kết»
+&«Biểu tượng này được sử dụng trong bản dịch. Trước tiên hãy xóa liên kết đến nó.»
+&«Biểu tượng trong văn bản»
+&«Hoàn tác»
+&«Làm lại»
+&«Số dòng»
+&«Ngắt dòng»
+&«Chọn»
+&«Sao chép»
+&«Xóa»
+&«Dòng»
+&«Chèn biểu tượng»
+&«Màu đang hoạt động»
+&«Dòng đầu tiên thiết lập ngôn ngữ. Chỉnh sửa văn bản giữa « » mà không thay đổi thứ tự dòng. Chèn biểu tượng SVG hoặc liên kết bên cạnh văn bản hoặc thay thế văn bản. Bạn có thể chèn nhiều biểu tượng liên tiếp. Ở tỷ lệ 100%, chiều cao biểu tượng bằng kích thước phông chữ. Chạm vào một ví dụ để sao chép.»
+&«Không thể lưu. Giảm dung lượng dữ liệu.»
+&«Chọn ngôn ngữ»
+&«Màu sắc»
+&«Mô hình»
+&«Mặt cắt ngang»
+&«Màu sắc từ tệp»
+&«Bóng đổ»
+&«Khử răng cưa»
+&«Kích thước tệp»
+&«Định dạng»
+&«Lưới»
+&«Cạnh»
+&«Chiều rộng · X»
+&«Chiều dài · Y»
+&«Chiều cao · Z»
+&«Đường chéo hộp giới hạn»
+&«Hình học»
+&«Các điểm có tọa độ giống nhau được tính một lần cho mỗi lưới. Số lượng cạnh bao gồm đường chéo tam giác.»
+&«STL không chỉ định đơn vị. Một đơn vị được giả định bằng 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Giới thiệu về trình xem»
+&«Đang tính toán…»
+&«Không thể truy xuất tệp. Tải xuống tệp vào thiết bị của bạn và mở tệp bằng nút thư mục.»
+&«Ứng dụng không cấp quyền truy cập vào tệp. Lưu tệp vào thiết bị của bạn và mở tệp từ thư mục.»
+&«Tệp trống. Tải xuống lại.»
+&«Không thể phát hiện định dạng. Kiểm tra phần mở rộng tệp.»
+&«Hình thức mô hình»
+&«Cảnh»
+&«Chất lượng và hiệu suất»
+&«Giao diện»
+&«Lưới»
+&«Kiểm tra tính toàn vẹn»
+&«Các bộ phận được kết nối»
+&«Chọn các bộ phận riêng lẻ dựa trên các kết nối giữa các đỉnh.»
+&«Xóa»
+&«Xóa đối tượng khỏi cảnh?»
+&«Tệp gốc sẽ không thay đổi.»
+&«Có»
+&«Không»
+&«Xoay đối tượng»
+&«Khoảng cách»
+&«Góc»
+&«Đường gấp khúc»
+&«Đường kính»
+&«Đỉnh»
+&«Cạnh»
+&«Bề mặt»
+&«Xóa điểm»
+&«Mặt phẳng»
+&«Chạm vào các trục để căn chỉnh trục gần nhất theo chiều ngang. Chạm lại để chuyển đổi giữa các chế độ xem. Nhấn và giữ các trục để chọn một trong sáu hướng. Khoảng cách lưới vẫn không đổi trên màn hình. Không sử dụng lưới để đo.»
+&«Chạm vào một phần ba lần để chọn nó. Chạm một lần để bỏ chọn nó. Kiểm tra tính toàn vẹn sẽ tách các phần bị ngắt kết nối của lưới. Việc xóa một phần chỉ ảnh hưởng đến toàn bộ cảnh.»
+&«Bạn có thể kết hợp các mặt cắt ngang. Chạm lại vào công cụ để ẩn chúng hoặc chọn “Tắt” để đặt lại chúng. Để đo góc, hãy chọn đỉnh thứ hai. Để đo đường kính, hãy chọn ba điểm trên đường tròn. Ký hiệu ΔXYZ thể hiện sự khác biệt dọc theo mỗi trục.»

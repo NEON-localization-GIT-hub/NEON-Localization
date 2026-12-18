@@ -1,0 +1,132 @@
+🌐«FR»
+&«Ouvrir un fichier»
+&«Paramètres»
+&«Ajuster le modèle à la vue»
+&«Caméra»
+&«Rotation du modèle de 90°»
+&«Coupe transversale»
+&«Mode filaire»
+&«Règle»
+&«Informations sur l'objet»
+&«Éditeur d'icônes»
+&«Traduction personnalisée»
+&«Retour»
+&«Enregistrer»
+&«Par défaut»
+&«Copier la base de données»
+&«Taille des icônes»
+&«Langue»
+&«Modèle de démonstration»
+&«Perspective»
+&«Projection orthographique»
+&«Vue isométrique»
+&«Inverser»
+&«Désactiver»
+&«Qualité du maillage CAO pour les nouveaux fichiers»
+&«Résolution de l'aperçu»
+&«Rapide»
+&«Équilibré»
+&«Détaillé»
+&«Fond clair»
+&«Axes de la caméra»
+&«Impossible d'ouvrir le fichier. Vérifiez son format et son contenu.»
+&«Ouverture…»
+&«Appuyez sur deux points de la surface»
+&«Appuyez sur le deuxième point»
+&«Unités du modèle»
+&«mm»
+&«Points»
+&«Polygones (triangles)»
+&«Dimensions XYZ d'origine»
+&«Faites glisser un doigt pour faire pivoter la caméra librement. Utilisez deux doigts pour zoomer et vous déplacer. Appuyez deux fois sur une partie pour faire la mise au point. Pour zoomer, appuyez une fois, puis appuyez à nouveau et faites glisser vers le bas. Faites glisser vers le haut pour dézoomer. Appuyez sur le bouton de cadrage pour afficher le modèle entier.»
+&«Copié»
+&«Formats»
+&«Vérifier votre saisie»
+&«Arrière-plan»
+&«Annuler l'importation»
+&«Aperçu»
+&«Licences»
+&«Rotation à un doigt · Zoom et déplacement à deux doigts»
+&«Général»
+&«100 % correspond à la taille d'origine. Les facteurs d'échelle sont multipliés entre eux.»
+&«Copier la base de données d'icônes»
+&«La copie inclut la taille, les couleurs et le fichier SVG du brouillon actuel.»
+&«Navigation et outils»
+&«Paramètres et commandes»
+&«Couleur»
+&«Couleur active»
+&«Icônes personnalisées»
+&«Créer une icône SVG»
+&«Nom de l'icône»
+&«Utilisez un nom unique sans espaces. Les lettres, les chiffres, les tirets bas (_) et les tirets (-) sont autorisés.»
+&«Icône Supprimer»
+&«Confirmer la suppression»
+&«Copier le lien»
+&«Cette icône est utilisée dans une traduction. Veuillez d'abord supprimer le lien.»
+&«Icônes dans le texte»
+&«Annuler»
+&«Rétablir»
+&«Numéros de ligne»
+&«Retour à la ligne automatique»
+&«Sélectionner»
+&«Copier»
+&«Effacer»
+&«Ligne»
+&«Insérer une icône»
+&«Couleur active»
+&«La première ligne définit la langue. Modifiez le texte entre guillemets « » sans modifier l'ordre des lignes. Insérez des icônes SVG ou des liens à côté du texte ou à sa place. Vous pouvez insérer plusieurs icônes à la suite. À 100 %, la hauteur de l'icône est égale à la taille de la police. Appuyez sur un exemple pour le copier.»
+&«Impossible d'enregistrer. Réduisez la quantité de données.»
+&«Choisir la langue»
+&«Couleurs»
+&«Modèle»
+&«Coupe transversale»
+&«Couleurs du fichier»
+&«Ombre»
+&«Anticrénelage»
+&«Taille du fichier»
+&«Format»
+&«Maillages»
+&«Arêtes»
+&«Largeur (X)»
+&«Longueur (Y)»
+&«Hauteur (Z)»
+&«Diagonale de la boîte englobante»
+&«Géométrie»
+&«Les points de coordonnées identiques sont comptés une fois par maillage. Le nombre d'arêtes inclut les diagonales des triangles.»
+&«Le format STL ne spécifie pas d'unités. Une unité est considérée comme égale à 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«À propos du visualiseur»
+&«Calcul en cours…»
+&«Impossible de récupérer le fichier. Téléchargez-le sur votre appareil et ouvrez-le à l'aide du bouton de dossier.»
+&«L'application n'a pas autorisé l'accès au fichier. Enregistrez-le sur votre appareil et ouvrez-le depuis le dossier.»
+&«Le fichier est vide. Téléchargez-le à nouveau.»
+&«Format introuvable. Vérifiez l'extension du fichier.»
+&«Apparence du modèle»
+&«Scène»
+&«Qualité et performances»
+&«Interface»
+&«Grille»
+&«Vérification d'intégrité»
+&«Pièces connectées»
+&«Sélectionner les pièces individuelles en fonction des connexions entre les sommets.»
+&«Supprimer»
+&«Supprimer l'objet de la scène ?»
+&«Le fichier d'origine restera inchangé.»
+&«Oui»
+&«Non»
+&«Rotation de l'objet»
+&«Distance»
+&«Angle»
+&«Polyligne»
+&«Diamètre»
+&«Sommet»
+&«Arête»
+&«Surface»
+&«Supprimer un point»
+&«Plan»
+&«Touchez les axes pour aligner l'axe le plus proche horizontalement. Touchez à nouveau pour parcourir les vues. Maintenez le bouton de la souris enfoncé sur les axes pour choisir l'une des six directions. L'espacement de la grille reste constant à l'écran. N'utilisez pas la grille pour les mesures.»
+&«Touchez une pièce trois fois pour la sélectionner. Touchez une fois pour la désélectionner. La vérification d'intégrité sépare les parties déconnectées du maillage. La suppression d'une pièce n'affecte que la scène.»
+&«Vous pouvez combiner des sections transversales. Touchez à nouveau l'outil pour les masquer ou choisissez « Désactiver » pour les réinitialiser. Pour mesurer un angle, sélectionnez le sommet en deuxième position. Pour mesurer un diamètre, sélectionnez trois points sur le cercle. ΔXYZ représente les différences le long de chaque axe.»

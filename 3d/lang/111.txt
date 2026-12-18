@@ -1,0 +1,132 @@
+🌐«AN»
+&«Ubrir fichero»
+&«Achustes»
+&«Enquadrar o modelo»
+&«Camara»
+&«Chirar o modelo 90°»
+&«Sección»
+&«Modelo de filos»
+&«Regla»
+&«Información de l’obchecto»
+&«Editor d’iconos»
+&«Traducción personalizada»
+&«Enta zaga»
+&«Alzar»
+&«Por defecto»
+&«Copiar a base de datos»
+&«Grandaria d’os iconos»
+&«Luenga»
+&«Modelo de preba»
+&«Perspectiva»
+&«Proyección ortografica»
+&«Vista isometrica»
+&«Invertir»
+&«Desactivar»
+&«Calidat d’a malla CAD pa os siguients fichers»
+&«Resolución d’a vista previa»
+&«Rapido»
+&«Equilibrau»
+&«Detallau»
+&«Fundo claro»
+&«Eixes d’a camara»
+&«No s’ha puesto ubrir o fichero. Revisa o formato y o conteniu.»
+&«Ubrindo…»
+&«Toca dos puntos d’a superficie»
+&«Toca o segundo punto»
+&«Unidatz d’o modelo»
+&«mm»
+&«Puntos»
+&«Poligonos (trianglos)»
+&«Dimensions orichinals XYZ»
+&«Rasclando con un dido chiras a camara librement. Con dos didos fas zoom y desplazas a vista. Toca dos vegadas una pieza pa enfocar-la. Pa acercar, toca una vegada, torna a tocar y rascla enta baixo. Pa aluenyar, rascla enta alto. O botón d’o marco amuestra tot o modelo.»
+&«Copiau»
+&«Formatos»
+&«Revisa os datos introducius»
+&«Fundo»
+&«Cancelar a importación»
+&«Vista previa»
+&«Licencias»
+&«Un dido pa chirar · Dos pa fer zoom y desplazar»
+&«Cheneral»
+&«100 % ye a grandaria orichinal. Os factors d’escala se multiplican.»
+&«Copiar a base d’iconos»
+&«A copia incluye a grandaria, as colors y o SVG d’o borrador actual.»
+&«Navegación y ferramientas»
+&«Achustes y controls»
+&«Color»
+&«Color activa»
+&«Iconos personalizaus»
+&«Crear un icono SVG»
+&«Nombre de l’icono»
+&«Triga un nombre unico sin espacios. Puetz usar letras, numeros, _ y -.»
+&«Eliminar l’icono»
+&«Confirmar a eliminación»
+&«Copiar o vinclo»
+&«Iste icono s’usa en una traducción. Saca primero o vinclo a l’icono.»
+&«Iconos en o texto»
+&«Desfer»
+&«Refer»
+&«Numeros de linia»
+&«Achustar linias»
+&«Trigar»
+&«Copiar»
+&«Limpiar»
+&«Linia»
+&«Insertar un icono»
+&«Color activa»
+&«A primera linia indica a luenga. Cambia o texto entre « » sin alterar l’orden d’as linias. Mete iconos SVG u vinclos chunto a o texto u en o suyo puesto. Puetz meter quantos iconos seguius. A o 100 % l’altaria de l’icono ye igual a la grandaria d’a letra. Toca un exemplo pa copiar-lo.»
+&«No s’ha puesto alzar. Reduz a cantidat de datos.»
+&«Trigar luenga»
+&«Colors»
+&«Modelo»
+&«Sección»
+&«Colors d’o fichero»
+&«Uembra»
+&«Suavizau»
+&«Grandaria d’o fichero»
+&«Formato»
+&«Mallas»
+&«Aristas»
+&«Amplaria · X»
+&«Largaria · Y»
+&«Altaria · Z»
+&«Diagonal d’a caixeta envolvent»
+&«Cheometría»
+&«Os puntos con coordenadas iguals se cuentan una vegada por malla. As aristas incluyen as diagonals d’os trianglos.»
+&«STL no indica unidatz. Se considera que 1 unidat vale 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Sobre o visor»
+&«Calculando…»
+&«No s’ha puesto obtener o fichero. Descarga-lo en o dispositivo y ubre-lo con o botón d’a carpeta.»
+&«L’aplicación no ha dau acceso a o fichero. Alza-lo en o dispositivo y ubre-lo dende a carpeta.»
+&«O fichero ye vuedo. Torna a descargar-lo.»
+&«No s’ha reconoixiu o formato. Revisa a extensión d’o fichero.»
+&«Aspecto d’o modelo»
+&«Escena»
+&«Calidat y rendimiento»
+&«Interficie»
+&«Quadricula»
+&«Comprebar a integridat»
+&«Partes connectadas»
+&«Trigar partes seguntes as connexions entre vertices.»
+&«Eliminar»
+&«Sacar l’obchecto d’a escena?»
+&«O fichero orichinal no cambiará.»
+&«Sí»
+&«No»
+&«Chirar l’obchecto»
+&«Distancia»
+&«Anglo»
+&«Linia crebada»
+&«Diametro»
+&«Vertiz»
+&«Arista»
+&«Superficie»
+&«Sacar o punto»
+&«Plano»
+&«Toca os eixes pa aliniar o mas amán con a horizontal. Torna a tocar pa cambiar de vista. Mantiene pretau pa trigar una de seis adrezas. O paso d’a quadricula ye fixo en pantalla y no sirve pa medir.»
+&«Toca una pieza tres vegadas pa trigar-la y una pa desmarcar-la. A preba d’integridat desepara as partes sin connexión d’a malla. Eliminar nomás cambia a escena.»
+&«Puetz combinar seccions. Torna a tocar a ferramienta pa amagar-las u triga «Desactivar» pa reiniciar-las. Pa l’anglo, marca o vertiz en segundo puesto. Pa o diametro, marca tres puntos d’o cerclo. ΔXYZ amuestra a diferencia en cada eixe.»

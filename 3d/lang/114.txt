@@ -1,0 +1,132 @@
+🌐«SC»
+&«Aberi archìviu»
+&«Cunfiguratzione»
+&«Incuadra su modellu»
+&«Telècàmera»
+&«Gira su modellu de 90°»
+&«Setzione»
+&«Modellu a filos»
+&«Riga»
+&«Informatziones de s’ogetu»
+&«Editore de iconas»
+&«Tradutzione personalizada»
+&«In segus»
+&«Sarva»
+&«Predefinidu»
+&«Còpia sa base de datos»
+&«Mannària de sas iconas»
+&«Limba»
+&«Modellu de proa»
+&«Perspetiva»
+&«Proietzione ortogràfica»
+&«Vista isomètrica»
+&«Inverti»
+&«Disativa»
+&«Calidade de sa retza CAD pro sos archìvios imbenientes»
+&«Resolutzione de s’anteprima»
+&«Lestru»
+&«Echilibradu»
+&«Detalladu»
+&«Isfundu craru»
+&«Asses de sa telècàmera»
+&«Impossìbile abèrrere s’archìviu. Controlla su formadu e su cuntenutu.»
+&«Aberidura…»
+&«Toca duos puntos de sa superfìtzie»
+&«Toca su segundu puntu»
+&«Unidades de su modellu»
+&«mm»
+&«Puntos»
+&«Polìgonos (triàngulos)»
+&«Dimensiones initziales XYZ»
+&«Traga cun unu didu pro girare sa telècàmera in libertade. Cun duos didos podes ismanniàre e mòvere sa vista. Toca duas bortas una parte pro la pònnere a fogu. Pro ismanniàre, toca una borta, torra a tocare e traga in giosso. Traga in susu pro impitiriare. Su butone de su cuadru ammostrat totu su modellu.»
+&«Copiadu»
+&«Formados»
+&«Controlla sos datos insertados»
+&«Isfundu»
+&«Annulla s’importatzione»
+&«Anteprima»
+&«Litzèntzias»
+&«Unu didu pro girare · Duos pro ismanniàre e mòvere»
+&«Generale»
+&«100 % est sa mannària originale. Sos fatores de iscala si multìplicant.»
+&«Còpia sa base de iconas»
+&«Sa còpia cuntenet sa mannària, sos colores e s’SVG de s’abbozu atuale.»
+&«Navigatzione e ainas»
+&«Cunfiguratzione e cumandos»
+&«Colore»
+&«Colore ativu»
+&«Iconas personalizadas»
+&«Crea un’icona SVG»
+&«Nùmene de s’icona»
+&«Imprea unu nùmene ùnicu chena ispàtzios. Podes impreare lìteras, nùmeros, _ e -.»
+&«Cantzella s’icona»
+&«Cunfirma sa cantzelladura»
+&«Còpia su ligàmene»
+&«Custa icona est impreada in una tradutzione. Boga prima su ligàmene.»
+&«Iconas in su testu»
+&«Annulla»
+&«Torra a fàghere»
+&«Nùmeros de riga»
+&«Andada a capu»
+&«Sèbera»
+&«Còpia»
+&«Isbòida»
+&«Riga»
+&«Inserta un’icona»
+&«Colore ativu»
+&«Sa prima riga inditat sa limba. Muda su testu intre « » chena mudare s’òrdine de sas rigas. Inserta iconas SVG o ligàmenes a costadu de su testu o in su logu suo. Podes pònnere prus iconas de sighida. A su 100 % s’artària de s’icona est sa mannària de su caràtere. Toca un’esempru pro lu copiare.»
+&«Impossìbile sarvare. Minora sa cantidade de datos.»
+&«Sèbera sa limba»
+&«Colores»
+&«Modellu»
+&«Setzione»
+&«Colores de s’archìviu»
+&«Umbra»
+&«Allisadura de sos òros»
+&«Mannària de s’archìviu»
+&«Formadu»
+&«Retzas»
+&«Cantos»
+&«Larghesa · X»
+&«Longhesa · Y»
+&«Artària · Z»
+&«Diagonale de sa càscia chi cuntenet su modellu»
+&«Geometria»
+&«Sos puntos cun sas matessi coordenadas si contant una borta pro retza. Sos cantos includent sas diagonales de sos triàngulos.»
+&«STL no inditat sas unidades. Una unidade si cunsìderat uguale a 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Informatziones de su visualizadore»
+&«Càlculu…»
+&«Impossìbile otènnere s’archìviu. Iscàrriga·lu in su dispositivu e aberi·lu cun su butone de sa cartella.»
+&«S’aplicatzione no at dadu atzessu a s’archìviu. Sarva·lu in su dispositivu e aberi·lu dae sa cartella.»
+&«S’archìviu est bòidu. Torra a lu iscarrigare.»
+&«Formadu disconnotu. Controlla s’estensione de s’archìviu.»
+&«Aspetu de su modellu»
+&«Ischena»
+&«Calidade e rendimentu»
+&«Interfache»
+&«Retìculu»
+&«Verìfica de integridade»
+&«Partes ligadas»
+&«Sèbera sas partes segundu sos ligàmenes intre sos vèrtzighes.»
+&«Cantzella»
+&«Bogare s’ogetu dae s’ischena?»
+&«S’archìviu originale no at a cambiare.»
+&«Eja»
+&«Nono»
+&«Gira s’ogetu»
+&«Distàntzia»
+&«Àngulu»
+&«Lìnia ispetzada»
+&«Diàmetru»
+&«Vèrtzighe»
+&«Cantu»
+&«Superfìtzie»
+&«Boga su puntu»
+&«Pranu»
+&«Toca sos asses pro alliniare in orizontale s’asse prus acanta. Torra a tocare pro cambiare vista. Mantene calcadu pro seberare una de ses diretziones. Su passu de su retìculu abarrat fissu in s’ischermu e no serbit pro misurare.»
+&«Toca una parte tres bortas pro la seberare e una pro bogare sa seletzione. Sa verìfica de integridade separat sas partes non ligadas de sa retza. Sa cantzelladura mudat ebbia s’ischena.»
+&«Podes combinare sas setziones. Torra a tocare s’aina pro las cuare o sèbera «Disativa» pro las azzerare. Pro s’àngulu sèbera su vèrtzighe pro segundu. Pro su diàmetru sèbera tres puntos de su chircu. ΔXYZ ammostrat sa diferèntzia in cada asse.»

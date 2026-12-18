@@ -1,0 +1,132 @@
+🌐«CO»
+&«Apri u schedariu»
+&«Impostazioni»
+&«Adatta u mudellu in vista»
+&«Camera»
+&«Rota u mudellu di 90°»
+&«Sezione trasversale»
+&«Wireframe»
+&«Righello»
+&«Informazioni nantu à l'ughjettu»
+&«Editore d'icone»
+&«Traduzione persunalizata»
+&«Indietro»
+&«Salvà»
+&«Predefinitu»
+&«Copia a basa di dati»
+&«Dimensione di l'icona»
+&«Lingua»
+&«Modellu demo»
+&«Prospettiva»
+&«Pruiezione ortografica»
+&«Vista isometrica»
+&«Invertisce»
+&«Disattiva»
+&«Qualità di a maglia CAD per i novi schedari»
+&«Risoluzione di l'anteprima»
+&«Veloce»
+&«Bilanciatu»
+&«Dettagliatu»
+&«Sfondu chjaru»
+&«Camera assi»
+&«Ùn hè statu pussibule apre u schedariu. Verificate u so furmatu è u cuntenutu.»
+&«Apertura…»
+&«Toccate dui punti nantu à a superficia»
+&«Toccate u secondu puntu»
+&«Unità di u mudellu»
+&«mm»
+&«Punti»
+&«Poligoni (trianguli)»
+&«Dimensioni XYZ originali»
+&«Trascinate cù un ditu per rotà liberamente a camera. Aduprate dui dite per zoomà è fà una panoramica. Toccate duie volte una parte per fucalizza nantu à ella. Per zoomà, toccate una volta, poi toccate di novu è trascinate in giù. Trascinate in su per zoomà indietro. Toccate u buttone di u quadru per adattà tuttu u mudellu in vista.»
+&«Cupiatu»
+&«Formati»
+&«Verificate u vostru input»
+&«Sfondate»
+&«Annulla l'impurtazione»
+&«Anteprima»
+&«Licenze»
+&«Un ditu per rotà · Dui dite per zoomà è fà una panoramica»
+&«Generale»
+&«100% hè a dimensione originale. I fattori di scala sò multiplicati inseme.»
+&«Cupià a basa di dati di l'icone»
+&«A copia include a dimensione, i culori è SVG da a bozza attuale.»
+&«Navigazione è strumenti»
+&«Impostazioni è cuntrolli»
+&«Culore»
+&«Culore attivu»
+&«Icone persunalizate»
+&«Creà icona SVG»
+&«Nome di l'icona»
+&«Aduprate un nome unicu senza spazii. Lettere, numeri, sottolineature (_) è trattini (-) sò permessi.»
+&«Icona di sguassà»
+&«Cunfirmà a sguassà»
+&«Cupià u ligame»
+&«Questa icona hè aduprata in una traduzzione. Eliminate prima u ligame.»
+&«Icone in u testu»
+&«Annulla»
+&«Rifa»
+&«Numeri di linea»
+&«Avvolgi linee»
+&«Selezziunà»
+&«Cupià»
+&«Sguassà»
+&«Linea»
+&«Icona Inserisce»
+&«Culore attivu»
+&«A prima linea definisce a lingua. Mudificate u testu trà « » senza cambià l'ordine di e linee. Inserite icone o ligami SVG accantu à u testu o in u so locu. Pudete inserisce parechje icone in una fila. À una scala di 100%, l'altezza di l'icona hè uguale à a dimensione di u carattere. Toccate un esempiu per copiallu.»
+&«Ùn si hè pussutu salvà. Riduce a quantità di dati.»
+&«Sceglite a lingua»
+&«Culori»
+&«Modellu»
+&«Sezione trasversale»
+&«Culori da u schedariu»
+&«Ombra»
+&«Anti-aliasing»
+&«Dimensione di u schedariu»
+&«Formatu»
+&«Maglie»
+&«Bordi»
+&«Larghezza · X»
+&«Lunghezza · Y»
+&«Altezza · Z»
+&«Diagonale di a casella di delimitazione»
+&«Geometria»
+&«I punti cù coordinate identiche sò cuntati una volta per maglia. U contu di i bordi include e diagonali di u triangulu.»
+&«STL ùn specifica micca unità. Si suppone chì una unità sia uguale à 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«À propositu di u visualizzatore»
+&«Calculu in corsu…»
+&«Ùn hè statu pussibule recuperà u schedariu. Scaricatelu nant'à u vostru dispusitivu è aprelu cù u buttone di u cartulare.»
+&«L'applicazione ùn hà micca cuncessu accessu à u schedariu. Salvatelu nant'à u vostru dispusitivu è aprelu da u cartulare.»
+&«U schedariu hè viotu. Scaricatelu torna.»
+&«Ùn hè statu pussibule rilevà u furmatu. Verificate l'estensione di u schedariu.»
+&«Aspettu di u mudellu»
+&«Scena»
+&«Qualità è prestazioni»
+&«Interfaccia»
+&«Griglia»
+&«Verifica di l'integrità»
+&«Parti cunnesse»
+&«Selezziunate e parti individuali in basa à e cunnessione trà i vertici.»
+&«Sguassà»
+&«Sguassà l'ughjettu da a scena?»
+&«U schedariu originale resterà invariatu.»
+&«Iè»
+&«Innò»
+&«Rotà l'ughjettu»
+&«Distanza»
+&«Angulu»
+&«Polilinea»
+&«Diametru»
+&«Vertice»
+&«Bordu»
+&«Superficie»
+&«Eliminà puntu»
+&«Pianu»
+&«Toccate l'assi per allineà l'asse u più vicinu orizzontalmente. Toccate di novu per passà da una vista à l'altra. Tenite premutu l'assi per sceglie una di e sei direzzione. A spaziatura di a griglia ferma custante nantu à u screnu. Ùn aduprate micca a griglia per e misurazioni.»
+&«Toccate una parte trè volte per selezziunalla. Toccate una volta per deselezziunalla. A verificazione di l'integrità separa e parti sconnesse di a maglia. L'eliminazione di una parte affetta solu a scena.»
+&«Pudete cumminà e sezioni trasversali. Toccate di novu u strumentu per ammuccià li o sceglite "Disattivà" per resettalli. Per misurà un angulu, selezziunate u vertice secondu. Per misurà un diametru, selezziunate trè punti nantu à u cerchju. ΔXYZ mostra e differenze longu ogni asse.»

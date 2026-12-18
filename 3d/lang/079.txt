@@ -1,0 +1,132 @@
+🌐«NN»
+&«Opne fil»
+&«Innstillingar»
+&«Vis heile modellen»
+&«Kamera»
+&«Roter modellen 90°»
+&«Tverrsnitt»
+&«Trådmodell»
+&«Linjal»
+&«Objektinformasjon»
+&«Ikonredigering»
+&«Eiga omsetjing»
+&«Tilbake»
+&«Lagre»
+&«Standard»
+&«Kopier databasen»
+&«Ikonstorleik»
+&«Språk»
+&«Demomodell»
+&«Perspektiv»
+&«Ortografisk projeksjon»
+&«Isometrisk vising»
+&«Inverter»
+&«Slå av»
+&«Kvalitet på CAD-nett for nye filer»
+&«Oppløysing for førehandsvising»
+&«Rask»
+&«Balansert»
+&«Detaljert»
+&«Lys bakgrunn»
+&«Kameraaksar»
+&«Klarte ikkje å opne fila. Sjekk formatet og innhaldet.»
+&«Opnar…»
+&«Trykk på to punkt på overflata»
+&«Trykk på det andre punktet»
+&«Modelleiningar»
+&«mm»
+&«Punkt»
+&«Polygon (trekantar)»
+&«Opphavlege XYZ-mål»
+&«Dra med éin finger for å rotere kameraet fritt. Bruk to fingrar for å zoome og flytte. Dobbelttrykk på ein del for å fokusere. Trykk éin gong, trykk igjen og dra ned for å zoome inn eller opp for å zoome ut. Rammeknappen viser heile modellen.»
+&«Kopiert»
+&«Format»
+&«Sjekk det du skreiv inn»
+&«Bakgrunn»
+&«Avbryt import»
+&«Førehandsvising»
+&«Lisensar»
+&«Éin finger roterer · To fingrar zoomar og flyttar»
+&«Generelt»
+&«100 % er opphavleg storleik. Skaleringsfaktorane vert multipliserte.»
+&«Kopier ikondatabasen»
+&«Kopien inneheld storleik, fargar og SVG frå utkastet.»
+&«Navigasjon og verktøy»
+&«Innstillingar og kontrollar»
+&«Farge»
+&«Aktiv farge»
+&«Eigne ikon»
+&«Lag SVG-ikon»
+&«Ikonnamn»
+&«Bruk eit unikt namn utan mellomrom. Du kan bruke bokstavar, tal, _ og -.»
+&«Slett ikon»
+&«Stadfest sletting»
+&«Kopier lenkja»
+&«Ikonet er i bruk i ei omsetjing. Fjern lenkja til det først.»
+&«Ikon i tekst»
+&«Angre»
+&«Gjer om»
+&«Linjenummer»
+&«Linjebryting»
+&«Vel»
+&«Kopier»
+&«Tøm»
+&«Linje»
+&«Set inn ikon»
+&«Aktiv farge»
+&«Første linje gjev språket. Endra teksten mellom « » utan å endre rekkjefølgja på linjene. Set inn SVG-ikon eller lenkjer ved sida av eller i staden for teksten. Du kan setje fleire ikon etter kvarandre. Ved 100 % er ikonhøgda lik skriftstorleiken. Trykk på eit døme for å kopiere det.»
+&«Klarte ikkje å lagre. Reduser datamengda.»
+&«Vel språk»
+&«Fargar»
+&«Modell»
+&«Tverrsnitt»
+&«Fargar frå fil»
+&«Skugge»
+&«Kantutjamning»
+&«Filstorleik»
+&«Format»
+&«Polygonnett»
+&«Kantar»
+&«Breidd · X»
+&«Lengd · Y»
+&«Høgd · Z»
+&«Diagonal i omsluttingsboksen»
+&«Geometri»
+&«Punkt med like koordinatar vert talde éin gong per nett. Kantane omfattar trekantdiagonalane.»
+&«STL oppgjev ikkje einingar. Éi eining vert rekna som 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Om visaren»
+&«Reknar ut…»
+&«Klarte ikkje å hente fila. Last henne ned og opne henne med mappeknappen.»
+&«Appen gav ikkje tilgang til fila. Lagre henne lokalt og opne henne frå mappa.»
+&«Fila er tom. Last henne ned på nytt.»
+&«Ukjent format. Sjekk filendinga.»
+&«Modellutsjånad»
+&«Scene»
+&«Kvalitet og yting»
+&«Grensesnitt»
+&«Rutenett»
+&«Integritetskontroll»
+&«Samanhengande delar»
+&«Vel einskilddelar etter sambanda mellom hjørnepunkta.»
+&«Slett»
+&«Fjerne objektet frå scena?»
+&«Originalfila vert ikkje endra.»
+&«Ja»
+&«Nei»
+&«Roter objekt»
+&«Avstand»
+&«Vinkel»
+&«Polylinje»
+&«Diameter»
+&«Hjørnepunkt»
+&«Kant»
+&«Overflate»
+&«Fjern punkt»
+&«Plan»
+&«Trykk på aksane for å leggje næraste akse vassrett. Trykk igjen for å byte vising. Hald inne for å velje mellom seks retningar. Rutenettet har fast avstand på skjermen og kan ikkje brukast til måling.»
+&«Trykk tre gonger på ein del for å velje han og éin gong for å fjerne valet. Integritetskontrollen skil fråskilde delar av nettet. Sletting endrar berre scena.»
+&«Du kan kombinere snitt. Trykk på verktøyet igjen for å gøyme dei eller vel «Slå av» for å nullstille. Vel toppunktet som andre punkt for vinklar og tre punkt på sirkelen for diameter. ΔXYZ viser skilnaden langs kvar akse.»

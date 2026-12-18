@@ -1,0 +1,132 @@
+🌐«LA»
+&«Aperire documentum»
+&«Optiones»
+&«Aptare exemplar in prospectu»
+&«Camera»
+&«Rotare exemplar per 90°»
+&«Sectio transversalis»
+&«Structura filaris»
+&«Regula»
+&«Informationes de obiecto»
+&«Editor iconum»
+&«Conversio propria»
+&«Retro»
+&«Servare»
+&«Praedefinitum»
+&«Copiare basim datorum»
+&«Magnitudo iconis»
+&«Lingua»
+&«Exemplar demonstrationis»
+&«Perspectiva»
+&«Proiectio orthographica»
+&«Prospectus isometricus»
+&«Invertere»
+&«Exstinguere»
+&«Qualitas reticuli CAD pro novis documentis»
+&«Resolutio praevisa»
+&«Celer»
+&«Aequilibratus»
+&«Detaliatus»
+&«Fundus lucidus»
+&«Camera Axes»
+&«Fasciculus aperiri non potuit. Formam et contenta eius inspice.»
+&«Aperitur…»
+&«Duo puncta in superficie tange»
+&«Secundum punctum tange»
+&«Unitates exemplaris»
+&«mm»
+&«Puncta»
+&«Polygona (triangula)»
+&«Dimensiones originales XYZ»
+&«Uno digito trahe ut cameram libere rotes. Duobus digitis utere ad amplificandum et movendum. Partem bis tange ut in ea incumbas. Ad amplificandum, semel tange, deinde iterum tange et deorsum trahe. Sursum trahe ut minuas. Bullam cornicis tange ut totum exemplar in conspectu aptetur.»
+&«Copiatum»
+&«Formae»
+&«Inscriptionem tuam inspice»
+&«Imago secundaria»
+&«Importationem abroga»
+&«Praevisio»
+&«Licentiae»
+&«Unus digitus ad rotandum · Duo digiti ad amplificandum et movendum»
+&«Generalia»
+&«100% est magnitudo originalis. Factores scalae simul multiplicantur.»
+&«Copiare basim datorum iconum»
+&«Copia magnitudinem, colores et SVG ex delineatione currenti includit.»
+&«Navigatio et instrumenta»
+&«Optiones et moderamina»
+&«Color»
+&«Color activus»
+&«Icones consuetudinariae»
+&«Creare iconem SVG»
+&«Nomen iconis»
+&«Utere nomine unico sine spatiis. Litterae, numeri, sublineationes (_) et hyphenae (-) permittuntur.»
+&«Icon delere»
+&«Deletionem confirmare»
+&«Nexus exscribere»
+&«Haec icon in translatione adhibetur. Primum nexum ad eam remove.»
+&«Icones in textu»
+&«Abrogare»
+&«Refacere»
+&«Numeri linearum»
+&«Lineas involvere»
+&«Eligere»
+&«Exscribere»
+&«Delere»
+&«Linea»
+&«Icon inserere»
+&«Color activus»
+&«Prima linea linguam constituit. Textum inter « » sine ordine linearum mutando muta. Icones SVG vel nexus iuxta textum vel in eius loco inserere. Plures icones in ordine inserere potes. Ad scalam 100%, altitudo iconis magnitudini litterarum aequat. Exemplum tange ut exscribes.»
+&«Servare non potuit. Quantitatem datorum minue.»
+&«Linguam elige»
+&«Colores»
+&«Modellum»
+&«Sectio transversalis»
+&«Colores ex fasciculo»
+&«Umbra»
+&«Anti-aliasing»
+&«Magnitudo fasciculi»
+&«Forma»
+&«Reticula»
+&«Margines»
+&«Latitudo · X»
+&«Longitudo · Y»
+&«Altitudo · Z»
+&«Diagonalis arcae delimitantis»
+&«Geometria»
+&«Puncta cum coordinatis identicis semel per reticulum numerantur. Numerus marginum diagonales triangulares includit.»
+&«STL unitates non specificat. Una unitas 1 mm aequare supponitur.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«De spectante»
+&«Calculatur…»
+&«Fasciculum recuperare non potuit. In machinam tuam demitte et per bullam fasciculi aperi.»
+&«Applicatio aditum ad fasciculum non concessit. In machinam tuam serva et ex fasciculo aperi.»
+&«Fasciculus vacuus est. Iterum demitte.»
+&«Formam detegere non potui. Extensionem fasciculi inspice.»
+&«Aspectus exemplaris»
+&«Scena»
+&«Qualitas et effectus»
+&«Interfacies»
+&«Reticulum»
+&«Integritatis probatio»
+&«Partes connexae»
+&«Partes singulas elige secundum nexus inter vertices.»
+&«Delere»
+&«Obiectum ex scaena removere?»
+&«Fasciculus originalis immutatus manebit.»
+&«Ita»
+&«Non»
+&«Obiectum rotare»
+&«Distantia»
+&«Angulus»
+&«Polylinea»
+&«Diameter»
+&«Vertex»
+&«Margo»
+&«Superficies»
+&«Punctum removere»
+&«Planum»
+&«Axes tange ut axem proximum horizontaliter alignes. Iterum tange ut per prospectus iter facias. Axes preme et tene ut unam ex sex directionibus eligas. Spatium inter reticulum in velo constans manet. Rete ad mensuras ne utaris.»
+&«Partem ter tange ut eam eligas. Semel tange ut eam deseligas. Inspectio integritatis partes reticuli disiunctas separat. Partem delere solum scenam afficit.»
+&«Sectiones transversales coniungere potes. Instrumentum iterum tange ut eas occultes vel "Exstingue" elige ut eas restituas. Ad angulum metiendum, verticem secundum elige. Ad diametrum metiendum, tria puncta in circulo elige. ΔXYZ differentias secundum quemque axem ostendit.»

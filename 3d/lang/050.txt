@@ -1,0 +1,132 @@
+🌐«EO»
+&«Malfermi dosieron»
+&«Agordoj»
+&«Adapti modelon al vido»
+&«Fotilo»
+&«Turni modelon je 90°»
+&«Sekco»
+&«Dratskemo»
+&«Mezurilo»
+&«Informoj pri objekto»
+&«Ikonredaktilo»
+&«Propra traduko»
+&«Reen»
+&«Konservi»
+&«Defaŭlta»
+&«Kopii datumbazon»
+&«Ikongrandeco»
+&«Lingvo»
+&«Demonstra modelo»
+&«Perspektivo»
+&«Ortografa projekcio»
+&«Izometria vido»
+&«Inversigi»
+&«Malŝalti»
+&«CAD-maŝa kvalito por novaj dosieroj»
+&«Antaŭrigarda distingivo»
+&«Rapida»
+&«Ekvilibra»
+&«Detala»
+&«Hela fono»
+&«Fotilo aksoj»
+&«Ne eblis malfermi la dosieron. Kontrolu ĝian formaton kaj enhavon.»
+&«Malfermante…»
+&«Frapetu du punktojn sur la surfaco»
+&«Frapetu la duan punkton»
+&«Modelaj unuoj»
+&«mm»
+&«Punktoj»
+&«Plurlateroj (trianguloj)»
+&«Originalaj XYZ-dimensioj»
+&«Trenu per unu fingro por libere rotacii la fotilon. Uzu du fingrojn por zomi kaj panorami. Duobla frapetu parton por fokusiĝi sur ĝi. Por zomi pli proksimen, frapu unufoje, poste tuŝu denove kaj trenu malsupren. Trenu supren por zomi pli malproksimen. Frapetu la kadran butonon por konveni la tutan modelon en la vidkampon.»
+&«Kopiita»
+&«Formatoj»
+&«Kontrolu vian enigon»
+&«Fono»
+&«Nuligi importadon»
+&«Antaŭrigardo»
+&«Licencoj»
+&«Unu fingro por rotacii · Du fingroj por zomi kaj panorami»
+&«Ĝenerala»
+&«100% estas la originala grandeco. La skalfaktoroj estas multiplikitaj kune.»
+&«Kopii ikonodatumbazon»
+&«La kopio inkluzivas la grandecon, kolorojn kaj SVG el la aktuala skizo.»
+&«Navigado kaj iloj»
+&«Agordoj kaj kontroloj»
+&«Koloro»
+&«Aktiva koloro»
+&«Propraj ikonoj»
+&«Krei SVG-ikonon»
+&«Ikonnomo»
+&«Uzu unikan nomon sen spacetoj. Literoj, nombroj, substrekoj (_) kaj streketoj (-) estas permesitaj.»
+&«Forigi ikonon»
+&«Konfirmi forigon»
+&«Kopii ligilon»
+&«Ĉi tiu ikono estas uzata en traduko. Unue forigu la ligilon al ĝi.»
+&«Ikonoj en teksto»
+&«Malfari»
+&«Refari»
+&«Lininumeroj»
+&«Envolvi liniojn»
+&«Elekti»
+&«Kopii»
+&«Forigi»
+&«Linio»
+&«Enmeti ikonon»
+&«Aktiva koloro»
+&«La unua linio agordas la lingvon. Redaktu la tekston inter « » sen ŝanĝi la liniordon. Enmetu SVG-ikonojn aŭ ligilojn apud la teksto aŭ en ĝia loko. Vi povas enmeti plurajn ikonojn en vico. Je 100%-a skalo, la alto de la ikono egalas la tipargrandecon. Frapu ekzemplon por kopii ĝin.»
+&«Ne eblis konservi. Malpliigu la kvanton da datumoj.»
+&«Elektu lingvon»
+&«Koloroj»
+&«Modelo»
+&«Sekco»
+&«Koloroj el dosiero»
+&«Ombro»
+&«Kontraŭpseŭdonimigo»
+&«Dosiergrandeco»
+&«Formato»
+&«Retoj»
+&«Randoj»
+&«Larĝo · X»
+&«Longo · Y»
+&«Alto · Z»
+&«Diagonalo de la limkesto»
+&«Geometrio»
+&«Punktoj kun identaj koordinatoj estas kalkulitaj unufoje por ĉiu reto. La kalkulo de randoj inkluzivas triangulajn diagonalojn.»
+&«STL ne specifas unuojn. Unu unuo estas supozata egali 1 mm.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Pri la spektanto»
+&«Kalkulante…»
+&«Ne eblis preni la dosieron. Elŝutu ĝin al via aparato kaj malfermu ĝin per la dosierbutono.»
+&«La aplikaĵo ne donis aliron al la dosiero. Konservu ĝin al via aparato kaj malfermu ĝin el la dosierujo.»
+&«La dosiero estas malplena. Elŝutu ĝin denove.»
+&«Ne eblis detekti la formaton. Kontrolu la dosierfinaĵon.»
+&«Aspekto de la modelo»
+&«Sceno»
+&«Kvalito kaj rendimento»
+&«Interfaco»
+&«Krado»
+&«Integreco-kontrolo»
+&«Konektitaj partoj»
+&«Elektu individuajn partojn bazitajn sur konektoj inter verticoj.»
+&«Forigi»
+&«Ĉu forigi la objekton el la sceno?»
+&«La originala dosiero restos senŝanĝa.»
+&«Jes»
+&«Ne»
+&«Turni objekton»
+&«Distanco»
+&«Angulo»
+&«Polilinio»
+&«Diametro»
+&«Vertico»
+&«Rando»
+&«Surfaco»
+&«Forigi punkton»
+&«Ebeno»
+&«Frapu la aksojn por vicigi la plej proksiman akson horizontale. Frapu denove por cikli tra vidoj. Premu kaj tenu la aksojn por elekti unu el ses direktoj. La interspaco inter la krado restas konstanta sur la ekrano. Ne uzu la kradon por mezuradoj.»
+&«Frapu parton tri fojojn por elekti ĝin. Frapu unufoje por malselekti ĝin. La integreckontrolo apartigas malkonektitajn partojn de la reto. Forigi parton nur influas la scenon.»
+&«Vi povas kombini transversajn sekciojn. Frapu la ilon denove por kaŝi ilin aŭ elektu "Malŝalti" por restarigi ilin. Por mezuri angulon, elektu la verticon due. Por mezuri diametron, elektu tri punktojn sur la cirklo. ΔXYZ montras la diferencojn laŭ ĉiu akso.»

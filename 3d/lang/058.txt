@@ -1,0 +1,132 @@
+🌐«TK»
+&«Faýly açyň»
+&«Sazlamalar»
+&«Modeli görnüşe laýyklaşdyryň»
+&«Kamera»
+&«Modeli 90° aýlaň»
+&«Kesişme»
+&«Simli çarçuwa»
+&«Çyzgyç»
+&«Obýekt maglumaty»
+&«Nyşan redaktory»
+&«Özboluşly terjime»
+&«Yza»
+&«Saklaň»
+&«Bellenen»
+&«Maglumat bazasyny göçüriň»
+&«Nyşan ölçegi»
+&«Dil»
+&«Demo model»
+&«Perspektiw»
+&«Orfografik proýeksiýa»
+&«Izometrik görnüş»
+&«Ters öwüriň»
+&«Öçüriň»
+&«Täze faýllar üçin CAD tor hili»
+&«Öňünden görmek çözgüdi»
+&«Çalt»
+&«Deňleşdirilen»
+&«Jikme-jik»
+&«Ýagty fon»
+&«Kamera oklary»
+&«Faýly açyp bolmady. Onuň formatyny we mazmunyny barlaň.»
+&«Açylýar…»
+&«Ýüzdäki iki nokada basyň»
+&«Ikinji nokada basyň»
+&«Model birlikleri»
+&«mm»
+&«Nokatlar»
+&«Köpburçluklar (üçburçluklar)»
+&«Asyl XYZ ölçegleri»
+&«Kamerany erkin aýlamak üçin bir barmak bilen süýräň. Ýakynlaşdyrmak we panirlemek üçin iki barmak ulanyň. Bir bölegi fokuslamak üçin iki gezek basyň. Ýakynlaşdyrmak üçin bir gezek basyň, soňra ýene bir gezek basyň we aşak süýräň. Kiçieltmek üçin ýokary süýräň. Tutuş modeli görnüşe sygdyrmak üçin çarçuwa düwmesine basyň.»
+&«Göçürildi»
+&«Formatlar»
+&«Girişiňizi barlaň»
+&«Fon»
+&«Importy ýatyrmak»
+&«Deslapky syn»
+&«Lisenziýalar»
+&«Aýlamak üçin bir barmak · Ýakynlaşdyrmak we panirlemek üçin iki barmak»
+&«Umumy»
+&«100% asyl ölçeg. Ölçeg faktorlary bilelikde köpeldilýär.»
+&«Nyşanlaryň maglumat bazasyny göçüriň»
+&«Nüsge häzirki taslamadan ölçegi, reňkleri we SVG-ni öz içine alýar.»
+&«Nawigasiýa we gurallar»
+&«Sazlamalar we dolandyryşlar»
+&«Reňk»
+&«Aktiw reňk»
+&«Özboluşly nyşanlar»
+&«SVG nyşanyny dörediň»
+&«Nyşan ady»
+&«Boşluksyz özboluşly at ulanyň. Harplar, sanlar, aşaky çyzyk (_) we defis (-) rugsat berilýär.»
+&«Öçürmek nyşany»
+&«Öçürmegi tassyklaň»
+&«Baglanyşygy göçüriň»
+&«Bu nyşan terjimede ulanylýar. Ilki bilen oňa baglanyşygy aýyryň.»
+&«Tekstdäki nyşanlar»
+&«Yzyna gaýtaryň»
+&«Gaýtadan ýerine ýetiriň»
+&«Setir belgileri»
+&«Setirleri örtmek»
+&«Saýlaň»
+&«Göçüriň»
+&«Arassalaň»
+&«Setir»
+&«Goýmak nyşany»
+&«Aktiw reňk»
+&«Birinji setir dili sazlaýar. Setir tertibini üýtgetmezden, « » arasyndaky teksti redaktirläň. SVG nyşanlaryny ýa-da baglanyşyklaryny tekstiň ýanyna ýa-da ýerine goýuň. Birnäçe nyşany bir setire goýup bilersiňiz. 100% ölçegde nyşanyň beýikligi şriftiň ölçegine deňdir. Ony göçürmek üçin mysala basyň.»
+&«Saklap bolmady. Maglumatyň möçberini azaldyň.»
+&«Dil saýlaň»
+&«Reňkler»
+&«Model»
+&«Kesişme»
+&«Faýldan reňkler»
+&«Kölege»
+&«Taňlaşdyrma garşy»
+&«Faýl ölçegi»
+&«Format»
+&«Torlar»
+&«Gyralar»
+&«Ini · X»
+&«Uzynlygy · Y»
+&«Beýikligi · Z»
+&«Serhet gutusynyň diagonaly»
+&«Geometriýa»
+&«Birmeňzeş koordinatalary bolan nokatlar her tor üçin bir gezek hasaplanýar. Gyralaryň sany üçburçluk diagonallaryny öz içine alýar.»
+&«STL birlikleri görkezmeýär. Bir birlik 1 mm-e deň hasaplanýar.»
+&«B»
+&«KiB»
+&«MiB»
+&«GiB»
+&«Görüji barada»
+&«Hasaplanýar…»
+&«Faýly alyp bolmady. Ony enjamyňyza göçürip alyň we papka düwmesi arkaly açyň.»
+&«Programma faýla giriş rugsat bermedi. Ony enjamyňyza saklaň we papkadan açyň.»
+&«Faýl boş. Ony gaýtadan göçürip alyň.»
+&«Formaty anyklap bolmady. Faýl giňeltmesini barlaň.»
+&«Modeliň görnüşi»
+&«Sahna»
+&«Hil we öndürijilik»
+&«Interfeýs»
+&«Tor»
+&«Dolylygy barlamak»
+&«Birikdirilen bölekler»
+&«Depeleriň arasyndaky baglanyşyklara esaslanyp, aýry-aýry bölekleri saýlaň.»
+&«Öçürmek»
+&«Obýekti sahnadan aýyrmak?»
+&«Asyl faýl üýtgewsiz galar.»
+&«Hawa»
+&«Ýok»
+&«Obýekti öwürmek»
+&«Aralyk»
+&«Burç»
+&«Poliçyzyklar»
+&«Diametr»
+&«Depe»
+&«Gyra»
+&«Ýüz»
+&«Nokady aýyrmak»
+&«Tekizlik»
+&«Iň ýakyn oklary gorizontal taýdan deňleşdirmek üçin oklara basyň. Görnüşleri aýlamak üçin ýene-de basyň. Alty ugurdan birini saýlamak üçin oklara basyň we saklaň. Tor aralygy ekranda üýtgewsiz galýar. Ölçegler üçin tor ulanmaň.»
+&«Bölegi saýlamak üçin ony üç gezek basyň. Saýlamagy aýyrmak üçin bir gezek basyň. Bitewilik barlagy toruň aýrylan böleklerini bölýär. Bölegi aýyrmak diňe sahna täsir edýär.»
+&«Kesişmeleri birleşdirip bilersiňiz. Olary gizlemek üçin gurallara ýene-de basyň ýa-da olary täzeden dikeltmek üçin "Öçür" saýlaň. Burç ölçemek üçin depe sekundyny saýlaň. Diametr ölçemek üçin tegelekde üç nokady saýlaň. ΔXYZ her ok boýunça tapawutlary görkezýär.»
