@@ -36,7 +36,6 @@ ro 035 1 Română
 hu 036 1 Magyar
 sq 037 1 Shqip
 be 038 1 Беларуская
-ru 039 1 Русский
 eu 040 1 Euskara
 ca 041 1 Català
 gl 042 1 Galego
